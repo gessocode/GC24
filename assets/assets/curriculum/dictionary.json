@@ -1,0 +1,4796 @@
+{
+    "a":  {
+              "pronAr":  "أَ",
+              "ar":  "أداة نكرة (واحد)",
+              "posAr":  "أداة",
+              "posEn":  "Article"
+          },
+    "about":  {
+                  "pronAr":  "أَبَاوْت",
+                  "ar":  "عن / حول",
+                  "posAr":  "حرف جر",
+                  "posEn":  "Preposition"
+              },
+    "above":  {
+                  "pronAr":  "أَبَاف",
+                  "ar":  "فوق / أعلى",
+                  "posAr":  "ظرف / حرف جر",
+                  "posEn":  "Preposition"
+              },
+    "accountant":  {
+                       "pronAr":  "أَكَاوْنْتَنت",
+                       "ar":  "محاسب",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "adam":  {
+                 "pronAr":  "آدَم",
+                 "ar":  "آدم (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "after":  {
+                  "pronAr":  "آفْتَر",
+                  "ar":  "بعد",
+                  "posAr":  "حرف جر",
+                  "posEn":  "Preposition"
+              },
+    "afternoon":  {
+                      "pronAr":  "آفْتَرنُون",
+                      "ar":  "بعد الظهر",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "again":  {
+                  "pronAr":  "أَغِن",
+                  "ar":  "مرة أخرى",
+                  "posAr":  "ظرف",
+                  "posEn":  "Adverb"
+              },
+    "ago":  {
+                "pronAr":  "أَغُو",
+                "ar":  "منذ / مضى",
+                "posAr":  "ظرف",
+                "posEn":  "Adverb"
+            },
+    "air":  {
+                "pronAr":  "إِير",
+                "ar":  "جوي / هواء",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "alan":  {
+                 "pronAr":  "آلَن",
+                 "ar":  "آلان (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "all":  {
+                "pronAr":  "أُول",
+                "ar":  "الكل / إطلاقاً",
+                "posAr":  "محدد",
+                "posEn":  "Determiner"
+            },
+    "aloud":  {
+                  "pronAr":  "أَلَاوْد",
+                  "ar":  "بصوت عالٍ",
+                  "posAr":  "ظرف",
+                  "posEn":  "Adverb"
+              },
+    "alphabet":  {
+                     "pronAr":  "أَلْفَابِت",
+                     "ar":  "الأبجدية",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "also":  {
+                 "pronAr":  "أُولْسُو",
+                 "ar":  "أيضاً",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "am":  {
+               "pronAr":  "آم",
+               "ar":  "أكون",
+               "posAr":  "فعل",
+               "posEn":  "Verb"
+           },
+    "ambulance":  {
+                      "pronAr":  "أَمْبْيُولَنْس",
+                      "ar":  "سيارة إسعاف",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "an":  {
+               "pronAr":  "آن",
+               "ar":  "أداة نكرة (قبل حرف علة)",
+               "posAr":  "أداة",
+               "posEn":  "Article"
+           },
+    "and":  {
+                "pronAr":  "آند",
+                "ar":  "و",
+                "posAr":  "حرف عطف",
+                "posEn":  "Conjunction"
+            },
+    "ankle":  {
+                  "pronAr":  "أَنْكِل",
+                  "ar":  "كاحل",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "another":  {
+                    "pronAr":  "أَنَذَر",
+                    "ar":  "آخر",
+                    "posAr":  "محدد",
+                    "posEn":  "Determiner"
+                },
+    "answer":  {
+                   "pronAr":  "آنسَر",
+                   "ar":  "أجب / إجابة",
+                   "posAr":  "فعل / اسم",
+                   "posEn":  "Verb / Noun"
+               },
+    "answers":  {
+                    "pronAr":  "آنسَرز",
+                    "ar":  "ترد / تجيب",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "any":  {
+                "pronAr":  "إِنِي",
+                "ar":  "أي",
+                "posAr":  "محدد",
+                "posEn":  "Determiner"
+            },
+    "appetit":  {
+                    "pronAr":  "أَبِيتِي",
+                    "ar":  "شهية (بالهناء والشفاء)",
+                    "posAr":  "تعبير",
+                    "posEn":  "Expression"
+                },
+    "april":  {
+                  "pronAr":  "إِيبْرِل",
+                  "ar":  "أبريل (نيسان)",
+                  "posAr":  "اسم شهر",
+                  "posEn":  "Month"
+              },
+    "are":  {
+                "pronAr":  "آر",
+                "ar":  "يكونون / تكون",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "area":  {
+                 "pronAr":  "إِيرْيَا",
+                 "ar":  "منطقة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "arm":  {
+                "pronAr":  "آرم",
+                "ar":  "ذراع",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "around":  {
+                   "pronAr":  "أَرَاوْند",
+                   "ar":  "حول",
+                   "posAr":  "حرف جر",
+                   "posEn":  "Preposition"
+               },
+    "arrive":  {
+                   "pronAr":  "أَرَايْف",
+                   "ar":  "يصل",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "arrived":  {
+                    "pronAr":  "أَرَايْفد",
+                    "ar":  "وصل",
+                    "posAr":  "فعل ماضٍ",
+                    "posEn":  "Past Verb"
+                },
+    "ask":  {
+                "pronAr":  "آسك",
+                "ar":  "اسأل",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "asking":  {
+                   "pronAr":  "آسْكِنغ",
+                   "ar":  "السؤال",
+                   "posAr":  "اسم",
+                   "posEn":  "Gerund"
+               },
+    "at":  {
+               "pronAr":  "آت",
+               "ar":  "في / عند",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "ate":  {
+                "pronAr":  "إِيت",
+                "ar":  "أكل",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "august":  {
+                   "pronAr":  "أُوغَسْت",
+                   "ar":  "أغسطس (آب)",
+                   "posAr":  "اسم شهر",
+                   "posEn":  "Month"
+               },
+    "aunt":  {
+                 "pronAr":  "آنت",
+                 "ar":  "عمة / خالة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "away":  {
+                 "pronAr":  "أَوِي",
+                 "ar":  "بعيداً",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "baby":  {
+                 "pronAr":  "بِيبِي",
+                 "ar":  "طفل صغير",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "bad":  {
+                "pronAr":  "بَاد",
+                "ar":  "سيئ / محزن",
+                "posAr":  "صفة",
+                "posEn":  "Adjective"
+            },
+    "banana":  {
+                   "pronAr":  "بَنَانَا",
+                   "ar":  "موزة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "bananas":  {
+                    "pronAr":  "بَنَانَاز",
+                    "ar":  "الموز",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "be":  {
+               "pronAr":  "بِي",
+               "ar":  "كن / يكون",
+               "posAr":  "فعل",
+               "posEn":  "Verb"
+           },
+    "beach":  {
+                  "pronAr":  "بِيتش",
+                  "ar":  "شاطئ",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "beautiful":  {
+                      "pronAr":  "بْيُوتِيفُل",
+                      "ar":  "جميل",
+                      "posAr":  "صفة",
+                      "posEn":  "Adjective"
+                  },
+    "became":  {
+                   "pronAr":  "بِيكِيم",
+                   "ar":  "أصبح",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "bed":  {
+                "pronAr":  "بِد",
+                "ar":  "سرير",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "been":  {
+                 "pronAr":  "بِين",
+                 "ar":  "كان / مكث",
+                 "posAr":  "فعل",
+                 "posEn":  "Past Participle"
+             },
+    "beer":  {
+                 "pronAr":  "بِير",
+                 "ar":  "مشروب شعير",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "below":  {
+                  "pronAr":  "بِيلُو",
+                  "ar":  "أسفل / أدناه",
+                  "posAr":  "ظرف",
+                  "posEn":  "Adverb"
+              },
+    "big":  {
+                "pronAr":  "بِغ",
+                "ar":  "كبير",
+                "posAr":  "صفة",
+                "posEn":  "Adjective"
+            },
+    "bill":  {
+                 "pronAr":  "بِل",
+                 "ar":  "الفاتورة / الحساب",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "birthday":  {
+                     "pronAr":  "بِيرْثْدِي",
+                     "ar":  "عيد ميلاد",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "black":  {
+                  "pronAr":  "بْلَاك",
+                  "ar":  "أسود",
+                  "posAr":  "صفة",
+                  "posEn":  "Adjective"
+              },
+    "blocks":  {
+                   "pronAr":  "بْلُوكْس",
+                   "ar":  "مربعات سكنية",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "blouse":  {
+                   "pronAr":  "بْلَاوْز",
+                   "ar":  "بلوزة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "blue":  {
+                 "pronAr":  "بْلُو",
+                 "ar":  "أزرق",
+                 "posAr":  "لون",
+                 "posEn":  "Colour"
+             },
+    "bobby":  {
+                  "pronAr":  "بُوبِي",
+                  "ar":  "بوبي (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "body":  {
+                 "pronAr":  "بُودِي",
+                 "ar":  "جسم",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "bon":  {
+                "pronAr":  "بُون",
+                "ar":  "طيب (بالهناء والشفاء)",
+                "posAr":  "تعبير",
+                "posEn":  "Expression"
+            },
+    "book":  {
+                 "pronAr":  "بُوك",
+                 "ar":  "كتاب",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "boots":  {
+                  "pronAr":  "بُوتْس",
+                  "ar":  "أحذية طويلة",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "born":  {
+                 "pronAr":  "بُورن",
+                 "ar":  "وُلدت",
+                 "posAr":  "صفة",
+                 "posEn":  "Past Participle"
+             },
+    "both":  {
+                 "pronAr":  "بُوث",
+                 "ar":  "كلاهما",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "bowl":  {
+                 "pronAr":  "بُول",
+                 "ar":  "وعاء / طبق عميق",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "box":  {
+                "pronAr":  "بُوكْس",
+                "ar":  "صندوق",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "boy":  {
+                "pronAr":  "بُوي",
+                "ar":  "ولد / صبي",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "breakfast":  {
+                      "pronAr":  "بْرِيكْفَست",
+                      "ar":  "إفطار",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "bright":  {
+                   "pronAr":  "بْرَايْت",
+                   "ar":  "زاهٍ / ساطع",
+                   "posAr":  "صفة",
+                   "posEn":  "Adjective"
+               },
+    "brother":  {
+                    "pronAr":  "بْرَذَر",
+                    "ar":  "أخ",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "brown":  {
+                  "pronAr":  "بْرَاوْن",
+                  "ar":  "بني",
+                  "posAr":  "لون",
+                  "posEn":  "Colour"
+              },
+    "brushed":  {
+                    "pronAr":  "بْرَشْت",
+                    "ar":  "نظّف بالفرشاة",
+                    "posAr":  "فعل ماضٍ",
+                    "posEn":  "Past Verb"
+                },
+    "buildings":  {
+                      "pronAr":  "بِلْدِنغز",
+                      "ar":  "مبانٍ",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "burger":  {
+                   "pronAr":  "بِيرْغَر",
+                   "ar":  "برغر",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "bus":  {
+                "pronAr":  "بَاص",
+                "ar":  "حافلة",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "business":  {
+                     "pronAr":  "بِزْنِس",
+                     "ar":  "عمل / مهمة عمل",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "but":  {
+                "pronAr":  "بَت",
+                "ar":  "لكن",
+                "posAr":  "حرف عطف",
+                "posEn":  "Conjunction"
+            },
+    "butter":  {
+                   "pronAr":  "بَتَر",
+                   "ar":  "زبدة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "buy":  {
+                "pronAr":  "بَاي",
+                "ar":  "يشتري",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "buying":  {
+                   "pronAr":  "بَايِنغ",
+                   "ar":  "الشراء",
+                   "posAr":  "اسم",
+                   "posEn":  "Gerund"
+               },
+    "by":  {
+               "pronAr":  "بَاي",
+               "ar":  "بواسطة",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "called":  {
+                   "pronAr":  "كُولْد",
+                   "ar":  "يُسمى / يُدعى",
+                   "posAr":  "فعل",
+                   "posEn":  "Past Participle"
+               },
+    "campbell":  {
+                     "pronAr":  "كَامْبِل",
+                     "ar":  "كامبل (اسم عائلة)",
+                     "posAr":  "اسم عائلة",
+                     "posEn":  "Surname"
+                 },
+    "camping":  {
+                    "pronAr":  "كَامْبِنغ",
+                    "ar":  "تخييم",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "can":  {
+                "pronAr":  "كَان",
+                "ar":  "يستطيع / هل يمكن",
+                "posAr":  "فعل مساعد",
+                "posEn":  "Modal Verb"
+            },
+    "can\u0027t":  {
+                       "pronAr":  "كَانت",
+                       "ar":  "لا يستطيع / لا أستطيع",
+                       "posAr":  "فعل مساعد منفي",
+                       "posEn":  "Modal Verb"
+                   },
+    "car":  {
+                "pronAr":  "كَار",
+                "ar":  "سيارة",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "cards":  {
+                  "pronAr":  "كَاردز",
+                  "ar":  "بطاقات",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "careful":  {
+                    "pronAr":  "كِيرْفُل",
+                    "ar":  "حذر / منتبه",
+                    "posAr":  "صفة",
+                    "posEn":  "Adjective"
+                },
+    "carry":  {
+                  "pronAr":  "كَارِي",
+                  "ar":  "كاري (اسم عائلة)",
+                  "posAr":  "اسم عائلة",
+                  "posEn":  "Surname"
+              },
+    "cars":  {
+                 "pronAr":  "كَارز",
+                 "ar":  "سيارات",
+                 "posAr":  "اسم جمع",
+                 "posEn":  "Plural Noun"
+             },
+    "case":  {
+                 "pronAr":  "كِيس",
+                 "ar":  "حقيبة سفر",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "cashier":  {
+                    "pronAr":  "كَاشِير",
+                    "ar":  "كاشير / أمين صندوق",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "cat":  {
+                "pronAr":  "كَات",
+                "ar":  "قطة",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "catalogue":  {
+                      "pronAr":  "كَاتَالُوغ",
+                      "ar":  "كتالوج / دليل منتجات",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "centimeter":  {
+                       "pronAr":  "سِنْتِيمِيتَر",
+                       "ar":  "سنتيمتر",
+                       "posAr":  "وحدة قياس",
+                       "posEn":  "Unit"
+                   },
+    "centimetre":  {
+                       "pronAr":  "سِنْتِيمِيتَر",
+                       "ar":  "سنتيمتر",
+                       "posAr":  "وحدة قياس",
+                       "posEn":  "Unit"
+                   },
+    "cereal":  {
+                   "pronAr":  "سِيرْيَل",
+                   "ar":  "حبوب إفطار",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "chair":  {
+                  "pronAr":  "تشِير",
+                  "ar":  "كرسي",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "cheers":  {
+                   "pronAr":  "تشِيرز",
+                   "ar":  "في صحتك / شكراً",
+                   "posAr":  "تعبير",
+                   "posEn":  "Expression"
+               },
+    "chefs":  {
+                  "pronAr":  "شِيفْس",
+                  "ar":  "طهاة",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "chemist":  {
+                    "pronAr":  "كِمِست",
+                    "ar":  "صيدلية",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "chest":  {
+                  "pronAr":  "تشِست",
+                  "ar":  "صدر",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "chin":  {
+                 "pronAr":  "تشِن",
+                 "ar":  "ذقن",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "choice":  {
+                   "pronAr":  "تشُويْس",
+                   "ar":  "اختيار",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "circle":  {
+                   "pronAr":  "سِيرْكِل",
+                   "ar":  "دائرة / ضع دائرة",
+                   "posAr":  "اسم / فعل",
+                   "posEn":  "Noun / Verb"
+               },
+    "city":  {
+                 "pronAr":  "سِتِي",
+                 "ar":  "مدينة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "class":  {
+                  "pronAr":  "كْلَاس",
+                  "ar":  "صف دراسي",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "classmate":  {
+                      "pronAr":  "كْلَاسْمِيت",
+                      "ar":  "زميل الصف",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "classroom":  {
+                      "pronAr":  "كْلَاسْرُوم",
+                      "ar":  "غرفة الصف",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "cleaner":  {
+                    "pronAr":  "كْلِينَر",
+                    "ar":  "عامل نظافة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "cleans":  {
+                   "pronAr":  "كْلِينز",
+                   "ar":  "ينظّف",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "clothes":  {
+                    "pronAr":  "كْلُوذْز",
+                    "ar":  "ملابس",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "clowns":  {
+                   "pronAr":  "كْلَاوْنز",
+                   "ar":  "مهرجون",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "code":  {
+                 "pronAr":  "كُود",
+                 "ar":  "رمز (منطقة / هاتف)",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "coffee":  {
+                   "pronAr":  "كُوفِي",
+                   "ar":  "قهوة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "color":  {
+                  "pronAr":  "كَلَر",
+                  "ar":  "لون",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "colour":  {
+                   "pronAr":  "كَلَر",
+                   "ar":  "لون",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "come":  {
+                 "pronAr":  "كَم",
+                 "ar":  "يأتي",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "coming":  {
+                   "pronAr":  "كَمِنغ",
+                   "ar":  "قادم / آتٍ",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "complete":  {
+                     "pronAr":  "كُمْبْلِيت",
+                     "ar":  "أكمل",
+                     "posAr":  "فعل",
+                     "posEn":  "Verb"
+                 },
+    "completes":  {
+                      "pronAr":  "كُمْبْلِيتس",
+                      "ar":  "إكمال (أكمل الجمل)",
+                      "posAr":  "عنوان تمرين",
+                      "posEn":  "Exercise"
+                  },
+    "computer":  {
+                     "pronAr":  "كُمْبْيُوتَر",
+                     "ar":  "حاسوب",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "contacts":  {
+                     "pronAr":  "كُونْتَاكْتس",
+                     "ar":  "تواصل / تعارف",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "conversation":  {
+                         "pronAr":  "كُونْفَرسِيشَن",
+                         "ar":  "محادثة",
+                         "posAr":  "اسم",
+                         "posEn":  "Noun"
+                     },
+    "copy":  {
+                 "pronAr":  "كُوبِي",
+                 "ar":  "انسخ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "corner":  {
+                   "pronAr":  "كُورنَر",
+                   "ar":  "زاوية / منعطف",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "could":  {
+                  "pronAr":  "كُود",
+                  "ar":  "هل يمكن",
+                  "posAr":  "فعل مساعد",
+                  "posEn":  "Modal Verb"
+              },
+    "counting":  {
+                     "pronAr":  "كَاوْنْتِنغ",
+                     "ar":  "العدّ",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "counts":  {
+                   "pronAr":  "كَاوْنْتس",
+                   "ar":  "تحسب / تعدّ",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "course":  {
+                   "pronAr":  "كُورس",
+                   "ar":  "طبعاً (في Of course)",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "coveralls":  {
+                      "pronAr":  "كَافَرُولز",
+                      "ar":  "بدلة عمل واقية",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Noun"
+                  },
+    "cowboys":  {
+                    "pronAr":  "كَاوْبُويز",
+                    "ar":  "رعاة البقر",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "crash":  {
+                  "pronAr":  "كْرَاش",
+                  "ar":  "حادث تصادم",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "customer":  {
+                     "pronAr":  "كَسْتَمَر",
+                     "ar":  "زبون",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "dad":  {
+                "pronAr":  "دَاد",
+                "ar":  "أب / بابا",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "dancing":  {
+                    "pronAr":  "دَانْسِنغ",
+                    "ar":  "الرقص",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "dark":  {
+                 "pronAr":  "دَارك",
+                 "ar":  "داكن / غامق",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "daughter":  {
+                     "pronAr":  "دُوتَر",
+                     "ar":  "ابنة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "dave":  {
+                 "pronAr":  "دِيف",
+                 "ar":  "ديف (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "dave\u0027s":  {
+                        "pronAr":  "دِيفْز",
+                        "ar":  "الخاص بـ ديف",
+                        "posAr":  "اسم ملكية",
+                        "posEn":  "Possessive"
+                    },
+    "day":  {
+                "pronAr":  "دِي",
+                "ar":  "يوم",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "days":  {
+                 "pronAr":  "دِيز",
+                 "ar":  "أيام",
+                 "posAr":  "اسم جمع",
+                 "posEn":  "Plural Noun"
+             },
+    "december":  {
+                     "pronAr":  "دِيسِمْبَر",
+                     "ar":  "ديسمبر (كانون الأول)",
+                     "posAr":  "اسم شهر",
+                     "posEn":  "Month"
+                 },
+    "deciliter":  {
+                      "pronAr":  "دِيسِيلِيتَر",
+                      "ar":  "ديسيلتر",
+                      "posAr":  "وحدة قياس",
+                      "posEn":  "Unit"
+                  },
+    "decilitre":  {
+                      "pronAr":  "دِيسِيلِيتَر",
+                      "ar":  "ديسيلتر",
+                      "posAr":  "وحدة قياس",
+                      "posEn":  "Unit"
+                  },
+    "department":  {
+                       "pronAr":  "دِيبَارْتْمَنت",
+                       "ar":  "متجر متعدد الأقسام",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "desk":  {
+                 "pronAr":  "دِسك",
+                 "ar":  "مكتب / طاولة دراسة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "dictionary":  {
+                       "pronAr":  "دِكْشَنَرِي",
+                       "ar":  "قاموس",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "did":  {
+                "pronAr":  "دِد",
+                "ar":  "فعل (ماضي do)",
+                "posAr":  "فعل مساعد",
+                "posEn":  "Auxiliary"
+            },
+    "didn\u0027t":  {
+                        "pronAr":  "دِدِنت",
+                        "ar":  "لم (نفي الماضي)",
+                        "posAr":  "فعل مساعد منفي",
+                        "posEn":  "Auxiliary"
+                    },
+    "died":  {
+                 "pronAr":  "دَايْد",
+                 "ar":  "توفي / مات",
+                 "posAr":  "فعل ماضٍ",
+                 "posEn":  "Past Verb"
+             },
+    "different":  {
+                      "pronAr":  "دِفْرَنت",
+                      "ar":  "مختلف",
+                      "posAr":  "صفة",
+                      "posEn":  "Adjective"
+                  },
+    "directions":  {
+                       "pronAr":  "دَايْرِكْشَنز",
+                       "ar":  "اتجاهات",
+                       "posAr":  "اسم جمع",
+                       "posEn":  "Plural Noun"
+                   },
+    "distance":  {
+                     "pronAr":  "دِسْتَنس",
+                     "ar":  "مسافة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "do":  {
+               "pronAr":  "دُو",
+               "ar":  "يفعل / هل",
+               "posAr":  "فعل",
+               "posEn":  "Verb"
+           },
+    "doctor":  {
+                   "pronAr":  "دُوكْتَر",
+                   "ar":  "طبيب",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "doctors":  {
+                    "pronAr":  "دُوكْتَرز",
+                    "ar":  "أطباء",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "does":  {
+                 "pronAr":  "دَز",
+                 "ar":  "يفعل / هل (للمفرد)",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "don\u0027t":  {
+                       "pronAr":  "دُونْت",
+                       "ar":  "لا (للنفي)",
+                       "posAr":  "فعل مساعد منفي",
+                       "posEn":  "Auxiliary"
+                   },
+    "donalds":  {
+                    "pronAr":  "دُونَالْدز",
+                    "ar":  "دونالدز (اسم عائلة)",
+                    "posAr":  "اسم عائلة",
+                    "posEn":  "Surname"
+                },
+    "dorr":  {
+                 "pronAr":  "دُور",
+                 "ar":  "دور (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "drank":  {
+                  "pronAr":  "دْرَانك",
+                  "ar":  "شرب",
+                  "posAr":  "فعل ماضٍ",
+                  "posEn":  "Past Verb"
+              },
+    "dress":  {
+                  "pronAr":  "دْرِس",
+                  "ar":  "فستان",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "dressed":  {
+                    "pronAr":  "دْرِست",
+                    "ar":  "ارتدى ملابسه",
+                    "posAr":  "صفة / فعل",
+                    "posEn":  "Adjective"
+                },
+    "drink":  {
+                  "pronAr":  "دْرِنك",
+                  "ar":  "يشرب / مشروب",
+                  "posAr":  "فعل / اسم",
+                  "posEn":  "Verb / Noun"
+              },
+    "driver":  {
+                   "pronAr":  "دْرَايْفَر",
+                   "ar":  "سائق",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "drivers":  {
+                    "pronAr":  "دْرَايْفَرز",
+                    "ar":  "سائقون",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "duration":  {
+                     "pronAr":  "دْيُورِيشَن",
+                     "ar":  "مدة زمنية",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "each":  {
+                 "pronAr":  "إِيتش",
+                 "ar":  "كل",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "ear":  {
+                "pronAr":  "إِير",
+                "ar":  "أذن",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "early":  {
+                  "pronAr":  "إِيرْلِي",
+                  "ar":  "مبكراً",
+                  "posAr":  "ظرف / صفة",
+                  "posEn":  "Adverb"
+              },
+    "easy":  {
+                 "pronAr":  "إِيزِي",
+                 "ar":  "سهل",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "eat":  {
+                "pronAr":  "إِيت",
+                "ar":  "يأكل",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "eight":  {
+                  "pronAr":  "إِيت",
+                  "ar":  "ثمانية (8)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "eighteen":  {
+                     "pronAr":  "إِيتِين",
+                     "ar":  "ثمانية عشر (18)",
+                     "posAr":  "رقم",
+                     "posEn":  "Number"
+                 },
+    "eighty":  {
+                   "pronAr":  "إِيتِي",
+                   "ar":  "ثمانون (80)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "elbow":  {
+                  "pronAr":  "إِلْبُو",
+                  "ar":  "مرفق / كوع",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "eleven":  {
+                   "pronAr":  "إِلِيفَن",
+                   "ar":  "أحد عشر (11)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "else":  {
+                 "pronAr":  "إِلس",
+                 "ar":  "آخر / غير ذلك",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "end":  {
+                "pronAr":  "إِند",
+                "ar":  "ينتهي / نهاية",
+                "posAr":  "فعل / اسم",
+                "posEn":  "Verb"
+            },
+    "england":  {
+                    "pronAr":  "إِنغْلَند",
+                    "ar":  "إنجلترا",
+                    "posAr":  "اسم بلد",
+                    "posEn":  "Country"
+                },
+    "english":  {
+                    "pronAr":  "إِنغْلِش",
+                    "ar":  "اللغة الإنجليزية",
+                    "posAr":  "لغة",
+                    "posEn":  "Language"
+                },
+    "enough":  {
+                   "pronAr":  "إِنَف",
+                   "ar":  "كافٍ",
+                   "posAr":  "محدد",
+                   "posEn":  "Determiner"
+               },
+    "entrance":  {
+                     "pronAr":  "إِنْتْرَنس",
+                     "ar":  "مدخل",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "eraser":  {
+                   "pronAr":  "إِرِيزَر",
+                   "ar":  "ممحاة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "espresso":  {
+                     "pronAr":  "إِسْبْرِيسُو",
+                     "ar":  "قهوة إسبريسو",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "evening":  {
+                    "pronAr":  "إِيفْنِنغ",
+                    "ar":  "مساء",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "exception":  {
+                      "pronAr":  "إِكْسِبْشَن",
+                      "ar":  "استثناء",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "excuse":  {
+                   "pronAr":  "إِكْسْكْيُوز",
+                   "ar":  "اعذرني / لو سمحت",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "exercise":  {
+                     "pronAr":  "إِكْسَرسَايْز",
+                     "ar":  "تمرين",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "exit":  {
+                 "pronAr":  "إِكْسِت",
+                 "ar":  "مخرج",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "explain":  {
+                    "pronAr":  "إِكْسْبْلِين",
+                    "ar":  "يشرح",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "expressing":  {
+                       "pronAr":  "إِكْسْبْرِسِنغ",
+                       "ar":  "التعبير عن",
+                       "posAr":  "اسم",
+                       "posEn":  "Gerund"
+                   },
+    "expressions":  {
+                        "pronAr":  "إِكْسْبْرِشَنز",
+                        "ar":  "تعبيرات",
+                        "posAr":  "اسم جمع",
+                        "posEn":  "Plural Noun"
+                    },
+    "eye":  {
+                "pronAr":  "آي",
+                "ar":  "عين",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "eyebrow":  {
+                    "pronAr":  "آيْبْرَاو",
+                    "ar":  "حاجب",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "family":  {
+                   "pronAr":  "فَامِلِي",
+                   "ar":  "عائلة / أسرة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "far":  {
+                "pronAr":  "فَار",
+                "ar":  "بعيد",
+                "posAr":  "ظرف / صفة",
+                "posEn":  "Adverb"
+            },
+    "fashion":  {
+                    "pronAr":  "فَاشَن",
+                    "ar":  "أزياء / موضة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "father":  {
+                   "pronAr":  "فَاذَر",
+                   "ar":  "أب",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "favorite":  {
+                     "pronAr":  "فِيفْرِت",
+                     "ar":  "مفضّل",
+                     "posAr":  "صفة",
+                     "posEn":  "Adjective"
+                 },
+    "favourite":  {
+                      "pronAr":  "فِيفْرِت",
+                      "ar":  "مفضّل",
+                      "posAr":  "صفة",
+                      "posEn":  "Adjective"
+                  },
+    "february":  {
+                     "pronAr":  "فِيبْرُوَارِي",
+                     "ar":  "فبراير (شباط)",
+                     "posAr":  "اسم شهر",
+                     "posEn":  "Month"
+                 },
+    "felisha":  {
+                    "pronAr":  "فِيلِيشَا",
+                    "ar":  "فيليشا (اسم علم)",
+                    "posAr":  "اسم علم",
+                    "posEn":  "Proper Noun"
+                },
+    "female":  {
+                   "pronAr":  "فِيمِيل",
+                   "ar":  "أنثى",
+                   "posAr":  "اسم / صفة",
+                   "posEn":  "Noun / Adjective"
+               },
+    "ferry":  {
+                  "pronAr":  "فِيرِي",
+                  "ar":  "عبّارة (سفينة)",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "fever":  {
+                  "pronAr":  "فِيفَر",
+                  "ar":  "حُمّى / ارتفاع حرارة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "few":  {
+                "pronAr":  "فْيُو",
+                "ar":  "بضع / قليل",
+                "posAr":  "محدد",
+                "posEn":  "Determiner"
+            },
+    "fifteen":  {
+                    "pronAr":  "فِفْتِين",
+                    "ar":  "خمسة عشر (15)",
+                    "posAr":  "رقم",
+                    "posEn":  "Number"
+                },
+    "fifty":  {
+                  "pronAr":  "فِفْتِي",
+                  "ar":  "خمسون (50)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "firemen":  {
+                    "pronAr":  "فَايَرمِن",
+                    "ar":  "رجال الإطفاء",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "first":  {
+                  "pronAr":  "فِيرْسْت",
+                  "ar":  "أول",
+                  "posAr":  "عدد ترتيبي",
+                  "posEn":  "Ordinal"
+              },
+    "fish":  {
+                 "pronAr":  "فِش",
+                 "ar":  "سمكة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "five":  {
+                 "pronAr":  "فَايْف",
+                 "ar":  "خمسة (5)",
+                 "posAr":  "رقم",
+                 "posEn":  "Number"
+             },
+    "fixes":  {
+                  "pronAr":  "فِكْسِز",
+                  "ar":  "تصلح / يصلح",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "following":  {
+                      "pronAr":  "فُولُوِنغ",
+                      "ar":  "التالي / الآتي",
+                      "posAr":  "صفة",
+                      "posEn":  "Adjective"
+                  },
+    "foot":  {
+                 "pronAr":  "فُوت",
+                 "ar":  "قدم",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "football":  {
+                     "pronAr":  "فُوتْبُول",
+                     "ar":  "كرة القدم",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "for":  {
+                "pronAr":  "فُور",
+                "ar":  "لأجل / لمدة / لـ",
+                "posAr":  "حرف جر",
+                "posEn":  "Preposition"
+            },
+    "foreigner":  {
+                      "pronAr":  "فُورِنَر",
+                      "ar":  "أجنبي",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "forget":  {
+                   "pronAr":  "فُورْغِت",
+                   "ar":  "ينسى",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "forgotten":  {
+                      "pronAr":  "فُورْغُوتَن",
+                      "ar":  "نسي",
+                      "posAr":  "فعل",
+                      "posEn":  "Past Participle"
+                  },
+    "forty":  {
+                  "pronAr":  "فُورتِي",
+                  "ar":  "أربعون (40)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "four":  {
+                 "pronAr":  "فُور",
+                 "ar":  "أربعة (4)",
+                 "posAr":  "رقم",
+                 "posEn":  "Number"
+             },
+    "fourteen":  {
+                     "pronAr":  "فُورتِين",
+                     "ar":  "أربعة عشر (14)",
+                     "posAr":  "رقم",
+                     "posEn":  "Number"
+                 },
+    "fractions":  {
+                      "pronAr":  "فْرَاكْشَنز",
+                      "ar":  "الكسور",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "friday":  {
+                   "pronAr":  "فْرَايْدِي",
+                   "ar":  "الجمعة",
+                   "posAr":  "يوم",
+                   "posEn":  "Day"
+               },
+    "friend":  {
+                   "pronAr":  "فْرِند",
+                   "ar":  "صديق",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "friends":  {
+                    "pronAr":  "فْرِندز",
+                    "ar":  "أصدقاء",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "from":  {
+                 "pronAr":  "فْرُوم",
+                 "ar":  "من",
+                 "posAr":  "حرف جر",
+                 "posEn":  "Preposition"
+             },
+    "fun":  {
+                "pronAr":  "فَن",
+                "ar":  "مرح / وقت ممتع",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "gave":  {
+                 "pronAr":  "غِيف",
+                 "ar":  "أعطى",
+                 "posAr":  "فعل ماضٍ",
+                 "posEn":  "Past Verb"
+             },
+    "getting":  {
+                    "pronAr":  "غِتِنغ",
+                    "ar":  "التعرف / الحصول",
+                    "posAr":  "فعل",
+                    "posEn":  "Gerund"
+                },
+    "girl":  {
+                 "pronAr":  "غِيرْل",
+                 "ar":  "بنت / فتاة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "giving":  {
+                   "pronAr":  "غِفِنغ",
+                   "ar":  "إعطاء",
+                   "posAr":  "اسم",
+                   "posEn":  "Gerund"
+               },
+    "glass":  {
+                  "pronAr":  "غْلَاس",
+                  "ar":  "كوب / كأس",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "go":  {
+               "pronAr":  "غُو",
+               "ar":  "يذهب",
+               "posAr":  "فعل",
+               "posEn":  "Verb"
+           },
+    "gone":  {
+                 "pronAr":  "غُون",
+                 "ar":  "ذهب",
+                 "posAr":  "فعل",
+                 "posEn":  "Past Participle"
+             },
+    "good":  {
+                 "pronAr":  "غُود",
+                 "ar":  "جيد / طيّب",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "goodbye":  {
+                    "pronAr":  "غُودْبَاي",
+                    "ar":  "وداعاً / مع السلامة",
+                    "posAr":  "تحية",
+                    "posEn":  "Greeting"
+                },
+    "got":  {
+                "pronAr":  "غُوت",
+                "ar":  "حصل / لديه / معه",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "grammar":  {
+                    "pronAr":  "غْرَامَر",
+                    "ar":  "قواعد اللغة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "gramme":  {
+                   "pronAr":  "غْرَام",
+                   "ar":  "غرام",
+                   "posAr":  "وحدة قياس",
+                   "posEn":  "Unit"
+               },
+    "grandfather":  {
+                        "pronAr":  "غْرَاندْفَاذَر",
+                        "ar":  "جدّ",
+                        "posAr":  "اسم",
+                        "posEn":  "Noun"
+                    },
+    "grandfather\u0027s":  {
+                               "pronAr":  "غْرَاندْفَاذَرز",
+                               "ar":  "الخاص بجدي",
+                               "posAr":  "اسم ملكية",
+                               "posEn":  "Possessive"
+                           },
+    "grandmother":  {
+                        "pronAr":  "غْرَاندْمَذَر",
+                        "ar":  "جدّة",
+                        "posAr":  "اسم",
+                        "posEn":  "Noun"
+                    },
+    "green":  {
+                  "pronAr":  "غْرِين",
+                  "ar":  "أخضر",
+                  "posAr":  "لون",
+                  "posEn":  "Colour"
+              },
+    "groceries":  {
+                      "pronAr":  "غْرُوسَرِيز",
+                      "ar":  "مواد بقالة",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "ground":  {
+                   "pronAr":  "غْرَاوْند",
+                   "ar":  "ملعب / أرض",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "guided":  {
+                   "pronAr":  "غَايْدِد",
+                   "ar":  "برفقة مرشد",
+                   "posAr":  "صفة",
+                   "posEn":  "Adjective"
+               },
+    "had":  {
+                "pronAr":  "هَاد",
+                "ar":  "كان لديه",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "hair":  {
+                 "pronAr":  "هِير",
+                 "ar":  "شعر",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "half":  {
+                 "pronAr":  "هَاف",
+                 "ar":  "نصف",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "hand":  {
+                 "pronAr":  "هَاند",
+                 "ar":  "يد",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "hard":  {
+                 "pronAr":  "هَارد",
+                 "ar":  "بجد / باجتهاد",
+                 "posAr":  "ظرف / صفة",
+                 "posEn":  "Adverb"
+             },
+    "has":  {
+                "pronAr":  "هَاز",
+                "ar":  "لديه / يملك",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "hats":  {
+                 "pronAr":  "هَاتْس",
+                 "ar":  "قبعات",
+                 "posAr":  "اسم جمع",
+                 "posEn":  "Plural Noun"
+             },
+    "have":  {
+                 "pronAr":  "هَاف",
+                 "ar":  "يملك / لديه / يتناول",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "he":  {
+               "pronAr":  "هِي",
+               "ar":  "هو",
+               "posAr":  "ضمير",
+               "posEn":  "Pronoun"
+           },
+    "head":  {
+                 "pronAr":  "هِد",
+                 "ar":  "رأس",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "heart":  {
+                  "pronAr":  "هَارت",
+                  "ar":  "قلب",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "hello":  {
+                  "pronAr":  "هَلُو",
+                  "ar":  "مرحباً",
+                  "posAr":  "تحية",
+                  "posEn":  "Greeting"
+              },
+    "help":  {
+                 "pronAr":  "هِلب",
+                 "ar":  "يساعد",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "helps":  {
+                  "pronAr":  "هِلْبس",
+                  "ar":  "تساعد / يساعد",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "her":  {
+                "pronAr":  "هِير",
+                "ar":  "الخاص بها",
+                "posAr":  "ضمير ملكية",
+                "posEn":  "Possessive"
+            },
+    "here":  {
+                 "pronAr":  "هِير",
+                 "ar":  "هنا",
+                 "posAr":  "ظرف مكان",
+                 "posEn":  "Adverb"
+             },
+    "hi":  {
+               "pronAr":  "هَاي",
+               "ar":  "أهلاً / مرحباً",
+               "posAr":  "تحية",
+               "posEn":  "Greeting"
+           },
+    "hide":  {
+                 "pronAr":  "هَايْد",
+                 "ar":  "يختبئ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "high":  {
+                 "pronAr":  "هَاي",
+                 "ar":  "ثانوي / عالٍ",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "him":  {
+                "pronAr":  "هِم",
+                "ar":  "هو (مفعول به)",
+                "posAr":  "ضمير",
+                "posEn":  "Pronoun"
+            },
+    "his":  {
+                "pronAr":  "هِز",
+                "ar":  "الخاص به",
+                "posAr":  "ضمير ملكية",
+                "posEn":  "Possessive"
+            },
+    "holiday":  {
+                    "pronAr":  "هُولِدِي",
+                    "ar":  "إجازة / عطلة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "home":  {
+                 "pronAr":  "هُوم",
+                 "ar":  "المنزل / البيت",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "hospital":  {
+                     "pronAr":  "هُوسْبِتَل",
+                     "ar":  "مستشفى",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "hotel":  {
+                  "pronAr":  "هُوتِيل",
+                  "ar":  "فندق",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "hours":  {
+                  "pronAr":  "آوَرْز",
+                  "ar":  "ساعات",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "house":  {
+                  "pronAr":  "هَاوْس",
+                  "ar":  "منزل / بيت",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "how":  {
+                "pronAr":  "هَاو",
+                "ar":  "كيف / كم",
+                "posAr":  "أداة استفهام",
+                "posEn":  "Question Word"
+            },
+    "hundred":  {
+                    "pronAr":  "هَندْرِد",
+                    "ar":  "مئة (100)",
+                    "posAr":  "رقم",
+                    "posEn":  "Number"
+                },
+    "hurts":  {
+                  "pronAr":  "هِيرْتس",
+                  "ar":  "يؤلم",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "husband":  {
+                    "pronAr":  "هَزْبَند",
+                    "ar":  "زوج",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "hussien":  {
+                    "pronAr":  "حُسَين",
+                    "ar":  "حسين (اسم المؤلف)",
+                    "posAr":  "اسم علم",
+                    "posEn":  "Proper Noun"
+                },
+    "hut":  {
+                "pronAr":  "هَت",
+                "ar":  "كوخ (اسم مطعم Burger Hut)",
+                "posAr":  "اسم علم",
+                "posEn":  "Proper Noun"
+            },
+    "i":  {
+              "pronAr":  "آي",
+              "ar":  "أنا",
+              "posAr":  "ضمير",
+              "posEn":  "Pronoun"
+          },
+    "i\u0027d":  {
+                     "pronAr":  "آيْد",
+                     "ar":  "أودّ (اختصار I would)",
+                     "posAr":  "اختصار",
+                     "posEn":  "Contraction"
+                 },
+    "i\u0027ll":  {
+                      "pronAr":  "آيْل",
+                      "ar":  "سوف (اختصار I will)",
+                      "posAr":  "اختصار",
+                      "posEn":  "Contraction"
+                  },
+    "i\u0027m":  {
+                     "pronAr":  "آيْم",
+                     "ar":  "أنا أكون (اختصار I am)",
+                     "posAr":  "اختصار",
+                     "posEn":  "Contraction"
+                 },
+    "improve":  {
+                    "pronAr":  "إِمْبْرُوف",
+                    "ar":  "يحسّن / يطوّر",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "in":  {
+               "pronAr":  "إِن",
+               "ar":  "في / داخل",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "inch":  {
+                 "pronAr":  "إِنْتْش",
+                 "ar":  "بوصة / إنش",
+                 "posAr":  "وحدة قياس",
+                 "posEn":  "Unit"
+             },
+    "included":  {
+                     "pronAr":  "إِنْكْلُودِد",
+                     "ar":  "مشمول / متضمن",
+                     "posAr":  "صفة",
+                     "posEn":  "Adjective"
+                 },
+    "inside":  {
+                   "pronAr":  "إِنْسَايْد",
+                   "ar":  "في الداخل",
+                   "posAr":  "ظرف",
+                   "posEn":  "Adverb"
+               },
+    "introduce":  {
+                      "pronAr":  "إِنْتْرَدْيُوس",
+                      "ar":  "قدّم نفسك",
+                      "posAr":  "فعل",
+                      "posEn":  "Verb"
+                  },
+    "is":  {
+               "pronAr":  "إِز",
+               "ar":  "يكون / هي / هو",
+               "posAr":  "فعل",
+               "posEn":  "Verb"
+           },
+    "it":  {
+               "pronAr":  "إِت",
+               "ar":  "هو / هي (لغير العاقل)",
+               "posAr":  "ضمير",
+               "posEn":  "Pronoun"
+           },
+    "it\u0027s":  {
+                      "pronAr":  "إِتس",
+                      "ar":  "إنه / إنها (اختصار It is)",
+                      "posAr":  "اختصار",
+                      "posEn":  "Contraction"
+                  },
+    "jacket":  {
+                   "pronAr":  "جَاكِت",
+                   "ar":  "سترة / جاكيت",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "jackets":  {
+                    "pronAr":  "جَاكِتس",
+                    "ar":  "سترات / معاطف",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "jail":  {
+                 "pronAr":  "جِيل",
+                 "ar":  "سجن",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "january":  {
+                    "pronAr":  "جَانْيُورِي",
+                    "ar":  "يناير (كانون الثاني)",
+                    "posAr":  "اسم شهر",
+                    "posEn":  "Month"
+                },
+    "jar":  {
+                "pronAr":  "جَار",
+                "ar":  "برطمان / وعاء زجاجي",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "jeans":  {
+                  "pronAr":  "جِينز",
+                  "ar":  "بنطال جينز",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "jenifer":  {
+                    "pronAr":  "جِنِيفَر",
+                    "ar":  "جينيفر (اسم علم)",
+                    "posAr":  "اسم علم",
+                    "posEn":  "Proper Noun"
+                },
+    "job":  {
+                "pronAr":  "جُوب",
+                "ar":  "وظيفة / عمل",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "john":  {
+                 "pronAr":  "جُون",
+                 "ar":  "جون (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "joined":  {
+                   "pronAr":  "جُويْند",
+                   "ar":  "التحق بـ",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "juice":  {
+                  "pronAr":  "جُوس",
+                  "ar":  "عصير",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "july":  {
+                 "pronAr":  "جُولَاي",
+                 "ar":  "يوليو (تموز)",
+                 "posAr":  "اسم شهر",
+                 "posEn":  "Month"
+             },
+    "june":  {
+                 "pronAr":  "جُون",
+                 "ar":  "يونيو (حزيران)",
+                 "posAr":  "اسم شهر",
+                 "posEn":  "Month"
+             },
+    "just":  {
+                 "pronAr":  "جَسْت",
+                 "ar":  "فقط / للتو",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "karla":  {
+                  "pronAr":  "كَارْلَا",
+                  "ar":  "كارلا (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "keep":  {
+                 "pronAr":  "كِيب",
+                 "ar":  "يستمر / يحافظ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "keyboard":  {
+                     "pronAr":  "كِيبُورد",
+                     "ar":  "لوحة المفاتيح",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "kids":  {
+                 "pronAr":  "كِدز",
+                 "ar":  "أطفال / طلاب",
+                 "posAr":  "اسم جمع",
+                 "posEn":  "Plural Noun"
+             },
+    "kilogramme":  {
+                       "pronAr":  "كِيلُوغْرَام",
+                       "ar":  "كيلوغرام",
+                       "posAr":  "وحدة قياس",
+                       "posEn":  "Unit"
+                   },
+    "kilometer":  {
+                      "pronAr":  "كِيلُومِيتَر",
+                      "ar":  "كيلومتر",
+                      "posAr":  "وحدة قياس",
+                      "posEn":  "Unit"
+                  },
+    "kilometre":  {
+                      "pronAr":  "كِيلُومِيتَر",
+                      "ar":  "كيلومتر",
+                      "posAr":  "وحدة قياس",
+                      "posEn":  "Unit"
+                  },
+    "kind":  {
+                 "pronAr":  "كَايْند",
+                 "ar":  "طيّب / عطوف",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "kissed":  {
+                   "pronAr":  "كِست",
+                   "ar":  "قبّل",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "klim":  {
+                 "pronAr":  "كْلِيم",
+                 "ar":  "كليم (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "knee":  {
+                 "pronAr":  "نِي",
+                 "ar":  "ركبة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "know":  {
+                 "pronAr":  "نُو",
+                 "ar":  "يعرف",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "lady":  {
+                 "pronAr":  "لِيدِي",
+                 "ar":  "سيدة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "language":  {
+                     "pronAr":  "لَانغْوِدج",
+                     "ar":  "لغة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "larger":  {
+                   "pronAr":  "لَارْجَر",
+                   "ar":  "أكبر",
+                   "posAr":  "صفة مقارنة",
+                   "posEn":  "Comparative"
+               },
+    "last":  {
+                 "pronAr":  "لَاسْت",
+                 "ar":  "الأخير / الماضي",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "late":  {
+                 "pronAr":  "لِيت",
+                 "ar":  "متأخر / متأخراً",
+                 "posAr":  "صفة / ظرف",
+                 "posEn":  "Adjective / Adverb"
+             },
+    "later":  {
+                  "pronAr":  "لِيتَر",
+                  "ar":  "لاحقاً",
+                  "posAr":  "ظرف",
+                  "posEn":  "Adverb"
+              },
+    "leap":  {
+                 "pronAr":  "لِيب",
+                 "ar":  "كبيسة (في leap year)",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "left":  {
+                 "pronAr":  "لِفت",
+                 "ar":  "يسار",
+                 "posAr":  "اتجاه",
+                 "posEn":  "Direction"
+             },
+    "leg":  {
+                "pronAr":  "لِغ",
+                "ar":  "ساق",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "length":  {
+                   "pronAr":  "لِنغْث",
+                   "ar":  "طول",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "less":  {
+                 "pronAr":  "لِس",
+                 "ar":  "أقل",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "lesson":  {
+                   "pronAr":  "لِسَن",
+                   "ar":  "درس",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "letter-box":  {
+                       "pronAr":  "لِتَربُوكس",
+                       "ar":  "صندوق بريد",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "lies":  {
+                 "pronAr":  "لَايْز",
+                 "ar":  "يستلقي",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "lifeguard":  {
+                      "pronAr":  "لَايْفْغَارد",
+                      "ar":  "منقذ سباحة",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "like":  {
+                 "pronAr":  "لَايْك",
+                 "ar":  "يحب / يرغب",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "list":  {
+                 "pronAr":  "لِست",
+                 "ar":  "قائمة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "listen":  {
+                   "pronAr":  "لِسَن",
+                   "ar":  "استمع",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "listening":  {
+                      "pronAr":  "لِسْنِنغ",
+                      "ar":  "الاستماع",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "litre":  {
+                  "pronAr":  "لِيتَر",
+                  "ar":  "لتر",
+                  "posAr":  "وحدة قياس",
+                  "posEn":  "Unit"
+              },
+    "little":  {
+                   "pronAr":  "لِتِل",
+                   "ar":  "قليل / قليلاً",
+                   "posAr":  "صفة / ظرف",
+                   "posEn":  "Adjective"
+               },
+    "live":  {
+                 "pronAr":  "لِف",
+                 "ar":  "يعيش / يسكن",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "london":  {
+                   "pronAr":  "لَندَن",
+                   "ar":  "لندن",
+                   "posAr":  "مدينة",
+                   "posEn":  "City"
+               },
+    "long":  {
+                 "pronAr":  "لُونغ",
+                 "ar":  "طويل",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "look":  {
+                 "pronAr":  "لُوك",
+                 "ar":  "انظر",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "looking":  {
+                    "pronAr":  "لُوكِنغ",
+                    "ar":  "يبحث / ينظر",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "lot":  {
+                "pronAr":  "لُوت",
+                "ar":  "كثير",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "love":  {
+                 "pronAr":  "لَف",
+                 "ar":  "يحب",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "luggage":  {
+                    "pronAr":  "لَغِدج",
+                    "ar":  "أمتعة السفر",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "making":  {
+                   "pronAr":  "مِيكِنغ",
+                   "ar":  "تكوين / اتخاذ",
+                   "posAr":  "اسم",
+                   "posEn":  "Gerund"
+               },
+    "male":  {
+                 "pronAr":  "مِيل",
+                 "ar":  "ذكر",
+                 "posAr":  "اسم / صفة",
+                 "posEn":  "Noun / Adjective"
+             },
+    "man":  {
+                "pronAr":  "مَان",
+                "ar":  "رجل",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "managers":  {
+                     "pronAr":  "مَانِجَرز",
+                     "ar":  "المديرون",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "many":  {
+                 "pronAr":  "مِنِي",
+                 "ar":  "كثير / كم العدد",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "march":  {
+                  "pronAr":  "مَارْتْش",
+                  "ar":  "مارس (آذار)",
+                  "posAr":  "اسم شهر",
+                  "posEn":  "Month"
+              },
+    "mark":  {
+                 "pronAr":  "مَارك",
+                 "ar":  "حدّد / علّم",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "married":  {
+                    "pronAr":  "مَارِيد",
+                    "ar":  "تزوّج",
+                    "posAr":  "فعل ماضٍ",
+                    "posEn":  "Past Verb"
+                },
+    "match":  {
+                  "pronAr":  "مَاتْش",
+                  "ar":  "طابق / صِل",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "may":  {
+                "pronAr":  "مِي",
+                "ar":  "مايو (أيار)",
+                "posAr":  "اسم شهر",
+                "posEn":  "Month"
+            },
+    "me":  {
+               "pronAr":  "مِي",
+               "ar":  "أنا (مفعول به)",
+               "posAr":  "ضمير",
+               "posEn":  "Pronoun"
+           },
+    "mechanic":  {
+                     "pronAr":  "مِيكَانِك",
+                     "ar":  "ميكانيكي",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "mechanics":  {
+                      "pronAr":  "مِيكَانِكس",
+                      "ar":  "الميكانيكيون",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "meet":  {
+                 "pronAr":  "مِيت",
+                 "ar":  "يقابل / يلتقي",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "menu":  {
+                 "pronAr":  "مِنْيُو",
+                 "ar":  "قائمة الطعام",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "met":  {
+                "pronAr":  "مِت",
+                "ar":  "قابل / التقى",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "metre":  {
+                  "pronAr":  "مِيتَر",
+                  "ar":  "متر",
+                  "posAr":  "وحدة قياس",
+                  "posEn":  "Unit"
+              },
+    "mike":  {
+                 "pronAr":  "مَايْك",
+                 "ar":  "مايك (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "mile":  {
+                 "pronAr":  "مَايْل",
+                 "ar":  "ميل (وحدة مسافة)",
+                 "posAr":  "وحدة قياس",
+                 "posEn":  "Unit"
+             },
+    "military":  {
+                     "pronAr":  "مِلِتَرِي",
+                     "ar":  "عسكري",
+                     "posAr":  "صفة",
+                     "posEn":  "Adjective"
+                 },
+    "milk":  {
+                 "pronAr":  "مِلك",
+                 "ar":  "حليب",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "minutes":  {
+                    "pronAr":  "مِنِتس",
+                    "ar":  "دقائق",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "models":  {
+                   "pronAr":  "مُودِلز",
+                   "ar":  "عارضو أزياء",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "mohamed":  {
+                    "pronAr":  "مُحَمَّد",
+                    "ar":  "محمد (اسم المؤلف)",
+                    "posAr":  "اسم علم",
+                    "posEn":  "Proper Noun"
+                },
+    "mom":  {
+                "pronAr":  "مَام",
+                "ar":  "أم / ماما",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "monday":  {
+                   "pronAr":  "مَندِي",
+                   "ar":  "الإثنين",
+                   "posAr":  "يوم",
+                   "posEn":  "Day"
+               },
+    "money":  {
+                  "pronAr":  "مَنِي",
+                  "ar":  "مال / نقود",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "monitor":  {
+                    "pronAr":  "مُونِتَر",
+                    "ar":  "شاشة الحاسوب",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "month":  {
+                  "pronAr":  "مَنث",
+                  "ar":  "شهر",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "months":  {
+                   "pronAr":  "مَنثس",
+                   "ar":  "أشهر",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "more":  {
+                 "pronAr":  "مُور",
+                 "ar":  "أكثر / مزيد",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "morning":  {
+                    "pronAr":  "مُورنِنغ",
+                    "ar":  "صباح",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "most":  {
+                 "pronAr":  "مُوسْت",
+                 "ar":  "معظم",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "mother":  {
+                   "pronAr":  "مَذَر",
+                   "ar":  "أم",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "mouse":  {
+                  "pronAr":  "مَاوْس",
+                  "ar":  "فأرة الحاسوب",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "mouth":  {
+                  "pronAr":  "مَاوْث",
+                  "ar":  "فم",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "much":  {
+                 "pronAr":  "مَتش",
+                 "ar":  "كثير / كم (للكمية والسعر)",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "mum":  {
+                "pronAr":  "مَم",
+                "ar":  "أم / ماما",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "music":  {
+                  "pronAr":  "مْيُوزِك",
+                  "ar":  "موسيقى",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "my":  {
+               "pronAr":  "مَاي",
+               "ar":  "الخاص بي",
+               "posAr":  "ضمير ملكية",
+               "posEn":  "Possessive"
+           },
+    "name":  {
+                 "pronAr":  "نِيم",
+                 "ar":  "اسم",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "nearest":  {
+                    "pronAr":  "نِيرِسْت",
+                    "ar":  "الأقرب",
+                    "posAr":  "صفة تفضيل",
+                    "posEn":  "Superlative"
+                },
+    "neck":  {
+                 "pronAr":  "نِك",
+                 "ar":  "رقبة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "need":  {
+                 "pronAr":  "نِيد",
+                 "ar":  "يحتاج",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "new":  {
+                "pronAr":  "نْيُو",
+                "ar":  "جديد (أو نيويورك)",
+                "posAr":  "صفة",
+                "posEn":  "Adjective"
+            },
+    "next":  {
+                 "pronAr":  "نِكْست",
+                 "ar":  "القادم / التالي",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "nice":  {
+                 "pronAr":  "نَايْس",
+                 "ar":  "لطيف / سعيد بـ",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "niece":  {
+                  "pronAr":  "نِيس",
+                  "ar":  "ابنة الأخ أو الأخت",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "nights":  {
+                   "pronAr":  "نَايْتس",
+                   "ar":  "ليالٍ",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "nine":  {
+                 "pronAr":  "نَايْن",
+                 "ar":  "تسعة (9)",
+                 "posAr":  "رقم",
+                 "posEn":  "Number"
+             },
+    "nineteen":  {
+                     "pronAr":  "نَايْنْتِين",
+                     "ar":  "تسعة عشر (19)",
+                     "posAr":  "رقم",
+                     "posEn":  "Number"
+                 },
+    "ninety":  {
+                   "pronAr":  "نَايْنْتِي",
+                   "ar":  "تسعون (90)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "no":  {
+               "pronAr":  "نُو",
+               "ar":  "لا",
+               "posAr":  "كلمة نفي",
+               "posEn":  "Adverb"
+           },
+    "nose":  {
+                 "pronAr":  "نُوز",
+                 "ar":  "أنف",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "noses":  {
+                  "pronAr":  "نُوزِز",
+                  "ar":  "أنوف",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "not":  {
+                "pronAr":  "نُوت",
+                "ar":  "ليس / لا",
+                "posAr":  "أداة نفي",
+                "posEn":  "Adverb"
+            },
+    "note":  {
+                 "pronAr":  "نُوت",
+                 "ar":  "دفتر ملاحظات",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "november":  {
+                     "pronAr":  "نُوفِمْبَر",
+                     "ar":  "نوفمبر (تشرين الثاني)",
+                     "posAr":  "اسم شهر",
+                     "posEn":  "Month"
+                 },
+    "now":  {
+                "pronAr":  "نَاو",
+                "ar":  "الآن",
+                "posAr":  "ظرف زمان",
+                "posEn":  "Adverb"
+            },
+    "number":  {
+                   "pronAr":  "نَمْبَر",
+                   "ar":  "رقم",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "nurse":  {
+                  "pronAr":  "نِيرْس",
+                  "ar":  "ممرضة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "nurses":  {
+                   "pronAr":  "نِيرْسِز",
+                   "ar":  "ممرضات",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "o\u0027clock":  {
+                         "pronAr":  "أُوكْلُوك",
+                         "ar":  "تماماً (للساعة)",
+                         "posAr":  "ظرف",
+                         "posEn":  "Adverb"
+                     },
+    "october":  {
+                    "pronAr":  "أُوكْتُوبَر",
+                    "ar":  "أكتوبر (تشرين الأول)",
+                    "posAr":  "اسم شهر",
+                    "posEn":  "Month"
+                },
+    "of":  {
+               "pronAr":  "أُوف",
+               "ar":  "من / الـ",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "offer":  {
+                  "pronAr":  "أُوفَر",
+                  "ar":  "يعرض / يقدم",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "office":  {
+                   "pronAr":  "أُوفِس",
+                   "ar":  "مكتب",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "oh":  {
+               "pronAr":  "أُو",
+               "ar":  "أوه (تعبير دهشة)",
+               "posAr":  "تعجب",
+               "posEn":  "Interjection"
+           },
+    "oil":  {
+                "pronAr":  "أُويْل",
+                "ar":  "زيت",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "old":  {
+                "pronAr":  "أُولْد",
+                "ar":  "العمر / كبير",
+                "posAr":  "صفة",
+                "posEn":  "Adjective"
+            },
+    "on":  {
+               "pronAr":  "أُون",
+               "ar":  "على / فوق / في (للأيام)",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "one":  {
+                "pronAr":  "وَن",
+                "ar":  "واحد (1)",
+                "posAr":  "رقم",
+                "posEn":  "Number"
+            },
+    "ooh":  {
+                "pronAr":  "أُوه",
+                "ar":  "أوه (تعاطف)",
+                "posAr":  "تعجب",
+                "posEn":  "Interjection"
+            },
+    "open":  {
+                 "pronAr":  "أُوبِن",
+                 "ar":  "مفتوح",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "or":  {
+               "pronAr":  "أُور",
+               "ar":  "أو",
+               "posAr":  "حرف عطف",
+               "posEn":  "Conjunction"
+           },
+    "orange":  {
+                   "pronAr":  "أُورِنْج",
+                   "ar":  "برتقالي / برتقال",
+                   "posAr":  "لون / فاكهة",
+                   "posEn":  "Colour / Fruit"
+               },
+    "oranges":  {
+                    "pronAr":  "أُورِنْجِز",
+                    "ar":  "البرتقال",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "ordering":  {
+                     "pronAr":  "أُورْدَرِنغ",
+                     "ar":  "الطلب (في مطعم أو متجر)",
+                     "posAr":  "اسم",
+                     "posEn":  "Gerund"
+                 },
+    "other":  {
+                  "pronAr":  "أَذَر",
+                  "ar":  "أخرى / آخر",
+                  "posAr":  "صفة",
+                  "posEn":  "Adjective"
+              },
+    "out":  {
+                "pronAr":  "آوْت",
+                "ar":  "خارج",
+                "posAr":  "ظرف",
+                "posEn":  "Adverb"
+            },
+    "outside":  {
+                    "pronAr":  "آوْتْسَايْد",
+                    "ar":  "في الخارج / من الخارج",
+                    "posAr":  "ظرف",
+                    "posEn":  "Adverb"
+                },
+    "over":  {
+                 "pronAr":  "أُوفَر",
+                 "ar":  "في الأمر (في think it over)",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "pablo":  {
+                  "pronAr":  "بَابْلُو",
+                  "ar":  "بابلو (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "paint":  {
+                  "pronAr":  "بِينْت",
+                  "ar":  "طلاء / دهان",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "painters":  {
+                     "pronAr":  "بِينْتَرز",
+                     "ar":  "دهّانون / رسامون",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "pair":  {
+                 "pronAr":  "بِير",
+                 "ar":  "ثنائي (عمل ثنائي)",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "pants":  {
+                  "pronAr":  "بَانتْس",
+                  "ar":  "بنطال",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "paper":  {
+                  "pronAr":  "بِيبَر",
+                  "ar":  "ورقة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "pardon":  {
+                   "pronAr":  "بَارْدَن",
+                   "ar":  "عفواً؟ (أعد من فضلك)",
+                   "posAr":  "تعبير",
+                   "posEn":  "Expression"
+               },
+    "parents":  {
+                    "pronAr":  "بِيرَنتس",
+                    "ar":  "الوالدان",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "park":  {
+                 "pronAr":  "بَارك",
+                 "ar":  "يركن السيارة",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "partner":  {
+                    "pronAr":  "بَارْتْنَر",
+                    "ar":  "شريك / زميل",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "parts":  {
+                  "pronAr":  "بَارْتس",
+                  "ar":  "أجزاء",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "passage":  {
+                    "pronAr":  "بَاسِدج",
+                    "ar":  "فقرة / نص",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "patience":  {
+                     "pronAr":  "بِيشَنس",
+                     "ar":  "صبر",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "patient":  {
+                    "pronAr":  "بِيشَنت",
+                    "ar":  "مريض",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "patients":  {
+                     "pronAr":  "بِيشَنتس",
+                     "ar":  "مرضى",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "pen":  {
+                "pronAr":  "بِن",
+                "ar":  "قلم حبر",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "people":  {
+                   "pronAr":  "بِيبِل",
+                   "ar":  "ناس / أشخاص",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "peter":  {
+                  "pronAr":  "بِيتَر",
+                  "ar":  "بيتر (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "petrol":  {
+                   "pronAr":  "بِتْرُول",
+                   "ar":  "بنزين / وقود",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "phone":  {
+                  "pronAr":  "فُون",
+                  "ar":  "هاتف",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "piece":  {
+                  "pronAr":  "بِيس",
+                  "ar":  "قطعة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "pills":  {
+                  "pronAr":  "بِلْز",
+                  "ar":  "حبوب دواء",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "pilots":  {
+                   "pronAr":  "بَايْلَوتس",
+                   "ar":  "طيارون",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "place":  {
+                  "pronAr":  "بْلِيس",
+                  "ar":  "مكان / منزل",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "plane":  {
+                  "pronAr":  "بْلِين",
+                  "ar":  "طائرة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "plans":  {
+                  "pronAr":  "بْلَانز",
+                  "ar":  "خطط",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "plastic":  {
+                    "pronAr":  "بْلَاسْتِك",
+                    "ar":  "بلاستيكي",
+                    "posAr":  "صفة",
+                    "posEn":  "Adjective"
+                },
+    "please":  {
+                   "pronAr":  "بْلِيز",
+                   "ar":  "من فضلك",
+                   "posAr":  "تعبير مهذب",
+                   "posEn":  "Expression"
+               },
+    "point":  {
+                  "pronAr":  "بُويْنت",
+                  "ar":  "أشِر",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "pointed":  {
+                    "pronAr":  "بُويْنْتِد",
+                    "ar":  "أرشد / وجّه",
+                    "posAr":  "فعل ماضٍ",
+                    "posEn":  "Past Verb"
+                },
+    "police":  {
+                   "pronAr":  "بُولِيس",
+                   "ar":  "شرطة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "policeman":  {
+                      "pronAr":  "بُولِيسْمَان",
+                      "ar":  "شرطي",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "policemen":  {
+                      "pronAr":  "بُولِيسْمِن",
+                      "ar":  "رجال شرطة",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "pool":  {
+                 "pronAr":  "بُول",
+                 "ar":  "مسبح",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "post":  {
+                 "pronAr":  "بُوسْت",
+                 "ar":  "بريد",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "pound":  {
+                  "pronAr":  "بَاوْند",
+                  "ar":  "رطل / باوند",
+                  "posAr":  "وحدة قياس",
+                  "posEn":  "Unit"
+              },
+    "practice":  {
+                     "pronAr":  "بْرَاكْتِس",
+                     "ar":  "ممارسة / تدرّب",
+                     "posAr":  "اسم / فعل",
+                     "posEn":  "Noun / Verb"
+                 },
+    "prepared":  {
+                     "pronAr":  "بْرِيبِيرد",
+                     "ar":  "أُعدّ بواسطة",
+                     "posAr":  "فعل",
+                     "posEn":  "Past Participle"
+                 },
+    "prepositions":  {
+                         "pronAr":  "بْرِبُوزِشَنز",
+                         "ar":  "حروف الجر",
+                         "posAr":  "اسم جمع",
+                         "posEn":  "Plural Noun"
+                     },
+    "price":  {
+                  "pronAr":  "بْرَايْس",
+                  "ar":  "السعر",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "printer":  {
+                    "pronAr":  "بْرِنْتَر",
+                    "ar":  "طابعة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "prisoners":  {
+                      "pronAr":  "بْرِزَنَرز",
+                      "ar":  "سجناء",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "prospectus":  {
+                       "pronAr":  "بْرُوسْبِكْتَس",
+                       "ar":  "نشرة تعريفية / كتيّب",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "protect":  {
+                    "pronAr":  "بْرُوتِكت",
+                    "ar":  "يحمي",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "quantity":  {
+                     "pronAr":  "كْوُونتِتِي",
+                     "ar":  "الكمية",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "quarter":  {
+                    "pronAr":  "كْوُوتَر",
+                    "ar":  "ربع (1/4)",
+                    "posAr":  "كسر",
+                    "posEn":  "Fraction"
+                },
+    "question":  {
+                     "pronAr":  "كْوِسْتْشَن",
+                     "ar":  "سؤال",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "questions":  {
+                      "pronAr":  "كْوِسْتْشَنز",
+                      "ar":  "أسئلة",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "quite":  {
+                  "pronAr":  "كْوَايْت",
+                  "ar":  "تماماً / إلى حد كبير",
+                  "posAr":  "ظرف",
+                  "posEn":  "Adverb"
+              },
+    "raincoat":  {
+                     "pronAr":  "رِينْكُوت",
+                     "ar":  "معطف مطر",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "read":  {
+                 "pronAr":  "رِيد",
+                 "ar":  "اقرأ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "reading":  {
+                    "pronAr":  "رِيدِنغ",
+                    "ar":  "قراءة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "regular":  {
+                    "pronAr":  "رِيغْيُولَر",
+                    "ar":  "عادي / معتاد",
+                    "posAr":  "صفة",
+                    "posEn":  "Adjective"
+                },
+    "repeat":  {
+                   "pronAr":  "رِيبِيت",
+                   "ar":  "كرّر / أعد",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "restaurant":  {
+                       "pronAr":  "رِسْتْرُونت",
+                       "ar":  "مطعم",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "retailer":  {
+                     "pronAr":  "رِيتِيلَر",
+                     "ar":  "بائع / تاجر تجزئة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "retired":  {
+                    "pronAr":  "رِيتَايَرد",
+                    "ar":  "تقاعد",
+                    "posAr":  "فعل ماضٍ",
+                    "posEn":  "Past Verb"
+                },
+    "rewrite":  {
+                    "pronAr":  "رِيرَايْت",
+                    "ar":  "أعد كتابة",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "ride":  {
+                 "pronAr":  "رَايْد",
+                 "ar":  "رحلة (بالحافلة)",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "right":  {
+                  "pronAr":  "رَايْت",
+                  "ar":  "يمين / صحيح",
+                  "posAr":  "اتجاه / صفة",
+                  "posEn":  "Direction / Adverb"
+              },
+    "road":  {
+                 "pronAr":  "رُود",
+                 "ar":  "طريق / شارع",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "round":  {
+                  "pronAr":  "رَاوْند",
+                  "ar":  "عند / حول",
+                  "posAr":  "حرف جر",
+                  "posEn":  "Preposition"
+              },
+    "ruler":  {
+                  "pronAr":  "رُولَر",
+                  "ar":  "مسطرة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "said":  {
+                 "pronAr":  "سِد",
+                 "ar":  "قال",
+                 "posAr":  "فعل ماضٍ",
+                 "posEn":  "Past Verb"
+             },
+    "sam":  {
+                "pronAr":  "سَام",
+                "ar":  "سام (اسم علم)",
+                "posAr":  "اسم علم",
+                "posEn":  "Proper Noun"
+            },
+    "sam\u0027s":  {
+                       "pronAr":  "سَامْز",
+                       "ar":  "الخاص بـ سام",
+                       "posAr":  "اسم ملكية",
+                       "posEn":  "Possessive"
+                   },
+    "sara":  {
+                 "pronAr":  "سَارَة",
+                 "ar":  "سارة (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "sarah":  {
+                  "pronAr":  "سَارَة",
+                  "ar":  "سارة (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "sat":  {
+                "pronAr":  "سَات",
+                "ar":  "جلس",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "saturday":  {
+                     "pronAr":  "سَاتَردِي",
+                     "ar":  "السبت",
+                     "posAr":  "يوم",
+                     "posEn":  "Day"
+                 },
+    "say":  {
+                "pronAr":  "سِي",
+                "ar":  "يقول",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "school":  {
+                   "pronAr":  "سْكُول",
+                   "ar":  "مدرسة",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "second":  {
+                   "pronAr":  "سِكُند",
+                   "ar":  "الثاني",
+                   "posAr":  "عدد ترتيبي",
+                   "posEn":  "Ordinal"
+               },
+    "secretary":  {
+                      "pronAr":  "سِكْرِتَرِي",
+                      "ar":  "سكرتيرة / سكرتير",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "see":  {
+                "pronAr":  "سِي",
+                "ar":  "يرى",
+                "posAr":  "فعل",
+                "posEn":  "Verb"
+            },
+    "seeing":  {
+                   "pronAr":  "سِيِنغ",
+                   "ar":  "مشاهدة (جولات سياحية)",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "seen":  {
+                 "pronAr":  "سِين",
+                 "ar":  "رأى",
+                 "posAr":  "فعل",
+                 "posEn":  "Past Participle"
+             },
+    "sells":  {
+                  "pronAr":  "سِلز",
+                  "ar":  "تبيع / يبيع",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "sentence":  {
+                     "pronAr":  "سِنْتَنس",
+                     "ar":  "جملة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "sentences":  {
+                      "pronAr":  "سِنْتَنسِز",
+                      "ar":  "جمل",
+                      "posAr":  "اسم جمع",
+                      "posEn":  "Plural Noun"
+                  },
+    "september":  {
+                      "pronAr":  "سِبْتِمْبَر",
+                      "ar":  "سبتمبر (أيلول)",
+                      "posAr":  "اسم شهر",
+                      "posEn":  "Month"
+                  },
+    "serves":  {
+                   "pronAr":  "سِيرْفز",
+                   "ar":  "يخدم",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "service":  {
+                    "pronAr":  "سِيرْفِس",
+                    "ar":  "الخدمة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "seven":  {
+                  "pronAr":  "سِفَن",
+                  "ar":  "سبعة (7)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "seventeen":  {
+                      "pronAr":  "سِفَنْتِين",
+                      "ar":  "سبعة عشر (17)",
+                      "posAr":  "رقم",
+                      "posEn":  "Number"
+                  },
+    "seventy":  {
+                    "pronAr":  "سِفَنْتِي",
+                    "ar":  "سبعون (70)",
+                    "posAr":  "رقم",
+                    "posEn":  "Number"
+                },
+    "she":  {
+                "pronAr":  "شِي",
+                "ar":  "هي",
+                "posAr":  "ضمير",
+                "posEn":  "Pronoun"
+            },
+    "shirt":  {
+                  "pronAr":  "شِيرْت",
+                  "ar":  "قميص",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "shirts":  {
+                   "pronAr":  "شِيرْتس",
+                   "ar":  "قمصان",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "shoes":  {
+                  "pronAr":  "شُوز",
+                  "ar":  "حذاء / أحذية",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "short":  {
+                  "pronAr":  "شُورت",
+                  "ar":  "قصير",
+                  "posAr":  "صفة",
+                  "posEn":  "Adjective"
+              },
+    "shoulder":  {
+                     "pronAr":  "شُولْدَر",
+                     "ar":  "كتف",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "show":  {
+                 "pronAr":  "شُو",
+                 "ar":  "يُري / يعرض",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "sick":  {
+                 "pronAr":  "سِك",
+                 "ar":  "مريض",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "sight":  {
+                  "pronAr":  "سَايْت",
+                  "ar":  "معالم سياحية",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "sister":  {
+                   "pronAr":  "سِسْتَر",
+                   "ar":  "أخت",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "site":  {
+                 "pronAr":  "سَايْت",
+                 "ar":  "موقع",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "six":  {
+                "pronAr":  "سِكس",
+                "ar":  "ستة (6)",
+                "posAr":  "رقم",
+                "posEn":  "Number"
+            },
+    "sixteen":  {
+                    "pronAr":  "سِكْسْتِين",
+                    "ar":  "ستة عشر (16)",
+                    "posAr":  "رقم",
+                    "posEn":  "Number"
+                },
+    "sixty":  {
+                  "pronAr":  "سِكْسْتِي",
+                  "ar":  "ستون (60)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "skirt":  {
+                  "pronAr":  "سْكِيرْت",
+                  "ar":  "تنورة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "slowly":  {
+                   "pronAr":  "سْلُولِي",
+                   "ar":  "ببطء",
+                   "posAr":  "ظرف",
+                   "posEn":  "Adverb"
+               },
+    "smile":  {
+                  "pronAr":  "سْمَايْل",
+                  "ar":  "ابتسامة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "smith":  {
+                  "pronAr":  "سْمِث",
+                  "ar":  "سميث (اسم عائلة)",
+                  "posAr":  "اسم عائلة",
+                  "posEn":  "Surname"
+              },
+    "smoke":  {
+                  "pronAr":  "سْمُوك",
+                  "ar":  "يدخّن",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "socks":  {
+                  "pronAr":  "سُوكْس",
+                  "ar":  "جوارب",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "soldiers":  {
+                     "pronAr":  "سُولْجَرز",
+                     "ar":  "جنود",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "some":  {
+                 "pronAr":  "سَم",
+                 "ar":  "بعض",
+                 "posAr":  "محدد",
+                 "posEn":  "Determiner"
+             },
+    "something":  {
+                      "pronAr":  "سَمْثِنغ",
+                      "ar":  "شيء ما",
+                      "posAr":  "ضمير",
+                      "posEn":  "Pronoun"
+                  },
+    "sometimes":  {
+                      "pronAr":  "سَمْتَايْمز",
+                      "ar":  "أحياناً",
+                      "posAr":  "ظرف تكرار",
+                      "posEn":  "Adverb"
+                  },
+    "son":  {
+                "pronAr":  "سَن",
+                "ar":  "ابن",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "soon":  {
+                 "pronAr":  "سُون",
+                 "ar":  "قريباً",
+                 "posAr":  "ظرف زمان",
+                 "posEn":  "Adverb"
+             },
+    "sophie":  {
+                   "pronAr":  "سُوفِي",
+                   "ar":  "صوفي (اسم علم)",
+                   "posAr":  "اسم علم",
+                   "posEn":  "Proper Noun"
+               },
+    "sophie\u0027s":  {
+                          "pronAr":  "سُوفِيز",
+                          "ar":  "الخاص بـ صوفي",
+                          "posAr":  "اسم ملكية",
+                          "posEn":  "Possessive"
+                      },
+    "sore":  {
+                 "pronAr":  "سُور",
+                 "ar":  "ملتهب / مؤلم",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "sorry":  {
+                  "pronAr":  "سُورِي",
+                  "ar":  "آسف / عذراً",
+                  "posAr":  "صفة",
+                  "posEn":  "Adjective"
+              },
+    "space":  {
+                  "pronAr":  "سْبِيس",
+                  "ar":  "فراغ / مساحة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "speak":  {
+                  "pronAr":  "سْبِيك",
+                  "ar":  "يتحدث / يتكلم",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "speaking":  {
+                     "pronAr":  "سْبِيكِنغ",
+                     "ar":  "التحدث / المحادثة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "speaks":  {
+                   "pronAr":  "سْبِيكْس",
+                   "ar":  "يتحدث",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "stamps":  {
+                   "pronAr":  "سْتَامْبْس",
+                   "ar":  "طوابع بريد",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "stand":  {
+                  "pronAr":  "سْتَاند",
+                  "ar":  "موقف (سيارات أجرة)",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "stapler":  {
+                    "pronAr":  "سْتِيبْلَر",
+                    "ar":  "دبّاسة ورق",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "starts":  {
+                   "pronAr":  "سْتَارْتس",
+                   "ar":  "يبدأ / تبدأ",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "station":  {
+                    "pronAr":  "سْتِيشَن",
+                    "ar":  "محطة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "staying":  {
+                    "pronAr":  "سْتِيِنغ",
+                    "ar":  "يقيم / يمكث",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "stephan":  {
+                    "pronAr":  "سْتِيفَن",
+                    "ar":  "ستيفان (اسم علم)",
+                    "posAr":  "اسم علم",
+                    "posEn":  "Proper Noun"
+                },
+    "stomach":  {
+                    "pronAr":  "سْتَمَك",
+                    "ar":  "معدة / بطن",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "stop":  {
+                 "pronAr":  "سْتُوب",
+                 "ar":  "محطة توقف (حافلة)",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "store":  {
+                  "pronAr":  "سْتُور",
+                  "ar":  "متجر",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "straight":  {
+                     "pronAr":  "سْتْرِيت",
+                     "ar":  "مباشرة (للأمام)",
+                     "posAr":  "ظرف",
+                     "posEn":  "Adverb"
+                 },
+    "street":  {
+                   "pronAr":  "سْتْرِيت",
+                   "ar":  "شارع",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "students":  {
+                     "pronAr":  "سْتْيُودَنتس",
+                     "ar":  "طلاب",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "suggest":  {
+                    "pronAr":  "سَجِسْت",
+                    "ar":  "تقترح",
+                    "posAr":  "فعل",
+                    "posEn":  "Verb"
+                },
+    "suit":  {
+                 "pronAr":  "سُوت",
+                 "ar":  "بدلة (بدلة سباحة)",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "sunday":  {
+                   "pronAr":  "سَندِي",
+                   "ar":  "الأحد",
+                   "posAr":  "يوم",
+                   "posEn":  "Day"
+               },
+    "supported":  {
+                      "pronAr":  "سَبُورْتِد",
+                      "ar":  "دعم / أعال",
+                      "posAr":  "فعل ماضٍ",
+                      "posEn":  "Past Verb"
+                  },
+    "susan":  {
+                  "pronAr":  "سُوزَن",
+                  "ar":  "سوزان (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "susan\u0027s":  {
+                         "pronAr":  "سُوزَنز",
+                         "ar":  "الخاص بـ سوزان",
+                         "posAr":  "اسم ملكية",
+                         "posEn":  "Possessive"
+                     },
+    "suzan":  {
+                  "pronAr":  "سُوزَن",
+                  "ar":  "سوزان (اسم علم)",
+                  "posAr":  "اسم علم",
+                  "posEn":  "Proper Noun"
+              },
+    "sweater":  {
+                    "pronAr":  "سْوِتَر",
+                    "ar":  "سترة صوفية / كنزة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "swim":  {
+                 "pronAr":  "سْوِم",
+                 "ar":  "سباحة",
+                 "posAr":  "اسم / فعل",
+                 "posEn":  "Noun / Verb"
+             },
+    "swimming":  {
+                     "pronAr":  "سْوِمِنغ",
+                     "ar":  "السباحة",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "t-shirt":  {
+                    "pronAr":  "تِي شِيرْت",
+                    "ar":  "تي شيرت / قميص قطني",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "table":  {
+                  "pronAr":  "تِيبِل",
+                  "ar":  "طاولة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "take":  {
+                 "pronAr":  "تِيك",
+                 "ar":  "يستغرق / يأخذ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "talked":  {
+                   "pronAr":  "تُوكت",
+                   "ar":  "تحدث / تحادثا",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "tall":  {
+                 "pronAr":  "تُول",
+                 "ar":  "طويل",
+                 "posAr":  "صفة",
+                 "posEn":  "Adjective"
+             },
+    "task":  {
+                 "pronAr":  "تَاسك",
+                 "ar":  "مهمة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "taught":  {
+                   "pronAr":  "تُوت",
+                   "ar":  "علّم / درّس",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "taxi":  {
+                 "pronAr":  "تَاكْسِي",
+                 "ar":  "سيارة أجرة / تاكسي",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "teacher":  {
+                    "pronAr":  "تِيتْشَر",
+                    "ar":  "معلم / أستاذ",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "teachers":  {
+                     "pronAr":  "تِيتْشَرز",
+                     "ar":  "معلمون",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "teeth":  {
+                  "pronAr":  "تِيث",
+                  "ar":  "أسنان",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "telephone":  {
+                      "pronAr":  "تِلِيفُون",
+                      "ar":  "هاتف",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "tell":  {
+                 "pronAr":  "تِل",
+                 "ar":  "أخبر / يخبر",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "ten":  {
+                "pronAr":  "تِن",
+                "ar":  "عشرة (10)",
+                "posAr":  "رقم",
+                "posEn":  "Number"
+            },
+    "terminal":  {
+                     "pronAr":  "تِيرْمِنَل",
+                     "ar":  "مبنى المطار",
+                     "posAr":  "اسم",
+                     "posEn":  "Noun"
+                 },
+    "text":  {
+                 "pronAr":  "تِكْسْت",
+                 "ar":  "نص",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "thank":  {
+                  "pronAr":  "ثَانك",
+                  "ar":  "شكراً (أشكرك)",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "that":  {
+                 "pronAr":  "ذَات",
+                 "ar":  "ذلك / تلك",
+                 "posAr":  "اسم إشارة",
+                 "posEn":  "Demonstrative"
+             },
+    "the":  {
+                "pronAr":  "ذَا",
+                "ar":  "الـ (أداة التعريف)",
+                "posAr":  "أداة تعريف",
+                "posEn":  "Article"
+            },
+    "their":  {
+                  "pronAr":  "ذِير",
+                  "ar":  "الخاص بهم",
+                  "posAr":  "ضمير ملكية",
+                  "posEn":  "Possessive"
+              },
+    "them":  {
+                 "pronAr":  "ذِم",
+                 "ar":  "هم (مفعول به)",
+                 "posAr":  "ضمير",
+                 "posEn":  "Pronoun"
+             },
+    "then":  {
+                 "pronAr":  "ذِن",
+                 "ar":  "ثم / بعد ذلك",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "there":  {
+                  "pronAr":  "ذِير",
+                  "ar":  "هناك",
+                  "posAr":  "ظرف مكان",
+                  "posEn":  "Adverb"
+              },
+    "they":  {
+                 "pronAr":  "ذِي",
+                 "ar":  "هم / هما",
+                 "posAr":  "ضمير",
+                 "posEn":  "Pronoun"
+             },
+    "things":  {
+                   "pronAr":  "ثِنغز",
+                   "ar":  "أشياء",
+                   "posAr":  "اسم جمع",
+                   "posEn":  "Plural Noun"
+               },
+    "think":  {
+                  "pronAr":  "ثِنك",
+                  "ar":  "يفكر",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "thirteen":  {
+                     "pronAr":  "ثِيرْتِين",
+                     "ar":  "ثلاثة عشر (13)",
+                     "posAr":  "رقم",
+                     "posEn":  "Number"
+                 },
+    "thirty":  {
+                   "pronAr":  "ثِيرْتِي",
+                   "ar":  "ثلاثون (30)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "this":  {
+                 "pronAr":  "ذِس",
+                 "ar":  "هذا / هذه",
+                 "posAr":  "اسم إشارة",
+                 "posEn":  "Demonstrative"
+             },
+    "thousand":  {
+                     "pronAr":  "ثَاوْزَند",
+                     "ar":  "ألف (1000)",
+                     "posAr":  "رقم",
+                     "posEn":  "Number"
+                 },
+    "three":  {
+                  "pronAr":  "ثْرِي",
+                  "ar":  "ثلاثة (3)",
+                  "posAr":  "رقم",
+                  "posEn":  "Number"
+              },
+    "throat":  {
+                   "pronAr":  "ثْرُوت",
+                   "ar":  "حلق",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "thursday":  {
+                     "pronAr":  "ثِيرْزْدِي",
+                     "ar":  "الخميس",
+                     "posAr":  "يوم",
+                     "posEn":  "Day"
+                 },
+    "tie":  {
+                "pronAr":  "تَاي",
+                "ar":  "ربطة عنق",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "ties":  {
+                 "pronAr":  "تَايْز",
+                 "ar":  "ربطات عنق",
+                 "posAr":  "اسم جمع",
+                 "posEn":  "Plural Noun"
+             },
+    "time":  {
+                 "pronAr":  "تَايْم",
+                 "ar":  "وقت / مرة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "times":  {
+                  "pronAr":  "تَايْمز",
+                  "ar":  "مرات",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "to":  {
+               "pronAr":  "تُو",
+               "ar":  "إلى / أن",
+               "posAr":  "حرف جر",
+               "posEn":  "Preposition"
+           },
+    "toast":  {
+                  "pronAr":  "تُوسْت",
+                  "ar":  "خبز محمّص (توست)",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "today":  {
+                  "pronAr":  "تُودِي",
+                  "ar":  "اليوم",
+                  "posAr":  "ظرف زمان",
+                  "posEn":  "Adverb"
+              },
+    "together":  {
+                     "pronAr":  "تُوغِذَر",
+                     "ar":  "معاً",
+                     "posAr":  "ظرف",
+                     "posEn":  "Adverb"
+                 },
+    "toilet":  {
+                   "pronAr":  "تُويْلِت",
+                   "ar":  "دورة المياه / المرحاض",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "tom\u0027s":  {
+                       "pronAr":  "تُومز",
+                       "ar":  "الخاص بـ توم",
+                       "posAr":  "اسم ملكية",
+                       "posEn":  "Possessive"
+                   },
+    "tomorrow":  {
+                     "pronAr":  "تُمُورُو",
+                     "ar":  "غداً",
+                     "posAr":  "ظرف زمان",
+                     "posEn":  "Adverb"
+                 },
+    "too":  {
+                "pronAr":  "تُو",
+                "ar":  "أيضاً / جداً",
+                "posAr":  "ظرف",
+                "posEn":  "Adverb"
+            },
+    "took":  {
+                 "pronAr":  "تُوك",
+                 "ar":  "استغرق / أخذ",
+                 "posAr":  "فعل ماضٍ",
+                 "posEn":  "Past Verb"
+             },
+    "toothache":  {
+                      "pronAr":  "تُوثْ إِيك",
+                      "ar":  "ألم أسنان",
+                      "posAr":  "اسم",
+                      "posEn":  "Noun"
+                  },
+    "tour":  {
+                 "pronAr":  "تُور",
+                 "ar":  "جولة سياحية",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "tourist":  {
+                    "pronAr":  "تُورِسْت",
+                    "ar":  "سائح",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "tours":  {
+                  "pronAr":  "تُورز",
+                  "ar":  "جولات سياحية",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "traveled":  {
+                     "pronAr":  "تْرَافِلد",
+                     "ar":  "سافر",
+                     "posAr":  "فعل ماضٍ",
+                     "posEn":  "Past Verb"
+                 },
+    "treats":  {
+                   "pronAr":  "تْرِيتس",
+                   "ar":  "يعالج",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "trousers":  {
+                     "pronAr":  "تْرَاوْزَرز",
+                     "ar":  "بنطال",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "truck":  {
+                  "pronAr":  "تْرَك",
+                  "ar":  "شاحنة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "trying":  {
+                   "pronAr":  "تْرَايِنغ",
+                   "ar":  "المحاولة",
+                   "posAr":  "فعل",
+                   "posEn":  "Verb"
+               },
+    "tuesday":  {
+                    "pronAr":  "تْيُوزْدِي",
+                    "ar":  "الثلاثاء",
+                    "posAr":  "يوم",
+                    "posEn":  "Day"
+                },
+    "tummy":  {
+                  "pronAr":  "تَمِي",
+                  "ar":  "بطن",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "turn":  {
+                 "pronAr":  "تِيرْن",
+                 "ar":  "استدر",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "twelve":  {
+                   "pronAr":  "تْوِلف",
+                   "ar":  "اثنا عشر (12)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "twenty":  {
+                   "pronAr":  "تْوِنْتِي",
+                   "ar":  "عشرون (20)",
+                   "posAr":  "رقم",
+                   "posEn":  "Number"
+               },
+    "two":  {
+                "pronAr":  "تُو",
+                "ar":  "اثنان (2)",
+                "posAr":  "رقم",
+                "posEn":  "Number"
+            },
+    "uncle":  {
+                  "pronAr":  "أَنكِل",
+                  "ar":  "عم / خال",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "under":  {
+                  "pronAr":  "أَندَر",
+                  "ar":  "تحت",
+                  "posAr":  "حرف جر",
+                  "posEn":  "Preposition"
+              },
+    "understand":  {
+                       "pronAr":  "أَندَرسْتَاند",
+                       "ar":  "يفهم",
+                       "posAr":  "فعل",
+                       "posEn":  "Verb"
+                   },
+    "uniforms":  {
+                     "pronAr":  "يُونِيفُورمز",
+                     "ar":  "زي موحّد (بدلات عمل)",
+                     "posAr":  "اسم جمع",
+                     "posEn":  "Plural Noun"
+                 },
+    "up":  {
+               "pronAr":  "أَب",
+               "ar":  "أعلى / استيقظ (مع wake up)",
+               "posAr":  "ظرف",
+               "posEn":  "Adverb"
+           },
+    "using":  {
+                  "pronAr":  "يُوزِنغ",
+                  "ar":  "باستخدام",
+                  "posAr":  "فعل",
+                  "posEn":  "Gerund"
+              },
+    "vera":  {
+                 "pronAr":  "فِيرَا",
+                 "ar":  "فيرا (اسم علم)",
+                 "posAr":  "اسم علم",
+                 "posEn":  "Proper Noun"
+             },
+    "very":  {
+                 "pronAr":  "فِيرِي",
+                 "ar":  "جداً",
+                 "posAr":  "ظرف",
+                 "posEn":  "Adverb"
+             },
+    "vocabulary":  {
+                       "pronAr":  "فُوكَابْيُولَرِي",
+                       "ar":  "مفردات",
+                       "posAr":  "اسم",
+                       "posEn":  "Noun"
+                   },
+    "waited":  {
+                   "pronAr":  "وِيتِد",
+                   "ar":  "انتظر",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "waiter":  {
+                   "pronAr":  "وِيتَر",
+                   "ar":  "نادل",
+                   "posAr":  "اسم",
+                   "posEn":  "Noun"
+               },
+    "wake":  {
+                 "pronAr":  "وِيك",
+                 "ar":  "يستيقظ / يوقظ",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "wakes":  {
+                  "pronAr":  "وِيكس",
+                  "ar":  "توقظ",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "walked":  {
+                   "pronAr":  "وُوكت",
+                   "ar":  "مشى",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "want":  {
+                 "pronAr":  "وُونت",
+                 "ar":  "يريد",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "was":  {
+                "pronAr":  "وُوز",
+                "ar":  "كان",
+                "posAr":  "فعل ماضٍ",
+                "posEn":  "Past Verb"
+            },
+    "water":  {
+                  "pronAr":  "وُوتَر",
+                  "ar":  "ماء",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "way":  {
+                "pronAr":  "وِي",
+                "ar":  "طريق / مسافة",
+                "posAr":  "اسم",
+                "posEn":  "Noun"
+            },
+    "we":  {
+               "pronAr":  "وِي",
+               "ar":  "نحن",
+               "posAr":  "ضمير",
+               "posEn":  "Pronoun"
+           },
+    "wear":  {
+                 "pronAr":  "وِير",
+                 "ar":  "يرتدي / يلبس",
+                 "posAr":  "فعل",
+                 "posEn":  "Verb"
+             },
+    "wears":  {
+                  "pronAr":  "وِيرز",
+                  "ar":  "يرتدي",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "wednesday":  {
+                      "pronAr":  "وِنْزْدِي",
+                      "ar":  "الأربعاء",
+                      "posAr":  "يوم",
+                      "posEn":  "Day"
+                  },
+    "week":  {
+                 "pronAr":  "وِيك",
+                 "ar":  "أسبوع",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "well":  {
+                 "pronAr":  "وِل",
+                 "ar":  "بخير / جيداً",
+                 "posAr":  "ظرف / صفة",
+                 "posEn":  "Adverb"
+             },
+    "were":  {
+                 "pronAr":  "وِير",
+                 "ar":  "كانوا / كنتَ",
+                 "posAr":  "فعل ماضٍ",
+                 "posEn":  "Past Verb"
+             },
+    "what":  {
+                 "pronAr":  "وُوت",
+                 "ar":  "ما / ماذا",
+                 "posAr":  "أداة استفهام",
+                 "posEn":  "Question Word"
+             },
+    "what\u0027s":  {
+                        "pronAr":  "وُوتس",
+                        "ar":  "ما هو (اختصار What is)",
+                        "posAr":  "اختصار",
+                        "posEn":  "Contraction"
+                    },
+    "when":  {
+                 "pronAr":  "وِن",
+                 "ar":  "متى / عندما",
+                 "posAr":  "أداة استفهام",
+                 "posEn":  "Question Word"
+             },
+    "where":  {
+                  "pronAr":  "وِير",
+                  "ar":  "أين",
+                  "posAr":  "أداة استفهام",
+                  "posEn":  "Question Word"
+              },
+    "while":  {
+                  "pronAr":  "وَايْل",
+                  "ar":  "بينما",
+                  "posAr":  "حرف عطف",
+                  "posEn":  "Conjunction"
+              },
+    "white":  {
+                  "pronAr":  "وَايْت",
+                  "ar":  "أبيض",
+                  "posAr":  "لون",
+                  "posEn":  "Colour"
+              },
+    "who":  {
+                "pronAr":  "هُو",
+                "ar":  "من (للعاقل)",
+                "posAr":  "أداة استفهام",
+                "posEn":  "Question Word"
+            },
+    "wife":  {
+                 "pronAr":  "وَايْف",
+                 "ar":  "زوجة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "will":  {
+                 "pronAr":  "وِل",
+                 "ar":  "سوف",
+                 "posAr":  "فعل مساعد",
+                 "posEn":  "Modal Verb"
+             },
+    "wine":  {
+                 "pronAr":  "وَايْن",
+                 "ar":  "قائمة مشروبات",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "with":  {
+                 "pronAr":  "وِذ",
+                 "ar":  "مع / بـ",
+                 "posAr":  "حرف جر",
+                 "posEn":  "Preposition"
+             },
+    "woman":  {
+                  "pronAr":  "وُمَن",
+                  "ar":  "امرأة",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "word":  {
+                 "pronAr":  "وِيرد",
+                 "ar":  "كلمة",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "words":  {
+                  "pronAr":  "وِيردز",
+                  "ar":  "كلمات",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "work":  {
+                 "pronAr":  "وِيرك",
+                 "ar":  "عمل / يعمل",
+                 "posAr":  "اسم / فعل",
+                 "posEn":  "Noun / Verb"
+             },
+    "workers":  {
+                    "pronAr":  "وِيرْكَرز",
+                    "ar":  "عمّال / موظفون",
+                    "posAr":  "اسم جمع",
+                    "posEn":  "Plural Noun"
+                },
+    "world":  {
+                  "pronAr":  "وِيرلد",
+                  "ar":  "العالم",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "would":  {
+                  "pronAr":  "وُود",
+                  "ar":  "هل تودّ / سوف",
+                  "posAr":  "فعل مساعد",
+                  "posEn":  "Modal Verb"
+              },
+    "wrist":  {
+                  "pronAr":  "رِسْت",
+                  "ar":  "معصم",
+                  "posAr":  "اسم",
+                  "posEn":  "Noun"
+              },
+    "write":  {
+                  "pronAr":  "رَايْت",
+                  "ar":  "اكتب",
+                  "posAr":  "فعل",
+                  "posEn":  "Verb"
+              },
+    "writing":  {
+                    "pronAr":  "رَايْتِنغ",
+                    "ar":  "الكتابة",
+                    "posAr":  "اسم",
+                    "posEn":  "Noun"
+                },
+    "yawned":  {
+                   "pronAr":  "يُوند",
+                   "ar":  "تثاءب",
+                   "posAr":  "فعل ماضٍ",
+                   "posEn":  "Past Verb"
+               },
+    "year":  {
+                 "pronAr":  "يِير",
+                 "ar":  "سنة / عام",
+                 "posAr":  "اسم",
+                 "posEn":  "Noun"
+             },
+    "years":  {
+                  "pronAr":  "يِيرز",
+                  "ar":  "سنوات",
+                  "posAr":  "اسم جمع",
+                  "posEn":  "Plural Noun"
+              },
+    "yellow":  {
+                   "pronAr":  "يِلُو",
+                   "ar":  "أصفر",
+                   "posAr":  "لون",
+                   "posEn":  "Colour"
+               },
+    "yes":  {
+                "pronAr":  "يِس",
+                "ar":  "نعم",
+                "posAr":  "إيجاب",
+                "posEn":  "Adverb"
+            },
+    "yesterday":  {
+                      "pronAr":  "يِسْتَردِي",
+                      "ar":  "أمس / البارحة",
+                      "posAr":  "ظرف زمان",
+                      "posEn":  "Adverb"
+                  },
+    "york":  {
+                 "pronAr":  "يُورك",
+                 "ar":  "يورك (مدينة نيويورك)",
+                 "posAr":  "مدينة",
+                 "posEn":  "City"
+             },
+    "you":  {
+                "pronAr":  "يُو",
+                "ar":  "أنت / أنتم",
+                "posAr":  "ضمير",
+                "posEn":  "Pronoun"
+            },
+    "your":  {
+                 "pronAr":  "يُور",
+                 "ar":  "الخاص بك",
+                 "posAr":  "ضمير ملكية",
+                 "posEn":  "Possessive"
+             },
+    "yourself":  {
+                     "pronAr":  "يُورْسِلف",
+                     "ar":  "نفسك",
+                     "posAr":  "ضمير منعكس",
+                     "posEn":  "Pronoun"
+                 },
+    "zero":  {
+                 "pronAr":  "زِيرُو",
+                 "ar":  "صفر (0)",
+                 "posAr":  "رقم",
+                 "posEn":  "Number"
+             },
+    "represent":  {
+                      "posEn":  "verb",
+                      "pron":  "ريبريزنت",
+                      "ar":  "يمثّل رسمياً",
+                      "posAr":  "فعل"
+                  },
+    "watchmaker":  {
+                       "posEn":  "noun",
+                       "pron":  "ووتشميكر",
+                       "ar":  "صانع ساعات",
+                       "posAr":  "اسم"
+                   },
+    "cautiously":  {
+                       "posEn":  "adverb",
+                       "pron":  "كوشسلي",
+                       "ar":  "بحذر",
+                       "posAr":  "ظرف"
+                   },
+    "ironic":  {
+                   "posEn":  "adjective",
+                   "pron":  "آيرونيك",
+                   "ar":  "ساخر / مفارق للتوقع",
+                   "posAr":  "صفة"
+               },
+    "responsibility":  {
+                           "posEn":  "noun",
+                           "pron":  "ريسبونسيبيليتي",
+                           "ar":  "مسؤولية",
+                           "posAr":  "اسم"
+                       },
+    "paella":  {
+                   "posEn":  "noun",
+                   "pron":  "باييلا",
+                   "ar":  "باييلا (أكلة إسبانية بالأرز)",
+                   "posAr":  "اسم"
+               },
+    "legend":  {
+                   "posEn":  "noun",
+                   "pron":  "ليجند",
+                   "ar":  "أسطورة",
+                   "posAr":  "اسم"
+               },
+    "footprint":  {
+                      "posEn":  "noun",
+                      "pron":  "فوتبرنت",
+                      "ar":  "أثر قدم",
+                      "posAr":  "اسم"
+                  },
+    "cannon":  {
+                   "posEn":  "noun",
+                   "pron":  "كانون",
+                   "ar":  "مدفع",
+                   "posAr":  "اسم"
+               },
+    "destroy":  {
+                    "posEn":  "verb",
+                    "pron":  "ديستروي",
+                    "ar":  "يدمّر",
+                    "posAr":  "فعل"
+                },
+    "barbecue":  {
+                     "posEn":  "noun",
+                     "pron":  "باربيكيو",
+                     "ar":  "حفلة شواء",
+                     "posAr":  "اسم"
+                 },
+    "barred":  {
+                   "posEn":  "adjective",
+                   "pron":  "بارد",
+                   "ar":  "ممنوع من الدخول",
+                   "posAr":  "صفة"
+               },
+    "incident":  {
+                     "posEn":  "noun",
+                     "pron":  "إنسيدنت",
+                     "ar":  "حادثة / واقعة",
+                     "posAr":  "اسم"
+                 },
+    "battle":  {
+                   "posEn":  "noun",
+                   "pron":  "باتل",
+                   "ar":  "معركة",
+                   "posAr":  "اسم"
+               },
+    "scroll":  {
+                   "posEn":  "noun",
+                   "pron":  "سكرول",
+                   "ar":  "مخطوطة ملفوفة",
+                   "posAr":  "اسم"
+               },
+    "strategy":  {
+                     "posEn":  "noun",
+                     "pron":  "ستراتيجي",
+                     "ar":  "استراتيجية / خطة",
+                     "posAr":  "اسم"
+                 },
+    "distracted":  {
+                       "posEn":  "adjective",
+                       "pron":  "ديستراكتد",
+                       "ar":  "مشتّت الانتباه",
+                       "posAr":  "صفة"
+                   },
+    "disappear":  {
+                      "posEn":  "verb",
+                      "pron":  "ديسابير",
+                      "ar":  "يختفي",
+                      "posAr":  "فعل"
+                  },
+    "doubt":  {
+                  "posEn":  "noun",
+                  "pron":  "داوت",
+                  "ar":  "شك",
+                  "posAr":  "اسم"
+              },
+    "evidence":  {
+                     "posEn":  "noun",
+                     "pron":  "إيفيدنس",
+                     "ar":  "دليل / برهان",
+                     "posAr":  "اسم"
+                 },
+    "coincidence":  {
+                        "posEn":  "noun",
+                        "pron":  "كوينسيدنس",
+                        "ar":  "مصادفة",
+                        "posAr":  "اسم"
+                    },
+    "fate":  {
+                 "posEn":  "noun",
+                 "pron":  "فيت",
+                 "ar":  "قدر / مصير",
+                 "posAr":  "اسم"
+             },
+    "embarrassed":  {
+                        "posEn":  "adjective",
+                        "pron":  "إمبارست",
+                        "ar":  "محرَج",
+                        "posAr":  "صفة"
+                    },
+    "helm":  {
+                 "posEn":  "noun",
+                 "pron":  "هيلم",
+                 "ar":  "دفة السفينة",
+                 "posAr":  "اسم"
+             },
+    "shortage":  {
+                     "posEn":  "noun",
+                     "pron":  "شورتيج",
+                     "ar":  "نقص / شحّ",
+                     "posAr":  "اسم"
+                 },
+    "spaceship":  {
+                      "posEn":  "noun",
+                      "pron":  "سبيسشيب",
+                      "ar":  "سفينة فضائية",
+                      "posAr":  "اسم"
+                  },
+    "chaos":  {
+                  "posEn":  "noun",
+                  "pron":  "كيوس",
+                  "ar":  "فوضى عارمة",
+                  "posAr":  "اسم"
+              },
+    "electrician":  {
+                        "posEn":  "noun",
+                        "pron":  "إليكتريشن",
+                        "ar":  "فني كهرباء",
+                        "posAr":  "اسم"
+                    },
+    "excursion":  {
+                      "posEn":  "noun",
+                      "pron":  "إكسكيرجن",
+                      "ar":  "نزهة / رحلة قصيرة",
+                      "posAr":  "اسم"
+                  },
+    "condition":  {
+                      "posEn":  "noun",
+                      "pron":  "كونديشن",
+                      "ar":  "شرط / حالة",
+                      "posAr":  "اسم"
+                  },
+    "pretend":  {
+                    "posEn":  "verb",
+                    "pron":  "بريتند",
+                    "ar":  "يتظاهر",
+                    "posAr":  "فعل"
+                },
+    "bonus":  {
+                  "posEn":  "noun",
+                  "pron":  "بونَس",
+                  "ar":  "مكافأة مالية",
+                  "posAr":  "اسم"
+              },
+    "explorer":  {
+                     "posEn":  "noun",
+                     "pron":  "إكسبلورر",
+                     "ar":  "مستكشف",
+                     "posAr":  "اسم"
+                 },
+    "exhaustion":  {
+                       "posEn":  "noun",
+                       "pron":  "إغزوستشن",
+                       "ar":  "إرهاق شديد",
+                       "posAr":  "اسم"
+                   },
+    "whisper":  {
+                    "posEn":  "verb",
+                    "pron":  "ويسبر",
+                    "ar":  "يهمس",
+                    "posAr":  "فعل"
+                },
+    "emperor":  {
+                    "posEn":  "noun",
+                    "pron":  "إمبيرور",
+                    "ar":  "إمبراطور",
+                    "posAr":  "اسم"
+                },
+    "spy":  {
+                "posEn":  "noun",
+                "pron":  "سباي",
+                "ar":  "جاسوس",
+                "posAr":  "اسم"
+            },
+    "torch":  {
+                  "posEn":  "noun",
+                  "pron":  "تورتش",
+                  "ar":  "مصباح يدوي (بريطانية)",
+                  "posAr":  "اسم"
+              },
+    "awkwardly":  {
+                      "posEn":  "adverb",
+                      "pron":  "أوكوردلي",
+                      "ar":  "بارتباك / بإحراج",
+                      "posAr":  "ظرف"
+                  },
+    "sibling":  {
+                    "posEn":  "noun",
+                    "pron":  "سيبلينغ",
+                    "ar":  "أخ أو أخت (شقيق)",
+                    "posAr":  "اسم"
+                },
+    "attack":  {
+                   "posEn":  "verb",
+                   "pron":  "أتاك",
+                   "ar":  "يهاجم",
+                   "posAr":  "فعل"
+               },
+    "competitor":  {
+                       "posEn":  "noun",
+                       "pron":  "كومبيتيتور",
+                       "ar":  "منافس",
+                       "posAr":  "اسم"
+                   },
+    "empire":  {
+                   "posEn":  "noun",
+                   "pron":  "إمباير",
+                   "ar":  "إمبراطورية",
+                   "posAr":  "اسم"
+               },
+    "disgust":  {
+                    "posEn":  "noun",
+                    "pron":  "ديسغاست",
+                    "ar":  "اشمئزاز / استياء شديد",
+                    "posAr":  "اسم"
+                },
+    "adopt":  {
+                  "posEn":  "verb",
+                  "pron":  "أدوبت",
+                  "ar":  "يتبنّى",
+                  "posAr":  "فعل"
+              },
+    "approve":  {
+                    "posEn":  "verb",
+                    "pron":  "أبروف",
+                    "ar":  "يوافق / يستحسن",
+                    "posAr":  "فعل"
+                },
+    "costume":  {
+                    "posEn":  "noun",
+                    "pron":  "كوستيوم",
+                    "ar":  "زيّ تنكري",
+                    "posAr":  "اسم"
+                },
+    "hiker":  {
+                  "posEn":  "noun",
+                  "pron":  "هايكر",
+                  "ar":  "متنزّه سيراً في الطبيعة",
+                  "posAr":  "اسم"
+              },
+    "lorry":  {
+                  "posEn":  "noun",
+                  "pron":  "لوري",
+                  "ar":  "شاحنة (بريطانية)",
+                  "posAr":  "اسم"
+              },
+    "frightened":  {
+                       "posEn":  "adjective",
+                       "pron":  "فرايتند",
+                       "ar":  "خائف / مذعور",
+                       "posAr":  "صفة"
+                   },
+    "warning":  {
+                    "posEn":  "noun",
+                    "pron":  "وورنينغ",
+                    "ar":  "تحذير",
+                    "posAr":  "اسم"
+                },
+    "sigh":  {
+                 "posEn":  "verb",
+                 "pron":  "ساي",
+                 "ar":  "يتنهّد",
+                 "posAr":  "فعل"
+             },
+    "renovate":  {
+                     "posEn":  "verb",
+                     "pron":  "رينوفيت",
+                     "ar":  "يجدّد / يرمّم",
+                     "posAr":  "فعل"
+                 },
+    "territory":  {
+                      "posEn":  "noun",
+                      "pron":  "تيريتوري",
+                      "ar":  "إقليم / أرض",
+                      "posAr":  "اسم"
+                  },
+    "chief":  {
+                  "posEn":  "noun",
+                  "pron":  "تشيف",
+                  "ar":  "زعيم / رئيس",
+                  "posAr":  "اسم"
+              },
+    "pirate":  {
+                   "posEn":  "noun",
+                   "pron":  "بايرت",
+                   "ar":  "قرصان",
+                   "posAr":  "اسم"
+               },
+    "suspiciously":  {
+                         "posEn":  "adverb",
+                         "pron":  "ساسبيشسلي",
+                         "ar":  "بريَبة / بشك",
+                         "posAr":  "ظرف"
+                     },
+    "survive":  {
+                    "posEn":  "verb",
+                    "pron":  "سيرفايف",
+                    "ar":  "ينجو / يبقى حياً",
+                    "posAr":  "فعل"
+                },
+    "colony":  {
+                   "posEn":  "noun",
+                   "pron":  "كولوني",
+                   "ar":  "مستعمرة",
+                   "posAr":  "اسم"
+               },
+    "knight":  {
+                   "posEn":  "noun",
+                   "pron":  "نايت",
+                   "ar":  "فارس",
+                   "posAr":  "اسم"
+               },
+    "potion":  {
+                   "posEn":  "noun",
+                   "pron":  "بوشن",
+                   "ar":  "جرعة سحرية",
+                   "posAr":  "اسم"
+               },
+    "beard":  {
+                  "posEn":  "noun",
+                  "pron":  "بييرد",
+                  "ar":  "لحية",
+                  "posAr":  "اسم"
+              },
+    "kingdom":  {
+                    "posEn":  "noun",
+                    "pron":  "كينغدم",
+                    "ar":  "مملكة",
+                    "posAr":  "اسم"
+                },
+    "pure":  {
+                 "posEn":  "adjective",
+                 "pron":  "بيور",
+                 "ar":  "نقي / خالص",
+                 "posAr":  "صفة"
+             },
+    "butler":  {
+                   "posEn":  "noun",
+                   "pron":  "باتلر",
+                   "ar":  "كبير الخدم",
+                   "posAr":  "اسم"
+               },
+    "wagon":  {
+                  "posEn":  "noun",
+                  "pron":  "واغون",
+                  "ar":  "عربة تجرها الخيول",
+                  "posAr":  "اسم"
+              },
+    "identical":  {
+                      "posEn":  "adjective",
+                      "pron":  "آيدنتيكال",
+                      "ar":  "متطابق تماماً",
+                      "posAr":  "صفة"
+                  },
+    "capsule":  {
+                    "posEn":  "noun",
+                    "pron":  "كابسول",
+                    "ar":  "كبسولة فضائية",
+                    "posAr":  "اسم"
+                },
+    "invisible":  {
+                      "posEn":  "adjective",
+                      "pron":  "إنفيزيبل",
+                      "ar":  "غير مرئي / خفيّ",
+                      "posAr":  "صفة"
+                  },
+    "expedition":  {
+                       "posEn":  "noun",
+                       "pron":  "إكسبيديشن",
+                       "ar":  "رحلة استكشافية",
+                       "posAr":  "اسم"
+                   },
+    "unwrap":  {
+                   "posEn":  "verb",
+                   "pron":  "أنراب",
+                   "ar":  "يفك الغلاف",
+                   "posAr":  "فعل"
+               },
+    "motorway":  {
+                     "posEn":  "noun",
+                     "pron":  "موتورواي",
+                     "ar":  "طريق سريع",
+                     "posAr":  "اسم"
+                 },
+    "incredible":  {
+                       "posEn":  "adjective",
+                       "pron":  "إنكريديبل",
+                       "ar":  "مذهل / لا يُصدّق",
+                       "posAr":  "صفة"
+                   },
+    "fountain":  {
+                     "posEn":  "noun",
+                     "pron":  "فاونتن",
+                     "ar":  "نافورة / ينبوع",
+                     "posAr":  "اسم"
+                 },
+    "panic":  {
+                  "posEn":  "noun",
+                  "pron":  "بانيك",
+                  "ar":  "ذعر / هلع",
+                  "posAr":  "اسم"
+              },
+    "grab":  {
+                 "posEn":  "verb",
+                 "pron":  "غراب",
+                 "ar":  "يمسك بسرعة / ينتزع",
+                 "posAr":  "فعل"
+             },
+    "accent":  {
+                   "posEn":  "noun",
+                   "pron":  "آكسنت",
+                   "ar":  "لكنة / طريقة نطق",
+                   "posAr":  "اسم"
+               },
+    "backpack":  {
+                     "posEn":  "noun",
+                     "pron":  "باكباك",
+                     "ar":  "حقيبة ظهر",
+                     "posAr":  "اسم"
+                 },
+    "thicket":  {
+                    "posEn":  "noun",
+                    "pron":  "ثيكيت",
+                    "ar":  "أجمة / مجموعة أشجار كثيفة",
+                    "posAr":  "اسم"
+                },
+    "minister":  {
+                     "posEn":  "noun",
+                     "pron":  "مينيستر",
+                     "ar":  "وزير",
+                     "posAr":  "اسم"
+                 },
+    "stout":  {
+                  "posEn":  "adjective",
+                  "pron":  "ستاوت",
+                  "ar":  "ضخم / ممتلئ الجسم",
+                  "posAr":  "صفة"
+              },
+    "creature":  {
+                     "posEn":  "noun",
+                     "pron":  "كريتشر",
+                     "ar":  "مخلوق",
+                     "posAr":  "اسم"
+                 },
+    "impatient":  {
+                      "posEn":  "adjective",
+                      "pron":  "إمبيشنت",
+                      "ar":  "فاقد الصبر / متعجل",
+                      "posAr":  "صفة"
+                  },
+    "gesture":  {
+                    "posEn":  "verb",
+                    "pron":  "جستشر",
+                    "ar":  "إشارة / إيماءة",
+                    "posAr":  "فعل"
+                },
+    "unconscious":  {
+                        "posEn":  "adjective",
+                        "pron":  "أنكونشس",
+                        "ar":  "فاقد للوعي",
+                        "posAr":  "صفة"
+                    },
+    "establish":  {
+                      "posEn":  "verb",
+                      "pron":  "إستابليش",
+                      "ar":  "يؤسّس",
+                      "posAr":  "فعل"
+                  },
+    "policy":  {
+                   "posEn":  "noun",
+                   "pron":  "بوليسي",
+                   "ar":  "سياسة / نهج",
+                   "posAr":  "اسم"
+               },
+    "carer":  {
+                  "posEn":  "noun",
+                  "pron":  "كيرر",
+                  "ar":  "راعٍ / مربٍّ",
+                  "posAr":  "اسم"
+              },
+    "mission":  {
+                    "posEn":  "noun",
+                    "pron":  "ميشن",
+                    "ar":  "مهمة",
+                    "posAr":  "اسم"
+                },
+    "sunrise":  {
+                    "posEn":  "noun",
+                    "pron":  "صنرايز",
+                    "ar":  "شروق الشمس",
+                    "posAr":  "اسم"
+                },
+    "foul":  {
+                 "posEn":  "adjective",
+                 "pron":  "فاول",
+                 "ar":  "فاسد / غير صالح",
+                 "posAr":  "صفة"
+             },
+    "trader":  {
+                   "posEn":  "noun",
+                   "pron":  "تريدر",
+                   "ar":  "تاجر",
+                   "posAr":  "اسم"
+               },
+    "betray":  {
+                   "posEn":  "verb",
+                   "pron":  "بيتراي",
+                   "ar":  "يخون",
+                   "posAr":  "فعل"
+               },
+    "castle":  {
+                   "posEn":  "noun",
+                   "pron":  "كاسل",
+                   "ar":  "قلعة",
+                   "posAr":  "اسم"
+               },
+    "warrior":  {
+                    "posEn":  "noun",
+                    "pron":  "ووريور",
+                    "ar":  "محارب",
+                    "posAr":  "اسم"
+                },
+    "relief":  {
+                   "posEn":  "noun",
+                   "pron":  "ريليف",
+                   "ar":  "ارتياح",
+                   "posAr":  "اسم"
+               },
+    "receptionist":  {
+                         "posEn":  "noun",
+                         "pron":  "ريسبشنيست",
+                         "ar":  "موظف استقبال",
+                         "posAr":  "اسم"
+                     },
+    "disappointed":  {
+                         "posEn":  "adjective",
+                         "pron":  "ديسابوينتد",
+                         "ar":  "محبط / خائب الأمل",
+                         "posAr":  "صفة"
+                     },
+    "activate":  {
+                     "posEn":  "verb",
+                     "pron":  "آكتيفيت",
+                     "ar":  "يفعّل / يشغّل",
+                     "posAr":  "فعل"
+                 },
+    "forgive":  {
+                    "posEn":  "verb",
+                    "pron":  "فورغيف",
+                    "ar":  "يسامح",
+                    "posAr":  "فعل"
+                },
+    "workshop":  {
+                     "posEn":  "noun",
+                     "pron":  "ووركشوب",
+                     "ar":  "ورشة عمل",
+                     "posAr":  "اسم"
+                 },
+    "lift":  {
+                 "posEn":  "noun",
+                 "pron":  "ليفت",
+                 "ar":  "مصعد (بريطانية)",
+                 "posAr":  "اسم"
+             },
+    "weapon":  {
+                   "posEn":  "noun",
+                   "pron":  "ويبون",
+                   "ar":  "سلاح",
+                   "posAr":  "اسم"
+               }
+}

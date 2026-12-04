@@ -1,0 +1,962 @@
+{
+    "lessons":  [
+                    {
+                        "lessonNumber":  1,
+                        "lessonCode":  "01",
+                        "stageCode":  "A0",
+                        "stageTitleEn":  "Absolute Beginner",
+                        "stageTitleAr":  "مبتدئ من الصفر",
+                        "titleEn":  "First Hello \u0026 My Name",
+                        "titleAr":  "التحية الأولى والتعريف بالاسم",
+                        "topicSummaryEn":  "Start from zero: greet someone warmly and say your name clearly.",
+                        "topicSummaryAr":  "ابدأ من الصفر: ألقِ التحية بلطف وقدّم اسمك بوضوح.",
+                        "beginnerTipEn":  "Take a calm breath, listen to the British voice first, then speak slowly and record yourself.",
+                        "beginnerTipAr":  "خذ نفساً هادئاً، استمع للصوت البريطاني أولاً، ثم تحدث ببطء وسجّل صوتك.",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "Hello!",
+                                                  "ar":  "مرحباً!",
+                                                  "pronAr":  "هِلُو"
+                                              },
+                                              {
+                                                  "en":  "Good morning!",
+                                                  "ar":  "صباح الخير!",
+                                                  "pronAr":  "غُود مُورْنِنْغ"
+                                              },
+                                              {
+                                                  "en":  "My name is Ali.",
+                                                  "ar":  "اسمي علي.",
+                                                  "pronAr":  "مَاي نَيْم إِز عَلِي"
+                                              },
+                                              {
+                                                  "en":  "Nice to meet you.",
+                                                  "ar":  "تشرفت بلقائك.",
+                                                  "pronAr":  "نَايْس تُو مِيت يُو"
+                                              },
+                                              {
+                                                  "pronAr":  "غُود آفْتَرْنُون!",
+                                                  "en":  "Good afternoon!",
+                                                  "ar":  "مساء الخير!"
+                                              },
+                                              {
+                                                  "pronAr":  "آي آم أَ سْتْيُودِنْت.",
+                                                  "en":  "I am a student.",
+                                                  "ar":  "أنا طالب."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp1_qa1",
+                                            "questionEn":  "Hello! What is your name?",
+                                            "questionAr":  "مرحباً! ما اسمك؟",
+                                            "questionPronAr":  "هِلُو! وُوت إِز يُور نَيْم؟",
+                                            "sampleAnswerEn":  "Hello! My name is Ali.",
+                                            "sampleAnswerAr":  "مرحباً! اسمي علي.",
+                                            "answerPronAr":  "هِلُو! مَاي نَيْم إِز عَلِي."
+                                        },
+                                        {
+                                            "id":  "sp1_qa2",
+                                            "questionEn":  "Nice to meet you!",
+                                            "questionAr":  "تشرفت بلقائك!",
+                                            "questionPronAr":  "نَايْس تُو مِيت يُو!",
+                                            "sampleAnswerEn":  "Nice to meet you too!",
+                                            "sampleAnswerAr":  "وأنا أيضاً تشرفت بلقائك!",
+                                            "answerPronAr":  "نَايْس تُو مِيت يُو تُو!"
+                                        },
+                                        {
+                                            "id":  "sp1_qa3",
+                                            "sampleAnswerEn":  "I am from Sudan.",
+                                            "questionAr":  "من أين أنت؟",
+                                            "answerPronAr":  "آي آم فْرُوم سُودَان.",
+                                            "questionEn":  "Where are you from?",
+                                            "sampleAnswerAr":  "أنا من السودان.",
+                                            "questionPronAr":  "وِير آر يُو فْرُوم؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp1_sb1",
+                                                     "instructionEn":  "Introduce yourself in two short sentences.",
+                                                     "instructionAr":  "عرّف عن نفسك في جملتين قصيرتين.",
+                                                     "sentenceFrameEn":  "Hello! My name is ___. I am from ___.",
+                                                     "starterChipsEn":  [
+                                                                            "Hello!",
+                                                                            "My name is...",
+                                                                            "I am from...",
+                                                                            "Nice to meet you."
+                                                                        ],
+                                                     "modelSentenceEn":  "Hello! My name is Sara. I am from Jordan.",
+                                                     "modelSentenceAr":  "مرحباً! اسمي سارة. أنا من الأردن.",
+                                                     "modelPronAr":  "هِلُو! مَاي نَيْم إِز سَارَة. آي آم فْرُوم جُورْدَن."
+                                                 },
+                                                 {
+                                                     "id":  "sp1_sb2",
+                                                     "modelSentenceAr":  "مرحباً! أنا عمر. تشرفت بلقائك!",
+                                                     "instructionEn":  "Greet a friend and tell them you are happy to meet them.",
+                                                     "modelSentenceEn":  "Hi! I am Omar. Nice to meet you!",
+                                                     "instructionAr":  "حيِّ صديقاً وأخبره أنك سعيد بلقائه.",
+                                                     "modelPronAr":  "هَاي! آي آم عُمَر. نَايْس تُو مِيت يُو!",
+                                                     "starterChipsEn":  [
+                                                                            "Hi!",
+                                                                            "I am...",
+                                                                            "Nice to meet you!",
+                                                                            "Welcome!"
+                                                                        ],
+                                                     "sentenceFrameEn":  "Hi! I am ___. Nice to meet you!"
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp1_rp1",
+                                         "settingEn":  "First day in an English class",
+                                         "settingAr":  "اليوم الأول في صف اللغة الإنجليزية",
+                                         "partnerName":  "Teacher Emma",
+                                         "partnerLineEn":  "Good morning! Welcome to our class. What is your name?",
+                                         "partnerLineAr":  "صباح الخير! أهلاً بك في صفنا. ما اسمك؟",
+                                         "studentCueEn":  "Greet Teacher Emma back and say your name clearly.",
+                                         "studentCueAr":  "ردّ التحية على المعلمة إيما واذكر اسمك بوضوح.",
+                                         "suggestedReplyEn":  "Good morning! My name is Ali. Nice to meet you.",
+                                         "suggestedReplyAr":  "صباح الخير! اسمي علي. تشرفت بلقائك.",
+                                         "suggestedReplyPronAr":  "غُود مُورْنِنْغ! مَاي نَيْم إِز عَلِي. نَايْس تُو مِيت يُو."
+                                     }
+                    },
+                    {
+                        "lessonNumber":  2,
+                        "lessonCode":  "02",
+                        "stageCode":  "A0",
+                        "stageTitleEn":  "Absolute Beginner",
+                        "stageTitleAr":  "مبتدئ من الصفر",
+                        "titleEn":  "Polite Words \u0026 How Are You?",
+                        "titleAr":  "الكلمات المهذبة والسؤال عن الحال",
+                        "topicSummaryEn":  "Use everyday polite words and answer how you feel today.",
+                        "topicSummaryAr":  "استخدم كلمات اللطف اليومية وأجب عن سؤالك كيف حالك.",
+                        "beginnerTipEn":  "In British English, \u0027please\u0027 and \u0027thank you\u0027 make every short sentence sound polite and friendly.",
+                        "beginnerTipAr":  "في الإنجليزية البريطانية تجعل كلمتا «please» و«thank you» كلامك لطيفاً ومهذباً دائماً.",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "Please.",
+                                                  "ar":  "من فضلك.",
+                                                  "pronAr":  "بْلِيز"
+                                              },
+                                              {
+                                                  "en":  "Thank you very much.",
+                                                  "ar":  "شكراً جزيلاً.",
+                                                  "pronAr":  "ثَانْك يُو فِيرِي مَاتْش"
+                                              },
+                                              {
+                                                  "en":  "Excuse me.",
+                                                  "ar":  "عذراً / لو سمحت.",
+                                                  "pronAr":  "إِكْسْكْيُوز مِي"
+                                              },
+                                              {
+                                                  "en":  "I am fine, thank you.",
+                                                  "ar":  "أنا بخير، شكراً لك.",
+                                                  "pronAr":  "آي آم فَايْن، ثَانْك يُو"
+                                              },
+                                              {
+                                                  "pronAr":  "يُو آر وِيلْكَم.",
+                                                  "en":  "You are welcome.",
+                                                  "ar":  "على الرحب والسعة."
+                                              },
+                                              {
+                                                  "pronAr":  "آي آم سُورِي.",
+                                                  "en":  "I am sorry.",
+                                                  "ar":  "أنا آسف."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp2_qa1",
+                                            "questionEn":  "How are you today?",
+                                            "questionAr":  "كيف حالك اليوم؟",
+                                            "questionPronAr":  "هَاو آر يُو تُودَيْ؟",
+                                            "sampleAnswerEn":  "I am very well, thank you. And you?",
+                                            "sampleAnswerAr":  "أنا بخير جداً، شكراً لك. وأنت؟",
+                                            "answerPronAr":  "آي آم فِيرِي وِل، ثَانْك يُو. آنْد يُو؟"
+                                        },
+                                        {
+                                            "id":  "sp2_qa2",
+                                            "questionEn":  "Here is your book.",
+                                            "questionAr":  "تفضل كتابك.",
+                                            "questionPronAr":  "هِير إِز يُور بُوك.",
+                                            "sampleAnswerEn":  "Thank you very much!",
+                                            "sampleAnswerAr":  "شكراً جزيلاً!",
+                                            "answerPronAr":  "ثَانْك يُو فِيرِي مَاتْش!"
+                                        },
+                                        {
+                                            "id":  "sp2_qa3",
+                                            "sampleAnswerEn":  "I feel great today!",
+                                            "questionAr":  "كيف تشعر اليوم؟",
+                                            "answerPronAr":  "آي فِيل غْرَيْت تُودَيْ!",
+                                            "questionEn":  "How do you feel today?",
+                                            "sampleAnswerAr":  "أشعر أنني رائع اليوم!",
+                                            "questionPronAr":  "هَاو دُو يُو فِيل تُودَيْ؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp2_sb1",
+                                                     "instructionEn":  "Say how you feel and thank your friend.",
+                                                     "instructionAr":  "عبّر عن شعورك واشكر صديقك.",
+                                                     "sentenceFrameEn":  "I feel ___ today. Thank you for asking!",
+                                                     "starterChipsEn":  [
+                                                                            "happy",
+                                                                            "good",
+                                                                            "great",
+                                                                            "ready to learn",
+                                                                            "Thank you!"
+                                                                        ],
+                                                     "modelSentenceEn":  "I feel happy today. Thank you for asking!",
+                                                     "modelSentenceAr":  "أشعر بالسعادة اليوم. شكراً لسؤالك!",
+                                                     "modelPronAr":  "آي فِيل هَابِي تُودَيْ. ثَانْك يُو فُور آسْكِنْغ!"
+                                                 },
+                                                 {
+                                                     "id":  "sp2_sb2",
+                                                     "modelSentenceAr":  "عذراً، هل يمكنك مساعدتي من فضلك؟ شكراً لك!",
+                                                     "instructionEn":  "Ask politely for help and say thank you.",
+                                                     "modelSentenceEn":  "Excuse me, can you help me, please? Thank you!",
+                                                     "instructionAr":  "اطلب المساعدة بأدب ثم اشكر الطرف الآخر.",
+                                                     "modelPronAr":  "إِكْسْكْيُوز مِي، كَان يُو هِيلْب مِي بْلِيز؟ ثَانْك يُو!",
+                                                     "starterChipsEn":  [
+                                                                            "Excuse me,",
+                                                                            "can you help me,",
+                                                                            "please?",
+                                                                            "Thank you!"
+                                                                        ],
+                                                     "sentenceFrameEn":  "Excuse me, can you help me, please? Thank you!"
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp2_rp1",
+                                         "settingEn":  "Meeting a classmate in the morning",
+                                         "settingAr":  "لقاء زميل دراسة في الصباح",
+                                         "partnerName":  "Oliver",
+                                         "partnerLineEn":  "Hi! How are you feeling this morning?",
+                                         "partnerLineAr":  "مرحباً! كيف تشعر هذا الصباح؟",
+                                         "studentCueEn":  "Say you are fine, thank Oliver, and ask how he is.",
+                                         "studentCueAr":  "أخبر أوليفر أنك بخير، اشكره، واسأله عن حاله.",
+                                         "suggestedReplyEn":  "I am fine, thank you! How are you?",
+                                         "suggestedReplyAr":  "أنا بخير، شكراً لك! كيف حالك أنت؟",
+                                         "suggestedReplyPronAr":  "آي آم فَايْن، ثَانْك يُو! هَاو آر يُو؟"
+                                     }
+                    },
+                    {
+                        "lessonNumber":  3,
+                        "lessonCode":  "03",
+                        "stageCode":  "A0+",
+                        "stageTitleEn":  "First Exchanges",
+                        "stageTitleAr":  "التواصل البسيط",
+                        "titleEn":  "My Family \u0026 Friends",
+                        "titleAr":  "عائلتي وأصدقائي",
+                        "topicSummaryEn":  "Talk simply about your family members and best friend.",
+                        "topicSummaryAr":  "تحدث ببساطة عن أفراد عائلتك وصديقك المفضل.",
+                        "beginnerTipEn":  "Use \u0027This is my...\u0027 or \u0027I have...\u0027 to build clear beginner sentences about people.",
+                        "beginnerTipAr":  "استخدم «This is my...» أو «I have...» لبناء جمل بسيطة وواضحة عن عائلتك.",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "This is my family.",
+                                                  "ar":  "هذه عائلتي.",
+                                                  "pronAr":  "ذِس إِز مَاي فَمِلِي"
+                                              },
+                                              {
+                                                  "en":  "I have one brother.",
+                                                  "ar":  "لدي أخ واحد.",
+                                                  "pronAr":  "آي هَاف وَن بْرَاذَر"
+                                              },
+                                              {
+                                                  "en":  "My mother is kind.",
+                                                  "ar":  "أمي لطيفة.",
+                                                  "pronAr":  "مَاي مَاذَر إِز كَايْنْد"
+                                              },
+                                              {
+                                                  "en":  "He is my best friend.",
+                                                  "ar":  "هو صديقي المفضل.",
+                                                  "pronAr":  "هِي إِز مَاي بِسْت فْرِنْد"
+                                              },
+                                              {
+                                                  "pronAr":  "مَاي فَاذَر إِز هَارْدْوُورْكِنْغ.",
+                                                  "en":  "My father is hardworking.",
+                                                  "ar":  "والدي مجتهد."
+                                              },
+                                              {
+                                                  "pronAr":  "آي لَف مَاي فَامِلِي.",
+                                                  "en":  "I love my family.",
+                                                  "ar":  "أنا أحب عائلتي."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp3_qa1",
+                                            "questionEn":  "Do you have any brothers or sisters?",
+                                            "questionAr":  "هل لديك إخوة أو أخوات؟",
+                                            "questionPronAr":  "دُو يُو هَاف إِنِي بْرَاذَرز أُور سِسْتَرز؟",
+                                            "sampleAnswerEn":  "Yes, I have one brother and one sister.",
+                                            "sampleAnswerAr":  "نعم، لدي أخ واحد وأخت واحدة.",
+                                            "answerPronAr":  "يِس، آي هَاف وَن بْرَاذَر آنْد وَن سِسْتَر."
+                                        },
+                                        {
+                                            "id":  "sp3_qa2",
+                                            "questionEn":  "Who is your best friend?",
+                                            "questionAr":  "من هو صديقك المفضل؟",
+                                            "questionPronAr":  "هُو إِز يُور بِسْت فْرِنْد؟",
+                                            "sampleAnswerEn":  "My best friend is Omar. He is very helpful.",
+                                            "sampleAnswerAr":  "صديقي المفضل هو عمر. إنه متعاون جداً.",
+                                            "answerPronAr":  "مَاي بِسْت فْرِنْد إِز عُمَر. هِي إِز فِيرِي هِلْبْفُول."
+                                        },
+                                        {
+                                            "id":  "sp3_qa3",
+                                            "sampleAnswerEn":  "There are five people in my family.",
+                                            "questionAr":  "كم عدد أفراد عائلتك؟",
+                                            "answerPronAr":  "ذِير آر فَايْف بِيبِل إِن مَاي فَامِلِي.",
+                                            "questionEn":  "How many people are in your family?",
+                                            "sampleAnswerAr":  "يوجد خمسة أشخاص في عائلتي.",
+                                            "questionPronAr":  "هَاو مِينِي بِيبِل آر إِن يُور فَامِلِي؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp3_sb1",
+                                                     "instructionEn":  "Describe your family in two simple sentences.",
+                                                     "instructionAr":  "صف عائلتك في جملتين بسيطتين.",
+                                                     "sentenceFrameEn":  "I live with my ___. I love my family.",
+                                                     "starterChipsEn":  [
+                                                                            "parents",
+                                                                            "mother and father",
+                                                                            "brother",
+                                                                            "sister",
+                                                                            "big family"
+                                                                        ],
+                                                     "modelSentenceEn":  "I live with my parents and my sister. I love my family.",
+                                                     "modelSentenceAr":  "أعيش مع والديّ وأختي. أنا أحب عائلتي.",
+                                                     "modelPronAr":  "آي لِف وِذ مَاي بَيرَنْتْس آنْد مَاي سِسْتَر. آي لَاف مَاي فَمِلِي."
+                                                 },
+                                                 {
+                                                     "id":  "sp3_sb2",
+                                                     "modelSentenceAr":  "أفضل صديق لي هو كريم. نحن ندرس الإنجليزية معاً.",
+                                                     "instructionEn":  "Describe your best friend in two short sentences.",
+                                                     "modelSentenceEn":  "My best friend is Karim. We study English together.",
+                                                     "instructionAr":  "صف أفضل صديق لك في جملتين قصيرتين.",
+                                                     "modelPronAr":  "مَاي بِيسْت فْرِينْد إِز كَرِيم. وِي سْتَدِي إِنْغْلِش تُوغِذَر.",
+                                                     "starterChipsEn":  [
+                                                                            "My best friend is...",
+                                                                            "He is very kind.",
+                                                                            "We study together.",
+                                                                            "I like my friend."
+                                                                        ],
+                                                     "sentenceFrameEn":  "My best friend is ___. We study together."
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp3_rp1",
+                                         "settingEn":  "Showing a family photo to a new friend",
+                                         "settingAr":  "إظهار صورة عائلية لصديق جديد",
+                                         "partnerName":  "Hannah",
+                                         "partnerLineEn":  "What a lovely photo! Tell me about your family.",
+                                         "partnerLineAr":  "يا لها من صورة جميلة! أخبرني عن عائلتك.",
+                                         "studentCueEn":  "Say who is in your family and describe them in one short sentence.",
+                                         "studentCueAr":  "اذكر أفراد عائلتك وصفهم في جملة قصيرة.",
+                                         "suggestedReplyEn":  "This is my family. I have a brother and a sister. They are very kind.",
+                                         "suggestedReplyAr":  "هذه عائلتي. لدي أخ وأخت. إنهم لطفاء جداً.",
+                                         "suggestedReplyPronAr":  "ذِس إِز مَاي فَمِلِي. آي هَاف أَ بْرَاذَر آنْد أَ سِسْتَر. ذَيْ آر فِيرِي كَايْنْد."
+                                     }
+                    },
+                    {
+                        "lessonNumber":  4,
+                        "lessonCode":  "04",
+                        "stageCode":  "A0+",
+                        "stageTitleEn":  "First Exchanges",
+                        "stageTitleAr":  "التواصل البسيط",
+                        "titleEn":  "Numbers, Age \u0026 Simple Time",
+                        "titleAr":  "الأرقام والعمر والوقت البسيط",
+                        "topicSummaryEn":  "Say your age, count clearly, and tell simple clock times.",
+                        "topicSummaryAr":  "اذكر عمرك، وعدّ الأرقام بوضوح، وتحدث عن الوقت البسيط.",
+                        "beginnerTipEn":  "Remember: in English we say \u0027I am ten years old\u0027 (using \u0027am\u0027, not \u0027have\u0027).",
+                        "beginnerTipAr":  "تذكّر: في الإنجليزية نقول «I am ten years old» (باستخدام am وليس have).",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "It is eight o\u0027clock.",
+                                                  "ar":  "الساعة الثامنة تماماً.",
+                                                  "pronAr":  "إِت إِز إِيت أُوكْلُوك"
+                                              },
+                                              {
+                                                  "en":  "It is half past seven.",
+                                                  "ar":  "الساعة السابعة والنصف.",
+                                                  "pronAr":  "إِت إِز هَاف بَاسْت سِفَن"
+                                              },
+                                              {
+                                                  "en":  "My lesson starts at nine.",
+                                                  "ar":  "يبدأ درسي في التاسعة.",
+                                                  "pronAr":  "مَاي لِسَن سْتَارْتْس آت نَايْن"
+                                              },
+                                              {
+                                                  "en":  "Today is Monday.",
+                                                  "ar":  "اليوم هو الاثنين.",
+                                                  "pronAr":  "تُودَيْ إِز مَانْدَيْ"
+                                              },
+                                              {
+                                                  "pronAr":  "آي آم تْوِينْتِي يِيرْز أُولْد.",
+                                                  "en":  "I am twenty years old.",
+                                                  "ar":  "عمري عشرون عاماً."
+                                              },
+                                              {
+                                                  "pronAr":  "سِي يُو تُمُورُو!",
+                                                  "en":  "See you tomorrow!",
+                                                  "ar":  "أراك غداً!"
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp4_qa1",
+                                            "questionEn":  "What time is it now?",
+                                            "questionAr":  "كم الساعة الآن؟",
+                                            "questionPronAr":  "وُوت تَايْم إِز إِت نَاو؟",
+                                            "sampleAnswerEn":  "It is nine o\u0027clock in the morning.",
+                                            "sampleAnswerAr":  "إنها الساعة التاسعة صباحاً.",
+                                            "answerPronAr":  "إِت إِز نَايْن أُوكْلُوك إِن ذَا مُورْنِنْغ."
+                                        },
+                                        {
+                                            "id":  "sp4_qa2",
+                                            "questionEn":  "What day is it today?",
+                                            "questionAr":  "ما هو اليوم؟",
+                                            "questionPronAr":  "وُوت دَيْ إِز إِت تُودَيْ؟",
+                                            "sampleAnswerEn":  "Today is Tuesday.",
+                                            "sampleAnswerAr":  "اليوم هو الثلاثاء.",
+                                            "answerPronAr":  "تُودَيْ إِز تْيُوزْدَيْ."
+                                        },
+                                        {
+                                            "id":  "sp4_qa3",
+                                            "sampleAnswerEn":  "I wake up at six o\u0027clock.",
+                                            "questionAr":  "متى تستيقظ؟",
+                                            "answerPronAr":  "آي وِيك أَب آت سِيكْس أُو كْلُوك.",
+                                            "questionEn":  "What time do you wake up?",
+                                            "sampleAnswerAr":  "أستيقظ الساعة السادسة.",
+                                            "questionPronAr":  "وُوت تَايْم دُو يُو وِيك أَب؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp4_sb1",
+                                                     "instructionEn":  "Say what time you wake up and what time you study.",
+                                                     "instructionAr":  "قل في أي ساعة تستيقظ وفي أي ساعة تدرس.",
+                                                     "sentenceFrameEn":  "I wake up at ___. I study English at ___.",
+                                                     "starterChipsEn":  [
+                                                                            "seven o\u0027clock",
+                                                                            "half past seven",
+                                                                            "four o\u0027clock",
+                                                                            "every day"
+                                                                        ],
+                                                     "modelSentenceEn":  "I wake up at seven o\u0027clock. I study English at four o\u0027clock.",
+                                                     "modelSentenceAr":  "أستيقظ الساعة السابعة. أدرس الإنجليزية الساعة الرابعة.",
+                                                     "modelPronAr":  "آي وِيك آب آت سِفَن أُوكْلُوك. آي سْتَادِي إِنْغْلِش آت فُور أُوكْلُوك."
+                                                 },
+                                                 {
+                                                     "id":  "sp4_sb2",
+                                                     "modelSentenceAr":  "اليوم هو الجمعة. أدرس الساعة الخامسة.",
+                                                     "instructionEn":  "Say today\u0027s day and your study time.",
+                                                     "modelSentenceEn":  "Today is Friday. I study at five o\u0027clock.",
+                                                     "instructionAr":  "اذكر اليوم ووقت مذاكرتك.",
+                                                     "modelPronAr":  "تُودَيْ إِز فْرَايْدَيْ. آي سْتَدِي آت فَايْف أُو كْلُوك.",
+                                                     "starterChipsEn":  [
+                                                                            "Today is...",
+                                                                            "I study at...",
+                                                                            "five o\u0027clock",
+                                                                            "in the evening."
+                                                                        ],
+                                                     "sentenceFrameEn":  "Today is ___. I study at ___."
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp4_rp1",
+                                         "settingEn":  "Checking the class schedule at school",
+                                         "settingAr":  "التأكد من وقت الحصة في المدرسة",
+                                         "partnerName":  "Daniel",
+                                         "partnerLineEn":  "Excuse me, what time does our English class start?",
+                                         "partnerLineAr":  "عذراً، في أي وقت تبدأ حصة اللغة الإنجليزية؟",
+                                         "studentCueEn":  "Answer politely with the time.",
+                                         "studentCueAr":  "أجب بلطف واذكر وقت بداية الحصة.",
+                                         "suggestedReplyEn":  "It starts at half past nine. See you there!",
+                                         "suggestedReplyAr":  "تبدأ في التاسعة والنصف. أراك هناك!",
+                                         "suggestedReplyPronAr":  "إِت سْتَارْتْس آت هَاف بَاسْت نَايْن. سِي يُو ذِير!"
+                                     }
+                    },
+                    {
+                        "lessonNumber":  5,
+                        "lessonCode":  "05",
+                        "stageCode":  "A1",
+                        "stageTitleEn":  "Everyday Speaking",
+                        "stageTitleAr":  "المحادثة اليومية",
+                        "titleEn":  "My Daily Routine",
+                        "titleAr":  "روتيني اليومي",
+                        "topicSummaryEn":  "Connect simple actions to describe your morning, afternoon, and evening.",
+                        "topicSummaryAr":  "اربط الأفعال البسيطة لوصف صباحك ومسائك ويومك.",
+                        "beginnerTipEn":  "Use \u0027First\u0027, \u0027Then\u0027, and \u0027In the evening\u0027 to organise your spoken sentences smoothly.",
+                        "beginnerTipAr":  "استخدم «First» و«Then» و«In the evening» لترتيب حديثك بسلاسة.",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "I have breakfast at home.",
+                                                  "ar":  "أتناول الفطور في المنزل.",
+                                                  "pronAr":  "آي هَاف بْرِكْفَاسْت آت هُوم"
+                                              },
+                                              {
+                                                  "en":  "I go to school by bus.",
+                                                  "ar":  "أذهب إلى المدرسة بالحافلة.",
+                                                  "pronAr":  "آي غُو تُو سْكُول بَاي بَاس"
+                                              },
+                                              {
+                                                  "en":  "I practise English every day.",
+                                                  "ar":  "أتدرب على الإنجليزية كل يوم.",
+                                                  "pronAr":  "آي بْرَاكْتِس إِنْغْلِش إِفْرِي دَيْ"
+                                              },
+                                              {
+                                                  "en":  "I read a short story at night.",
+                                                  "ar":  "أقرأ قصة قصيرة في المساء.",
+                                                  "pronAr":  "آي رِيد أَ شُورْت سْتُورِي آت نَايْت"
+                                              },
+                                              {
+                                                  "pronAr":  "آي وُوش مَاي فَيْس إِيفْرِي مُورْنِنْغ.",
+                                                  "en":  "I wash my face every morning.",
+                                                  "ar":  "أغسل وجهي كل صباح."
+                                              },
+                                              {
+                                                  "pronAr":  "آي غُو تُو بِيد آت تِين.",
+                                                  "en":  "I go to bed at ten.",
+                                                  "ar":  "أذهب للنوم الساعة العاشرة."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp5_qa1",
+                                            "questionEn":  "What do you do in the morning?",
+                                            "questionAr":  "ماذا تفعل في الصباح؟",
+                                            "questionPronAr":  "وُوت دُو يُو دُو إِن ذَا مُورْنِنْغ؟",
+                                            "sampleAnswerEn":  "I wake up early, wash my face, and eat breakfast.",
+                                            "sampleAnswerAr":  "أستيقظ مبكراً وأغسل وجهي وأتناول الفطور.",
+                                            "answerPronAr":  "آي وِيك آب إِيرْلِي، وُوش مَاي فَيْس، آنْد إِيت بْرِكْفَاسْت."
+                                        },
+                                        {
+                                            "id":  "sp5_qa2",
+                                            "questionEn":  "What do you do after school or work?",
+                                            "questionAr":  "ماذا تفعل بعد المدرسة أو العمل؟",
+                                            "questionPronAr":  "وُوت دُو يُو دُو آفْتَر سْكُول أُور وِيرْك؟",
+                                            "sampleAnswerEn":  "I rest a little and then I practise my English.",
+                                            "sampleAnswerAr":  "أرتاح قليلاً ثم أتدرب على الإنجليزية.",
+                                            "answerPronAr":  "آي رِسْت أَ لِتِل آنْد ذِن آي بْرَاكْتِس مَاي إِنْغْلِش."
+                                        },
+                                        {
+                                            "id":  "sp5_qa3",
+                                            "sampleAnswerEn":  "I have dinner with my family and read.",
+                                            "questionAr":  "ماذا تفعل في المساء؟",
+                                            "answerPronAr":  "آي هَاف دِينَر وِذ مَاي فَامِلِي آند رِيد.",
+                                            "questionEn":  "What do you do in the evening?",
+                                            "sampleAnswerAr":  "أتناول العشاء مع عائلتي وأقرأ.",
+                                            "questionPronAr":  "وُوت دُو يُو دُو إِن ذَ إِيفْنِنْغ؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp5_sb1",
+                                                     "instructionEn":  "Describe three things you do every day.",
+                                                     "instructionAr":  "اذكر ثلاثة أشياء تفعلها كل يوم.",
+                                                     "sentenceFrameEn":  "First, I ___. Then, I ___. In the evening, I ___.",
+                                                     "starterChipsEn":  [
+                                                                            "wake up early",
+                                                                            "have breakfast",
+                                                                            "study English",
+                                                                            "help my family",
+                                                                            "read a book"
+                                                                        ],
+                                                     "modelSentenceEn":  "First, I have breakfast. Then, I study English. In the evening, I read a book.",
+                                                     "modelSentenceAr":  "أولاً أتناول الفطور. ثم أدرس الإنجليزية. وفي المساء أقرأ كتاباً.",
+                                                     "modelPronAr":  "فِيرْسْت، آي هَاف بْرِكْفَاسْت. ذِن، آي سْتَادِي إِنْغْلِش. إِن ذِي إِيفْنِنْغ، آي رِيد أَ بُوك."
+                                                 },
+                                                 {
+                                                     "id":  "sp5_sb2",
+                                                     "modelSentenceAr":  "كل مساء، أستمع للإنجليزية وأتحدث بصوت مسموع.",
+                                                     "instructionEn":  "Talk about your evening study habit.",
+                                                     "modelSentenceEn":  "Every evening, I listen to English and speak aloud.",
+                                                     "instructionAr":  "تحدث عن عادة مذاكرتك المسائية.",
+                                                     "modelPronAr":  "إِيفْرِي إِيفْنِنْغ، آي لِسِن تُو إِنْغْلِش آند سْبِيك أَلَاوْد.",
+                                                     "starterChipsEn":  [
+                                                                            "Every evening,",
+                                                                            "I listen to",
+                                                                            "English audio",
+                                                                            "and speak clearly."
+                                                                        ],
+                                                     "sentenceFrameEn":  "Every evening, I listen to ___ and speak ___."
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp5_rp1",
+                                         "settingEn":  "Chatting with a teacher about study habits",
+                                         "settingAr":  "الحديث مع المعلم عن عادات الدراسة اليومية",
+                                         "partnerName":  "Teacher Emma",
+                                         "partnerLineEn":  "Tell me about your typical day. When do you practise English?",
+                                         "partnerLineAr":  "أخبرني عن يومك العادي. متى تتدرب على الإنجليزية؟",
+                                         "studentCueEn":  "Explain two steps of your day and when you study English.",
+                                         "studentCueAr":  "اذكر خطوتين من يومك والوقت الذي تتدرب فيه على الإنجليزية.",
+                                         "suggestedReplyEn":  "I go to school in the morning. In the afternoon, I practise English for twenty minutes.",
+                                         "suggestedReplyAr":  "أذهب إلى المدرسة في الصباح. وبعد الظهر أتدرب على الإنجليزية لعشرين دقيقة.",
+                                         "suggestedReplyPronAr":  "آي غُو تُو سْكُول إِن ذَا مُورْنِنْغ. إِن ذِي آفْتَرنُون، آي بْرَاكْتِس إِنْغْلِش فُور تْوِنْتِي مِنِتْس."
+                                     }
+                    },
+                    {
+                        "lessonNumber":  6,
+                        "lessonCode":  "06",
+                        "stageCode":  "A1",
+                        "stageTitleEn":  "Everyday Speaking",
+                        "stageTitleAr":  "المحادثة اليومية",
+                        "titleEn":  "At the Café: Food \u0026 Drinks",
+                        "titleAr":  "في المقهى: طلب الطعام والشراب",
+                        "topicSummaryEn":  "Order food and drinks politely using \u0027I would like... please.\u0027",
+                        "topicSummaryAr":  "اطلب الطعام والمشروبات بلطف باستخدام «I would like... please».",
+                        "beginnerTipEn":  "\u0027I would like...\u0027 (or \u0027I\u0027d like...\u0027) is much more polite than \u0027I want...\u0027 in a café.",
+                        "beginnerTipAr":  "عبارة «I would like...» أكثر تهذيباً ولطفاً من «I want...» عند الطلب في المقهى.",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "I would like a cup of tea, please.",
+                                                  "ar":  "أود كوب شاي من فضلك.",
+                                                  "pronAr":  "آي وُود لَايْك أَ كَاب أُوف تِي، بْلِيز"
+                                              },
+                                              {
+                                                  "en":  "Can I have some water, please?",
+                                                  "ar":  "هل يمكنني الحصول على ماء من فضلك؟",
+                                                  "pronAr":  "كَان آي هَاف سَم وُوتَر، بْلِيز؟"
+                                              },
+                                              {
+                                                  "en":  "How much is that, please?",
+                                                  "ar":  "كم سعر ذلك من فضلك؟",
+                                                  "pronAr":  "هَاو مَاتْش إِز ذَات، بْلِيز؟"
+                                              },
+                                              {
+                                                  "en":  "The food is delicious!",
+                                                  "ar":  "الطعام لذيذ!",
+                                                  "pronAr":  "ذَا فُود إِز دِلِشَس"
+                                              },
+                                              {
+                                                  "pronAr":  "كَان آي سِي ذَ مِينْيُو بْلِيز؟",
+                                                  "en":  "Can I see the menu, please?",
+                                                  "ar":  "هل يمكنني رؤية القائمة من فضلك؟"
+                                              },
+                                              {
+                                                  "pronAr":  "كَان آي بَيْ بَاي كَارْد؟",
+                                                  "en":  "Can I pay by card?",
+                                                  "ar":  "هل يمكنني الدفع بالبطاقة؟"
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp6_qa1",
+                                            "questionEn":  "Hello! What would you like to drink?",
+                                            "questionAr":  "مرحباً! ماذا تود أن تشرب؟",
+                                            "questionPronAr":  "هِلُو! وُوت وُود يُو لَايْك تُو دْرِنْك؟",
+                                            "sampleAnswerEn":  "I would like fresh orange juice, please.",
+                                            "sampleAnswerAr":  "أود عصير برتقال طازجاً، من فضلك.",
+                                            "answerPronAr":  "آي وُود لَايْك فْرِش أُورِنْج جُوس، بْلِيز."
+                                        },
+                                        {
+                                            "id":  "sp6_qa2",
+                                            "questionEn":  "Would you like anything to eat?",
+                                            "questionAr":  "هل تود شيئاً لتأكله؟",
+                                            "questionPronAr":  "وُود يُو لَايْك إِنِيثِنْغ تُو إِيت؟",
+                                            "sampleAnswerEn":  "Yes, a cheese sandwich, please.",
+                                            "sampleAnswerAr":  "نعم، شطيرة جبن من فضلك.",
+                                            "answerPronAr":  "يِس، أَ تْشِيز سَانْدْوِتْش، بْلِيز."
+                                        },
+                                        {
+                                            "id":  "sp6_qa3",
+                                            "sampleAnswerEn":  "It is very fresh and delicious!",
+                                            "questionAr":  "كيف طعم طعامك؟",
+                                            "answerPronAr":  "إِت إِز فِيرِي فْرِيش آند دِيلِيشَس!",
+                                            "questionEn":  "How is your food?",
+                                            "sampleAnswerAr":  "إنه طازج ولذيذ جداً!",
+                                            "questionPronAr":  "هَاو إِز يُور فُود؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp6_sb1",
+                                                     "instructionEn":  "Order one drink and one snack politely.",
+                                                     "instructionAr":  "اطلب مشروباً واحداً ووجبة خفيفة بلطف.",
+                                                     "sentenceFrameEn":  "Hello! I would like ___ and ___, please.",
+                                                     "starterChipsEn":  [
+                                                                            "a cup of tea",
+                                                                            "cold water",
+                                                                            "orange juice",
+                                                                            "a sandwich",
+                                                                            "a piece of cake"
+                                                                        ],
+                                                     "modelSentenceEn":  "Hello! I would like a cup of tea and a sandwich, please.",
+                                                     "modelSentenceAr":  "مرحباً! أود كوب شاي وشطيرة من فضلك.",
+                                                     "modelPronAr":  "هِلُو! آي وُود لَايْك أَ كَاب أُوف تِي آنْد أَ سَانْدْوِتْش، بْلِيز."
+                                                 },
+                                                 {
+                                                     "id":  "sp6_sb2",
+                                                     "modelSentenceAr":  "أود كوب قهوة من فضلك. هل يمكنني الحصول على الفاتورة؟",
+                                                     "instructionEn":  "Order coffee and ask politely for the bill.",
+                                                     "modelSentenceEn":  "I would like a coffee, please. Can I have the bill?",
+                                                     "instructionAr":  "اطلب قهوة ثم اطلب الفاتورة بأدب.",
+                                                     "modelPronAr":  "آي وُود لَايْك أَ كُوفِي بْلِيز. كَان آي هَاف ذَ بِيل؟",
+                                                     "starterChipsEn":  [
+                                                                            "I would like",
+                                                                            "black coffee,",
+                                                                            "please.",
+                                                                            "Can I have the bill?"
+                                                                        ],
+                                                     "sentenceFrameEn":  "I would like ___, please. Can I have the bill?"
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp6_rp1",
+                                         "settingEn":  "Ordering at a friendly London café",
+                                         "settingAr":  "الطلب في مقهى لطيف في لندن",
+                                         "partnerName":  "Waiter Sam",
+                                         "partnerLineEn":  "Good afternoon! Welcome to the café. What can I get for you today?",
+                                         "partnerLineAr":  "طاب مساؤك! أهلاً بك في المقهى. ماذا يمكنني أن أقدم لك اليوم؟",
+                                         "studentCueEn":  "Order a drink and food politely, and ask for the price.",
+                                         "studentCueAr":  "اطلب مشروباً وطعاماً بلطف، واسأل عن السعر.",
+                                         "suggestedReplyEn":  "Good afternoon! I would like orange juice and a cheese sandwich, please. How much is it?",
+                                         "suggestedReplyAr":  "طاب مساؤك! أود عصير برتقال وشطيرة جبن من فضلك. كم السعر؟",
+                                         "suggestedReplyPronAr":  "غُود آفْتَرنُون! آي وُود لَايْك أُورِنْج جُوس آنْد أَ تْشِيز سَانْدْوِتْش، بْلِيز. هَاو مَاتْش إِز إِت؟"
+                                     }
+                    },
+                    {
+                        "lessonNumber":  7,
+                        "lessonCode":  "07",
+                        "stageCode":  "A1–A2",
+                        "stageTitleEn":  "Real-Life Role-Play",
+                        "stageTitleAr":  "مواقف الحياة الواقعية",
+                        "titleEn":  "Shopping \u0026 Asking Directions",
+                        "titleAr":  "التسوق والسؤال عن الاتجاهات",
+                        "topicSummaryEn":  "Ask for prices, colours, and simple directions in town.",
+                        "topicSummaryAr":  "اسأل عن الأسعار والألوان والاتجاهات البسيطة في المدينة.",
+                        "beginnerTipEn":  "Start polite street questions with \u0027Excuse me...\u0027 before asking \u0027Where is...?\u0027",
+                        "beginnerTipAr":  "ابدأ سؤالك في الشارع دائماً بعبارة «Excuse me...» قبل قول «Where is...؟».",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "Excuse me, where is the library?",
+                                                  "ar":  "عذراً، أين المكتبة؟",
+                                                  "pronAr":  "إِكْسْكْيُوز مِي، وِير إِز ذَا لَايْبْرَرِي؟"
+                                              },
+                                              {
+                                                  "en":  "Go straight and turn left.",
+                                                  "ar":  "سر مباشرة ثم انعطف يساراً.",
+                                                  "pronAr":  "غُو سْتْرَيْت آنْد تِيرْن لِفْت"
+                                              },
+                                              {
+                                                  "en":  "Do you have this in blue?",
+                                                  "ar":  "هل لديكم هذا باللون الأزرق؟",
+                                                  "pronAr":  "دُو يُو هَاف ذِس إِن بْلُو؟"
+                                              },
+                                              {
+                                                  "en":  "Thank you for your help!",
+                                                  "ar":  "شكراً لمساعدتك!",
+                                                  "pronAr":  "ثَانْك يُو فُور يُور هِلْب"
+                                              },
+                                              {
+                                                  "pronAr":  "هَاو مَاتْش إِز ذِس شِيرْت؟",
+                                                  "en":  "How much is this shirt?",
+                                                  "ar":  "كم سعر هذا القميص؟"
+                                              },
+                                              {
+                                                  "pronAr":  "إِت إِز نِيكْسْت تُو ذَ بَانْك.",
+                                                  "en":  "It is next to the bank.",
+                                                  "ar":  "إنه بجانب البنك."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp7_qa1",
+                                            "questionEn":  "Can I help you find anything in the shop?",
+                                            "questionAr":  "هل يمكنني مساعدتك في إيجاد شيء بالمتجر؟",
+                                            "questionPronAr":  "كَان آي هِلْب يُو فَايْنْد إِنِيثِنْغ إِن ذَا شُوب؟",
+                                            "sampleAnswerEn":  "Yes, please. I am looking for a blue notebook.",
+                                            "sampleAnswerAr":  "نعم من فضلك. أبحث عن دفتر أزرق.",
+                                            "answerPronAr":  "يِس، بْلِيز. آي آم لُوكِنْغ فُور أَ بْلُو نُوتْبُوك."
+                                        },
+                                        {
+                                            "id":  "sp7_qa2",
+                                            "questionEn":  "Excuse me, where is the bus station?",
+                                            "questionAr":  "عذراً، أين محطة الحافلات؟",
+                                            "questionPronAr":  "إِكْسْكْيُوز مِي، وِير إِز ذَا بَاس سْتَيشَن؟",
+                                            "sampleAnswerEn":  "Go straight ahead and turn right at the corner.",
+                                            "sampleAnswerAr":  "سر إلى الأمام مباشرة ثم انعطف يميناً عند الزاوية.",
+                                            "answerPronAr":  "غُو سْتْرَيْت أَهِد آنْد تِيرْن رَايْت آت ذَا كُورْنَر."
+                                        },
+                                        {
+                                            "id":  "sp7_qa3",
+                                            "sampleAnswerEn":  "Medium size, please.",
+                                            "questionAr":  "ما المقاس الذي تريده؟",
+                                            "answerPronAr":  "مِيدْيَم سَايْز بْلِيز.",
+                                            "questionEn":  "What size would you like?",
+                                            "sampleAnswerAr":  "مقاس متوسط من فضلك.",
+                                            "questionPronAr":  "وُوت سَايْز وُود يُو لَايْك؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp7_sb1",
+                                                     "instructionEn":  "Ask politely where a place is in town.",
+                                                     "instructionAr":  "اسأل بلطف عن مكان معين في المدينة.",
+                                                     "sentenceFrameEn":  "Excuse me, can you tell me where the ___ is, please?",
+                                                     "starterChipsEn":  [
+                                                                            "train station",
+                                                                            "library",
+                                                                            "hospital",
+                                                                            "bookshop",
+                                                                            "park"
+                                                                        ],
+                                                     "modelSentenceEn":  "Excuse me, can you tell me where the bookshop is, please?",
+                                                     "modelSentenceAr":  "عذراً، هل يمكنك إخباري أين تقع مكتبة بيع الكتب من فضلك؟",
+                                                     "modelPronAr":  "إِكْسْكْيُوز مِي، كَان يُو تِل مِي وِير ذَا بُوكْشُوب إِز، بْلِيز؟"
+                                                 },
+                                                 {
+                                                     "id":  "sp7_sb2",
+                                                     "modelSentenceAr":  "امشِ للأمام مباشرة ثم انعطف يساراً عند الزاوية.",
+                                                     "instructionEn":  "Give simple directions to a nearby shop.",
+                                                     "modelSentenceEn":  "Go straight ahead and turn left at the corner.",
+                                                     "instructionAr":  "أعطِ اتجاهات بسيطة لمتجر قريب.",
+                                                     "modelPronAr":  "غُو سْتْرَيْت أَهِيد آند تِيرْن لِيفْت آت ذَ كُورْنَر.",
+                                                     "starterChipsEn":  [
+                                                                            "Go straight ahead",
+                                                                            "and turn left",
+                                                                            "at the traffic lights.",
+                                                                            "It is on your right."
+                                                                        ],
+                                                     "sentenceFrameEn":  "Go straight ahead and turn ___ at the ___."
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp7_rp1",
+                                         "settingEn":  "Buying a notebook in a stationery shop",
+                                         "settingAr":  "شراء دفتر في متجر قرطاسية",
+                                         "partnerName":  "Shop Assistant Claire",
+                                         "partnerLineEn":  "Hello! Welcome to our shop. How can I help you today?",
+                                         "partnerLineAr":  "مرحباً! أهلاً بك في متجرنا. كيف يمكنني مساعدتك اليوم؟",
+                                         "studentCueEn":  "Say what colour notebook you are looking for and ask how much it costs.",
+                                         "studentCueAr":  "أخبر البائعة بلون الدفتر الذي تبحث عنه واسأل عن سعره.",
+                                         "suggestedReplyEn":  "Hello! I am looking for a green notebook, please. How much is it?",
+                                         "suggestedReplyAr":  "مرحباً! أبحث عن دفتر أخضر من فضلك. كم سعره؟",
+                                         "suggestedReplyPronAr":  "هِلُو! آي آم لُوكِنْغ فُور أَ غْرِين نُوتْبُوك، بْلِيز. هَاو مَاتْش إِز إِت؟"
+                                     }
+                    },
+                    {
+                        "lessonNumber":  8,
+                        "lessonCode":  "08",
+                        "stageCode":  "A1–A2",
+                        "stageTitleEn":  "Real-Life Role-Play",
+                        "stageTitleAr":  "مواقف الحياة الواقعية",
+                        "titleEn":  "Everyday Real-Life Communication",
+                        "titleAr":  "التواصل الواقعي في الحياة اليومية",
+                        "topicSummaryEn":  "Combine greetings, preferences, hobbies, and polite plans in a natural chat.",
+                        "topicSummaryAr":  "اجمع بين التحية والتفضيلات والهوايات والخطط اليومية في حوار طبيعي.",
+                        "beginnerTipEn":  "You do not need long words to speak well — clear, confident short sentences are great communication!",
+                        "beginnerTipAr":  "لا تحتاج لكلمات صعبة لتتحدث جيداً؛ الجمل القصيرة الواضحة والواثقة هي سر التواصل الناجح!",
+                        "warmUpPhrases":  [
+                                              {
+                                                  "en":  "In my free time, I enjoy reading.",
+                                                  "ar":  "في وقت فراغي أستمتع بالقراءة.",
+                                                  "pronAr":  "إِن مَاي فْرِي تَايْم، آي إِنْجُوي رِيدِنْغ"
+                                              },
+                                              {
+                                                  "en":  "I am learning English with GC24.",
+                                                  "ar":  "أتعلم اللغة الإنجليزية مع GC24.",
+                                                  "pronAr":  "آي آم لِيرْنِنْغ إِنْغْلِش وِذ جِي سِي تْوِنْتِي فُور"
+                                              },
+                                              {
+                                                  "en":  "Would you like to practise together?",
+                                                  "ar":  "هل تود أن نتدرب معاً؟",
+                                                  "pronAr":  "وُود يُو لَايْك تُو بْرَاكْتِس تُوغِذَر؟"
+                                              },
+                                              {
+                                                  "en":  "Have a wonderful day!",
+                                                  "ar":  "أتمنى لك يوماً رائعاً!",
+                                                  "pronAr":  "هَاف أَ وَنْدَرفُول دَيْ"
+                                              },
+                                              {
+                                                  "pronAr":  "كُود يُو رِيبِيت ذَات بْلِيز؟",
+                                                  "en":  "Could you repeat that, please?",
+                                                  "ar":  "هل يمكنك تكرار ذلك من فضلك؟"
+                                              },
+                                              {
+                                                  "pronAr":  "آي وُونْت تُو سْبِيك فْلُوِنْتْلِي.",
+                                                  "en":  "I want to speak fluently.",
+                                                  "ar":  "أريد أن أتحدث بطلاقة."
+                                              }
+                                          ],
+                        "qaPairs":  [
+                                        {
+                                            "id":  "sp8_qa1",
+                                            "questionEn":  "What do you enjoy doing at the weekend?",
+                                            "questionAr":  "ماذا تستمتع بفعله في عطلة نهاية الأسبوع؟",
+                                            "questionPronAr":  "وُوت دُو يُو إِنْجُوي دُوِنْغ آت ذَا وِيكْإِنْد؟",
+                                            "sampleAnswerEn":  "I enjoy visiting my family and reading English stories.",
+                                            "sampleAnswerAr":  "أستمتع بزيارة عائلتي وقراءة القصص الإنجليزية.",
+                                            "answerPronAr":  "آي إِنْجُوي فِزِتِنْغ مَاي فَمِلِي آنْد رِيدِنْغ إِنْغْلِش سْتُورِيز."
+                                        },
+                                        {
+                                            "id":  "sp8_qa2",
+                                            "questionEn":  "Why are you learning English?",
+                                            "questionAr":  "لماذا تتعلم اللغة الإنجليزية؟",
+                                            "questionPronAr":  "وَاي آر يُو لِيرْنِنْغ إِنْغْلِش؟",
+                                            "sampleAnswerEn":  "I am learning English because I want to speak confidently and travel.",
+                                            "sampleAnswerAr":  "أتعلم الإنجليزية لأنني أريد التحدث بثقة والسفر.",
+                                            "answerPronAr":  "آي آم لِيرْنِنْغ إِنْغْلِش بِكُوز آي وُونْت تُو سْبِيك كُونْفِدَنْتْلِي آنْد تْرَافِل."
+                                        },
+                                        {
+                                            "id":  "sp8_qa3",
+                                            "sampleAnswerEn":  "I want to finish all my English lessons.",
+                                            "questionAr":  "ما هي خططك لهذا العام؟",
+                                            "answerPronAr":  "آي وُونْت تُو فِينِيش أُول مَاي إِنْغْلِش لِيسِنْز.",
+                                            "questionEn":  "What are your plans for this year?",
+                                            "sampleAnswerAr":  "أريد إتمام جميع دروس اللغة الإنجليزية.",
+                                            "questionPronAr":  "وُوت آر يُور بْلَانْز فُور ذِس يِير؟"
+                                        }
+                                    ],
+                        "sentenceBuilders":  [
+                                                 {
+                                                     "id":  "sp8_sb1",
+                                                     "instructionEn":  "Give a short 3-sentence introduction about yourself, your hobby, and your goal.",
+                                                     "instructionAr":  "قدّم نفسك في 3 جمل قصيرة: اسمك، وهوايتك، وهدفك.",
+                                                     "sentenceFrameEn":  "Hello! My name is ___. In my free time, I like ___. I learn English because ___.",
+                                                     "starterChipsEn":  [
+                                                                            "reading stories",
+                                                                            "playing football",
+                                                                            "travelling",
+                                                                            "I want a great future",
+                                                                            "I love learning"
+                                                                        ],
+                                                     "modelSentenceEn":  "Hello! My name is Ali. In my free time, I like reading stories. I learn English because I want a bright future.",
+                                                     "modelSentenceAr":  "مرحباً! اسمي علي. في وقت فراغي أحب قراءة القصص. أتعلم الإنجليزية لأنني أريد مستقبلاً مشرقاً.",
+                                                     "modelPronAr":  "هِلُو! مَاي نَيْم إِز عَلِي. إِن مَاي فْرِي تَايْم، آي لَايْك رِيدِنْغ سْتُورِيز. آي لِيرْن إِنْغْلِش بِكُوز آي وُونْت أَ بْرَايْت فْيُوتْشَر."
+                                                 },
+                                                 {
+                                                     "id":  "sp8_sb2",
+                                                     "modelSentenceAr":  "هل تود التدرب على الإنجليزية معي اليوم؟",
+                                                     "instructionEn":  "Invite a friend to practise English with you.",
+                                                     "modelSentenceEn":  "Would you like to practise English with me today?",
+                                                     "instructionAr":  "ادعُ صديقاً للتدرب معك على الإنجليزية.",
+                                                     "modelPronAr":  "وُود يُو لَايْك تُو بْرَاكْتِس إِنْغْلِش وِذ مِي تُودَيْ؟",
+                                                     "starterChipsEn":  [
+                                                                            "Would you like to",
+                                                                            "practise English",
+                                                                            "with me",
+                                                                            "this evening?"
+                                                                        ],
+                                                     "sentenceFrameEn":  "Would you like to ___ with me ___?"
+                                                 }
+                                             ],
+                        "rolePlay":  {
+                                         "id":  "sp8_rp1",
+                                         "settingEn":  "Friendly conversation at an international English club",
+                                         "settingAr":  "محادثة ودّية في نادي اللغة الإنجليزية",
+                                         "partnerName":  "Arthur",
+                                         "partnerLineEn":  "Hello! It is great to meet you at our English club. Tell me a little about yourself!",
+                                         "partnerLineAr":  "مرحباً! يسعدني لقاؤك في نادي الإنجليزية. أخبرني قليلاً عن نفسك!",
+                                         "studentCueEn":  "Greet Arthur, share your name, one hobby, and why you enjoy learning English.",
+                                         "studentCueAr":  "حيّ آرثر، اذكر اسمك، هواية واحدة تحبها، وسبب استمتاعك بتعلم الإنجليزية.",
+                                         "suggestedReplyEn":  "Hello Arthur! My name is Ali. I enjoy reading and travelling, and I love practising English every day.",
+                                         "suggestedReplyAr":  "مرحباً آرثر! اسمي علي. أستمتع بالقراءة والسفر، وأحب ممارسة الإنجليزية كل يوم.",
+                                         "suggestedReplyPronAr":  "هِلُو آرْثَر! مَاي نَيْم إِز عَلِي. آي إِنْجُوي رِيدِنْغ آنْد تْرَافِلِنْغ، آنْد آي لَاف بْرَاكْتِسِنْغ إِنْغْلِش إِفْرِي دَيْ."
+                                     }
+                    }
+                ]
+}
