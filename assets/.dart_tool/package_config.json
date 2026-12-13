@@ -2,6 +2,12 @@
   "configVersion": 2,
   "packages": [
     {
+      "name": "android_file_picker",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/android_file_picker-2.4.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
       "name": "app_links",
       "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/app_links-7.2.2",
       "packageUri": "lib/",
@@ -129,7 +135,7 @@
     },
     {
       "name": "connectivity_plus",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/connectivity_plus-6.1.5",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/connectivity_plus-7.3.2",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -171,7 +177,7 @@
     },
     {
       "name": "cupertino_ui",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/cupertino_ui-1.1.7",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/cupertino_ui-1.1.8",
       "packageUri": "lib/",
       "languageVersion": "3.13"
     },
@@ -183,9 +189,9 @@
     },
     {
       "name": "dbus",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/dbus-0.7.15",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/dbus-0.8.1",
       "packageUri": "lib/",
-      "languageVersion": "2.17"
+      "languageVersion": "3.0"
     },
     {
       "name": "fake_async",
@@ -200,6 +206,12 @@
       "languageVersion": "3.7"
     },
     {
+      "name": "ffi_leak_tracker",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/ffi_leak_tracker-0.1.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
       "name": "file",
       "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file-7.0.1",
       "packageUri": "lib/",
@@ -207,9 +219,33 @@
     },
     {
       "name": "file_picker",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker-10.3.10",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker-13.6.2",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.11"
+    },
+    {
+      "name": "file_picker_darwin",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker_darwin-2.7.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.11"
+    },
+    {
+      "name": "file_picker_linux",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker_linux-2.1.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
+      "name": "file_picker_platform_interface",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker_platform_interface-4.5.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
+      "name": "file_picker_web",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/file_picker_web-4.4.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
     },
     {
       "name": "fixnum",
@@ -236,12 +272,6 @@
       "languageVersion": "3.13"
     },
     {
-      "name": "flutter_plugin_android_lifecycle",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/flutter_plugin_android_lifecycle-2.0.35",
-      "packageUri": "lib/",
-      "languageVersion": "3.10"
-    },
-    {
       "name": "flutter_test",
       "rootUri": "file:///C:/dev/flutter/packages/flutter_test",
       "packageUri": "lib/",
@@ -261,7 +291,7 @@
     },
     {
       "name": "functions_client",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/functions_client-2.7.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/functions_client-2.7.2",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -285,19 +315,19 @@
     },
     {
       "name": "html",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/html-0.15.7",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/html-0.15.8",
       "packageUri": "lib/",
       "languageVersion": "3.6"
     },
     {
       "name": "http",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/http-1.6.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/http-1.7.0",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.5"
     },
     {
       "name": "http_parser",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/http_parser-4.1.2",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/http_parser-4.1.3",
       "packageUri": "lib/",
       "languageVersion": "3.4"
     },
@@ -369,7 +399,7 @@
     },
     {
       "name": "material_ui",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.12.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/material_ui-1.13.0",
       "packageUri": "lib/",
       "languageVersion": "3.13"
     },
@@ -393,9 +423,9 @@
     },
     {
       "name": "nm",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/nm-0.5.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/nm-0.6.0",
       "packageUri": "lib/",
-      "languageVersion": "2.12"
+      "languageVersion": "3.0"
     },
     {
       "name": "objective_c",
@@ -495,7 +525,7 @@
     },
     {
       "name": "postgrest",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/postgrest-2.9.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/postgrest-2.9.2",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -603,25 +633,25 @@
     },
     {
       "name": "sqflite",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite-2.4.6",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite-2.4.7",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
     {
       "name": "sqflite_android",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_android-2.4.6",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_android-2.4.7",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
     {
       "name": "sqflite_common",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common-2.5.17",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common-2.5.18",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
     {
       "name": "sqflite_common_ffi",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common_ffi-2.4.7",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common_ffi-2.4.8",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
@@ -633,7 +663,7 @@
     },
     {
       "name": "sqflite_platform_interface",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_platform_interface-2.4.4",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_platform_interface-2.4.4+1",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
@@ -669,7 +699,7 @@
     },
     {
       "name": "supabase",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase-2.16.5",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase-2.16.6",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -681,13 +711,13 @@
     },
     {
       "name": "supabase_flutter",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase_flutter-2.18.3",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase_flutter-2.18.5",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
     {
       "name": "synchronized",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/synchronized-3.6.1+1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/synchronized-3.6.1+3",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
@@ -759,7 +789,7 @@
     },
     {
       "name": "uuid",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/uuid-4.6.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/uuid-4.7.0",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -825,9 +855,15 @@
     },
     {
       "name": "win32",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/win32-5.15.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/win32-6.4.0",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.10"
+    },
+    {
+      "name": "windows_file_picker",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/windows_file_picker-2.2.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
     },
     {
       "name": "xdg_directories",
@@ -849,9 +885,9 @@
     },
     {
       "name": "yet_another_json_isolate",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/yet_another_json_isolate-2.1.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/yet_another_json_isolate-2.1.2",
       "packageUri": "lib/",
-      "languageVersion": "3.4"
+      "languageVersion": "3.9"
     },
     {
       "name": "gc24_flutter_v1",
