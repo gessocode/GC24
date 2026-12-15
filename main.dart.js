@@ -127549,13 +127549,13 @@ $0(){var s=this
 return s.a.Nh(s.d,s.c,s.b.b)},
 $S:0}
 A.Db.prototype={
-K(a){var s,r,q,p,o,n,m,l=this,k=null,j=l.c,i=j.dx,h=j.gfY(),g=j.ax,f=i===B.u,e=f?"\xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xb7\xd9\u201e\xd8\xa7\xd8\xa8":"Student Accounts",d=h.length,c=A.B(a).ok.r
+K(a){var s,r,q,p,o,n,m,l=this,k=null,j=l.c,i=j.dx,h=j.gfY(),g=j.ax,f=i===B.u,e=f?"\u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u0637\u0644\u0627\u0628":"Student Accounts",d=h.length,c=A.B(a).ok.r
 c=c==null?k:c.bV(B.a2)
 c=A.aj(A.c(e+" ("+d+")",k,k,k,k,c,k,k,k),1)
 e=t.p
-c=A.a([new A.Ez(i,g,k),new A.Y3(j,k),B.ap,A.S(A.a([c,A.ch(B.apN,B.bN0,A.c(f?"\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xac\xd8\xaf\xd9\u0160\xd8\xaf":"New Student",k,k,k,k,k,k,k,k),new A.aqV(l,a),k)],e),B.x,k,B.cj,B.t,0,k),B.ap],e)
+c=A.a([new A.Ez(i,g,k),new A.Y3(j,k),B.ap,A.S(A.a([c,A.ch(B.apN,B.bN0,A.c(f?"\u0637\u0627\u0644\u0628 \u062c\u062f\u064a\u062f":"New Student",k,k,k,k,k,k,k,k),new A.aqV(l,a),k)],e),B.x,k,B.cj,B.t,0,k),B.ap],e)
 j=h.length
-if(j===0)c.push(A.bR(new A.a6(B.ag,A.c(f?"\xd9\u201e\xd8\xa7 \xd8\xaa\xd9\u02c6\xd8\xac\xd8\xaf \xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8\xd8\xa7\xd8\xaa \xd8\xb7\xd9\u201e\xd8\xa7\xd8\xa8 \xd8\xa8\xd8\xb9\xd8\xaf. \xd8\xa7\xd8\xb6\xd8\xba\xd8\xb7 \xc2\xab\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xac\xd8\xaf\xd9\u0160\xd8\xaf\xc2\xbb \xd9\u201e\xd8\xa5\xd9\u2020\xd8\xb4\xd8\xa7\xd8\xa1 \xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xa2\xd9\u2026\xd9\u2020.":'No student accounts created yet. Tap "New Student" to create a secure student account.',k,k,k,k,k,k,k,k),k),k,k,k,k,k))
+if(j===0)c.push(A.bR(new A.a6(B.ag,A.c(f?"\u0644\u0627 \u062a\u0648\u062c\u062f \u062d\u0633\u0627\u0628\u0627\u062a \u0637\u0644\u0627\u0628 \u0628\u0639\u062f. \u0627\u0636\u063a\u0637 \xab\u0637\u0627\u0644\u0628 \u062c\u062f\u064a\u062f\xbb \u0644\u0625\u0646\u0634\u0627\u0621 \u062d\u0633\u0627\u0628 \u0637\u0627\u0644\u0628 \u0622\u0645\u0646.":'No student accounts created yet. Tap "New Student" to create a secure student account.',k,k,k,k,k,k,k,k),k),k,k,k,k,k))
 else for(s=0;s<h.length;h.length===j||(0,A.D)(h),++s){r=h[s]
 g=r.r===B.bB
 d=(g?B.I:B.a8).u(0.16)
@@ -127564,30 +127564,30 @@ q=A.c(r.b,k,k,k,k,B.kl,k,k,k)
 p=r.c
 o=r.d
 if(o.length===0)o="-"
-o=A.c("@"+p+" \xe2\u20ac\xa2 ID: "+o,k,k,k,k,A.B(a).ok.Q,k,k,k)
+o=A.c("@"+p+" \u2022 ID: "+o,k,k,k,k,A.B(a).ok.Q,k,k,k)
 n=r.e
 p=n.length!==0?n:p+"@students.gc24.edu"
 n=A.B(a).ok.Q
 q=A.O(A.a([q,o,A.c(p,k,k,k,k,n==null?k:n.ii(B.H,B.bx),k,k,k)],e),B.S,k,B.r,B.t,0,B.A)
-if(g)p=f?"\xd9\u2026\xd9\x81\xd8\xb9\xd9\u2018\xd9\u201e":"Active"
-else p=f?"\xd9\u2026\xd9\u02c6\xd9\u201a\xd9\u02c6\xd9\x81":"Inactive"
+if(g)p=f?"\u0645\u0641\u0639\u0651\u0644":"Active"
+else p=f?"\u0645\u0648\u0642\u0648\u0641":"Inactive"
 o=g?B.I:B.a8
 d=A.S(A.a([d,B.dh,new A.dH(1,B.bD,q,k),A.mB(k,k,A.c(p,k,k,k,k,new A.w(!0,o,k,k,k,k,k,B.ao,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),k,k,k),k)],e),B.x,k,B.r,B.t,0,k)
-q=f?"\xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd9\u02c6\xd9\u0160\xd8\xa7\xd8\xaa":"Levels"
+q=f?"\u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a":"Levels"
 p=r.z
 o=J.aK(p)
 p=o.ga4(p)?"None":o.aZ(p,", ")
 p=A.a([A.mB(k,k,A.c(q+": "+p,k,k,k,k,k,k,k,k),B.aX)],e)
 q=r.w
 if(q.length!==0)p.push(A.mB(k,k,A.c(q,k,k,k,k,k,k,k,k),B.aX))
-q=A.db(B.Ix,k,A.c(f?"\xd8\xaa\xd8\xb9\xd8\xaf\xd9\u0160\xd9\u201e":"Edit",k,k,k,k,k,k,k,k),new A.aqW(l,a,r),k)
-o=A.db(B.arR,k,A.c(f?"\xd8\xa7\xd9\u201e\xd8\xb5\xd9\u201e\xd8\xa7\xd8\xad\xd9\u0160\xd8\xa7\xd8\xaa":"Permissions",k,k,k,k,k,k,k,k),new A.aqX(l,a,r),k)
-n=A.db(B.asw,k,A.c(f?"\xd8\xaa\xd8\xba\xd9\u0160\xd9\u0160\xd8\xb1 \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Reset Activation Code",k,k,k,k,k,k,k,k),new A.aqY(l,a,r),k)
+q=A.db(B.Ix,k,A.c(f?"\u062a\u0639\u062f\u064a\u0644":"Edit",k,k,k,k,k,k,k,k),new A.aqW(l,a,r),k)
+o=A.db(B.arR,k,A.c(f?"\u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a":"Permissions",k,k,k,k,k,k,k,k),new A.aqX(l,a,r),k)
+n=A.db(B.asw,k,A.c(f?"\u062a\u063a\u064a\u064a\u0631 \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"Reset Activation Code",k,k,k,k,k,k,k,k),new A.aqY(l,a,r),k)
 m=A.aX(g?B.anN:B.anl,k,k,16)
-if(g)g=f?"\xd8\xa5\xd9\u0160\xd9\u201a\xd8\xa7\xd9\x81":"Deactivate"
-else g=f?"\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Activate"
+if(g)g=f?"\u0625\u064a\u0642\u0627\u0641":"Deactivate"
+else g=f?"\u062a\u0641\u0639\u064a\u0644":"Activate"
 g=A.db(m,k,A.c(g,k,k,k,k,k,k,k,k),new A.aqZ(l,a,r),k)
-c.push(new A.ek(k,k,k,B.bV,new A.a6(B.b4,A.O(A.a([d,B.W,new A.jC(B.aI,6,6,B.aG,p,k),B.G_,new A.jC(B.aI,8,6,B.aG,A.a([q,o,n,g,A.k_(B.ard,k,A.c(f?"\xd8\xad\xd8\xb0\xd9\x81":"Delete",k,k,k,k,B.mf,k,k,k),new A.ar_(l,a,r),k)],e),k)],e),B.S,k,B.r,B.t,0,B.A),k),k))}return A.eG(c,k,k,B.aT,k,B.as,!1)},
+c.push(new A.ek(k,k,k,B.bV,new A.a6(B.b4,A.O(A.a([d,B.W,new A.jC(B.aI,6,6,B.aG,p,k),B.G_,new A.jC(B.aI,8,6,B.aG,A.a([q,o,n,g,A.k_(B.ard,k,A.c(f?"\u062d\u0630\u0641":"Delete",k,k,k,k,B.mf,k,k,k),new A.ar_(l,a,r),k)],e),k)],e),B.S,k,B.r,B.t,0,B.A),k),k))}return A.eG(c,k,k,B.aT,k,B.as,!1)},
 FB(a){return this.aWj(a)},
 aWj(a){var s=0,r=A.k(t.H),q=this,p,o,n,m,l,k,j
 var $async$FB=A.f(function(b,c){if(b===1)return A.h(c,r)
@@ -127727,29 +127727,29 @@ $1(a){var s=this
 return new A.fc(new A.aqz(s.a,s.b,s.c,s.d,s.e,s.f,s.r,s.w,s.x,s.y,s.z,s.Q),null)},
 $S:25}
 A.aqz.prototype={
-$2(b4,b5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2=this,a3=null,a4="\u2022",a5=a2.c,a6=a5===B.u,a7=A.c(a6?"\xd8\xa5\xd9\u2020\xd8\xb4\xd8\xa7\xd8\xa1 \xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xac\xd8\xaf\xd9\u0160\xd8\xaf":"Create Student Account",a3,a3,a3,a3,a3,a3,a3,a3),a8=a2.d,a9=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),a8,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\xd8\xa7\xd9\u201e\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u0192\xd8\xa7\xd9\u2026\xd9\u201e \xd9\u201e\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 *":"Student Full Name *",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOK,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),b0=a2.e,b1=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),b0,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\xd8\xa7\xd9\u201e\xd8\xb1\xd9\u201a\xd9\u2026 \xd8\xa7\xd9\u201e\xd8\xaa\xd8\xb9\xd8\xb1\xd9\u0160\xd9\x81\xd9\u0160 \xd9\u201e\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 *":"Unique Student ID *",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,a3,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),b2=a2.f,b3=a6?"\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd8\xae\xd8\xaf\xd9\u2026 *":"Username *"
-b3=A.bo(A.bj(!1,B.R,!1,a3,!0,B.G,a3,A.bm(),b2,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,2,a3,a6?"\xd9\u0160\xd8\xaf\xd8\xae\xd9\u201e \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xa8\xd9\u2021\xd8\xb0\xd8\xa7 \xd8\xa7\xd9\u201e\xd8\xa7\xd8\xb3\xd9\u2026 \xd9\u2026\xd8\xa8\xd8\xa7\xd8\xb4\xd8\xb1\xd8\xa9 (\xd9\u201e\xd8\xa7 \xd9\u0160\xd8\xb4\xd8\xaa\xd8\xb1\xd8\xb7 \xd8\xa8\xd8\xb1\xd9\u0160\xd8\xaf \xd8\xa5\xd9\u201e\xd9\u0192\xd8\xaa\xd8\xb1\xd9\u02c6\xd9\u2020\xd9\u0160 \xd8\xad\xd9\u201a\xd9\u0160\xd9\u201a\xd9\u0160).":"Student signs in directly with this username (no real email required).",a3,a3,a3,a3,"ahmed2026",a3,a3,a3,a3,a3,a3,a3,a3,b3,a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOM,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
+$2(b4,b5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2=this,a3=null,a4="\u2022",a5=a2.c,a6=a5===B.u,a7=A.c(a6?"\u0625\u0646\u0634\u0627\u0621 \u062d\u0633\u0627\u0628 \u0637\u0627\u0644\u0628 \u062c\u062f\u064a\u062f":"Create Student Account",a3,a3,a3,a3,a3,a3,a3,a3),a8=a2.d,a9=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),a8,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0643\u0627\u0645\u0644 \u0644\u0644\u0637\u0627\u0644\u0628 *":"Student Full Name *",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOK,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),b0=a2.e,b1=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),b0,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u064a \u0644\u0644\u0637\u0627\u0644\u0628 *":"Unique Student ID *",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,a3,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),b2=a2.f,b3=a6?"\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 *":"Username *"
+b3=A.bo(A.bj(!1,B.R,!1,a3,!0,B.G,a3,A.bm(),b2,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,2,a3,a6?"\u064a\u062f\u062e\u0644 \u0627\u0644\u0637\u0627\u0644\u0628 \u0628\u0647\u0630\u0627 \u0627\u0644\u0627\u0633\u0645 \u0645\u0628\u0627\u0634\u0631\u0629 (\u0644\u0627 \u064a\u0634\u062a\u0631\u0637 \u0628\u0631\u064a\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u062d\u0642\u064a\u0642\u064a).":"Student signs in directly with this username (no real email required).",a3,a3,a3,a3,"ahmed2026",a3,a3,a3,a3,a3,a3,a3,a3,b3,a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOM,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
 s=a2.r
-r=A.bo(A.bj(!1,B.R,!1,a3,!0,B.G,a3,A.bm(),s,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,"username@students.gc24.edu",a3,a3,a3,a3,a3,a3,a3,a3,a6?"\xd8\xa7\xd9\u201e\xd8\xa8\xd8\xb1\xd9\u0160\xd8\xaf \xd8\xa7\xd9\u201e\xd8\xa5\xd9\u201e\xd9\u0192\xd8\xaa\xd8\xb1\xd9\u02c6\xd9\u2020\xd9\u0160 (\xd8\xa7\xd8\xae\xd8\xaa\xd9\u0160\xd8\xa7\xd8\xb1\xd9\u0160)":"Email (optional)",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOJ,a3,B.Cu,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
+r=A.bo(A.bj(!1,B.R,!1,a3,!0,B.G,a3,A.bm(),s,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,"username@students.gc24.edu",a3,a3,a3,a3,a3,a3,a3,a3,a6?"\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Email (optional)",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOJ,a3,B.Cu,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
 q=a2.w
-p=A.bo(A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),q,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,"9665XXXXXXXX",a3,a3,a3,a3,a3,a3,a3,a3,a6?"\xd8\xb1\xd9\u201a\xd9\u2026 \xd9\u02c6\xd8\xa7\xd8\xaa\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 / \xd9\u02c6\xd9\u201e\xd9\u0160 \xd8\xa7\xd9\u201e\xd8\xa3\xd9\u2026\xd8\xb1 (\xd9\u201e\xd9\u2026\xd8\xb4\xd8\xa7\xd8\xb1\xd9\u0192\xd8\xa9 \xd8\xa7\xd9\u201e\xd8\xb4\xd9\u2021\xd8\xa7\xd8\xaf\xd8\xa7\xd8\xaa \xd9\u02c6\xd8\xa7\xd9\u201e\xd8\xaa\xd9\u201a\xd8\xa7\xd8\xb1\xd9\u0160\xd8\xb1)":"Student / Parent WhatsApp (e.g. 9665XXXXXXXX)",a3,!0,!0,!1,a3,B.IB,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bON,a3,B.mc,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
+p=A.bo(A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),q,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,"9665XXXXXXXX",a3,a3,a3,a3,a3,a3,a3,a3,a6?"\u0631\u0642\u0645 \u0648\u0627\u062a\u0633\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 / \u0648\u0644\u064a \u0627\u0644\u0623\u0645\u0631 (\u0644\u0645\u0634\u0627\u0631\u0643\u0629 \u0627\u0644\u0634\u0647\u0627\u062f\u0627\u062a \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631)":"Student / Parent WhatsApp (e.g. 9665XXXXXXXX)",a3,!0,!0,!1,a3,B.IB,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bON,a3,B.mc,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
 o=a2.x
 n=a2.a
 m=n.b
-l=a6?"\xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e (6 \xd8\xa3\xd8\xad\xd8\xb1\xd9\x81 \xd9\x81\xd8\xa3\xd9\u0192\xd8\xab\xd8\xb1) *":"Activation Code (min 6 chars) *"
+l=a6?"\u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644 (6 \u0623\u062d\u0631\u0641 \u0641\u0623\u0643\u062b\u0631) *":"Activation Code (min 6 chars) *"
 k=m?"Show Activation Code":"Hide Activation Code"
-j=m?"\xd8\xa5\xd8\xb8\xd9\u2021\xd8\xa7\xd8\xb1 \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"\xd8\xa5\xd8\xae\xd9\x81\xd8\xa7\xd8\xa1 \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e"
+j=m?"\u0625\u0638\u0647\u0627\u0631 \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"\u0625\u062e\u0641\u0627\u0621 \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644"
 if(a6)k=j
 m=A.bo(A.bj(!1,B.R,!1,a3,!0,B.G,a3,A.bm(),o,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,l,a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,A.bv(a3,a3,A.aX(m?B.hh:B.jN,a3,a3,a3),a3,a3,new A.aqu(n,b5),a3,a3,k,a3),a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,B.bOL,a3,a3,a3,a3,a3,1,a3,a3,m,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3),B.am)
 l=a2.y
-k=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),l,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\xd9\u2026\xd9\u201e\xd8\xa7\xd8\xad\xd8\xb8\xd8\xa7\xd8\xaa (\xd8\xa7\xd8\xae\xd8\xaa\xd9\u0160\xd8\xa7\xd8\xb1\xd9\u0160)":"Notes (optional)",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,a3,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3)
-j=A.c(a6?"\xd8\xaa\xd8\xae\xd8\xb5\xd9\u0160\xd8\xb5 \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd9\u02c6\xd9\u0160\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xaa\xd8\xb9\xd9\u201e\xd9\u0160\xd9\u2026\xd9\u0160\xd8\xa9:":"Assign Learning Levels:",a3,a3,a3,a3,B.cQ,a3,a3,a3)
+k=A.bj(a3,B.R,!1,a3,!0,B.G,a3,A.bm(),l,a3,a3,a3,a3,a3,2,A.b9(a3,a3,a3,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a6?"\u0645\u0644\u0627\u062d\u0638\u0627\u062a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Notes (optional)",a3,!0,!0,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3),B.X,!0,a3,a3,!0,a3,!1,a3,B.ai,a3,a3,a3,a3,a3,a3,a3,a3,a3,1,a3,a3,!1,a4,a3,a3,a3,a3,a3,!1,a3,a3,!1,a3,!0,a3,B.ag,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,!0,B.a5,a3,B.al,a3,a3,a3,a3)
+j=A.c(a6?"\u062a\u062e\u0635\u064a\u0635 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u064a\u0629:":"Assign Learning Levels:",a3,a3,a3,a3,B.cQ,a3,a3,a3)
 i=t.p
 h=A.a([],i)
 for(g=a2.b,f=g.c,e=J.av(f.p3),d=a2.z;e.p();){c=e.gJ()
 b=c.a
 h.push(A.bGX(A.c("L"+b,a3,a3,a3,a3,a3,a3,a3,a3),new A.aqv(b5,d,c),d.j(0,b)))}h=A.ce(B.aI,h,B.aG,a3,0,6)
-e=A.c(a6?"\xd8\xa7\xd9\u201e\xd8\xa3\xd9\u201a\xd8\xb3\xd8\xa7\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd9\u2026\xd9\u02c6\xd8\xad \xd8\xa8\xd9\u2021\xd8\xa7:":"Allowed Sections:",a3,a3,a3,a3,B.cQ,a3,a3,a3)
+e=A.c(a6?"\u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u0633\u0645\u0648\u062d \u0628\u0647\u0627:":"Allowed Sections:",a3,a3,a3,a3,B.cQ,a3,a3,a3)
 c=A.a([],i)
 for(f=J.av(f.p4),b=a2.Q;f.p();){a=f.gJ()
 a0=a.b
@@ -127763,10 +127763,10 @@ p.toString
 B.h.F(a9,A.a([B.ap,A.Q(a3,A.S(A.a([B.buB,B.aj,A.aj(A.c(p,a3,a3,a3,a3,B.bHS,a3,a3,a3),1)],i),B.S,a3,B.r,B.t,0,a3),B.w,a3,a3,new A.N(b1,a3,r,b3,a3,a3,B.D),a3,a3,a3,a3,B.bw,a3,a3,1/0)],i))}a9=A.dK(A.O(a9,B.S,a3,B.r,B.ab,0,B.A),a3,a3,B.as)
 b1=n.a
 b3=b1?a3:new A.aqx(b4)
-b3=A.cZ(A.c(a6?"\xd8\xa5\xd9\u201e\xd8\xba\xd8\xa7\xd8\xa1":"Cancel",a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3,b3,a3,a3)
+b3=A.cZ(A.c(a6?"\u0625\u0644\u063a\u0627\u0621":"Cancel",a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3,b3,a3,a3)
 a5=b1?a3:new A.aqy(n,g,b5,a8,b0,b2,s,o,d,b,l,q,b4,a5)
-if(b1)a6=a6?"\xd8\xac\xd8\xa7\xd8\xb1\xd9\u0160 \xd8\xa7\xd9\u201e\xd8\xa5\xd9\u2020\xd8\xb4\xd8\xa7\xd8\xa1...":"Creating..."
-else a6=a6?"\xd8\xa5\xd9\u2020\xd8\xb4\xd8\xa7\xd8\xa1 \xd8\xa7\xd9\u201e\xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8":"Create Account"
+if(b1)a6=a6?"\u062c\u0627\u0631\u064a \u0627\u0644\u0625\u0646\u0634\u0627\u0621...":"Creating..."
+else a6=a6?"\u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u062d\u0633\u0627\u0628":"Create Account"
 return A.eb(A.a([b3,A.en(A.c(a6,a3,a3,a3,a3,a3,a3,a3,a3),a3,a5,a3)],i),a3,a3,a9,a3,a3,a7)},
 $S:56}
 A.aqu.prototype={
@@ -127859,10 +127859,10 @@ s.d=A.eR(this.b,this.c,!0)
 s.a=!1},
 $S:0}
 A.aqE.prototype={
-$1(a){var s=this,r=null,q=s.b,p=q===B.u,o=A.c(p?"\xd8\xaa\xd8\xb9\xd8\xaf\xd9\u0160\xd9\u201e \xd8\xa8\xd9\u0160\xd8\xa7\xd9\u2020\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8":"Edit Student Info",r,r,r,r,r,r,r,r),n=s.c,m=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),n,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\xd8\xa7\xd9\u201e\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u0192\xd8\xa7\xd9\u2026\xd9\u201e":"Full Name",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),l=s.d,k=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),l,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\xd8\xa7\xd9\u201e\xd8\xb1\xd9\u201a\xd9\u2026 \xd8\xa7\xd9\u201e\xd8\xaa\xd8\xb9\xd8\xb1\xd9\u0160\xd9\x81\xd9\u0160":"Student ID",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),j=s.e,i=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),j,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd8\xae\xd8\xaf\xd9\u2026":"Username",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),h=s.f,g=A.bo(A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),h,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"9665XXXXXXXX",r,r,r,r,r,r,r,r,p?"\xd8\xb1\xd9\u201a\xd9\u2026 \xd9\u02c6\xd8\xa7\xd8\xaa\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 / \xd9\u02c6\xd9\u201e\xd9\u0160 \xd8\xa7\xd9\u201e\xd8\xa3\xd9\u2026\xd8\xb1":"Parent / Student WhatsApp",r,!0,!0,!1,r,B.IB,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,B.bP5,r,B.mc,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),B.am),f=s.r,e=t.p
-g=A.dK(A.O(A.a([m,B.a0,k,B.a0,i,B.a0,g,B.a0,A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),f,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\xd9\u2026\xd9\u201e\xd8\xa7\xd8\xad\xd8\xb8\xd8\xa7\xd8\xaa":"Notes",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r)],e),B.x,r,B.r,B.ab,0,B.A),r,r,B.as)
-m=A.cZ(A.c(p?"\xd8\xa5\xd9\u201e\xd8\xba\xd8\xa7\xd8\xa1":"Cancel",r,r,r,r,r,r,r,r),r,r,r,new A.aqC(a),r,r)
-return A.eb(A.a([m,A.en(A.c(p?"\xd8\xad\xd9\x81\xd8\xb8":"Save",r,r,r,r,r,r,r,r),r,new A.aqD(s.a,s.w,n,l,j,f,h,a,s.x,q),r)],e),r,r,g,r,r,o)},
+$1(a){var s=this,r=null,q=s.b,p=q===B.u,o=A.c(p?"\u062a\u0639\u062f\u064a\u0644 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0637\u0627\u0644\u0628":"Edit Student Info",r,r,r,r,r,r,r,r),n=s.c,m=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),n,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0643\u0627\u0645\u0644":"Full Name",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),l=s.d,k=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),l,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u064a":"Student ID",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),j=s.e,i=A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),j,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645":"Username",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),h=s.f,g=A.bo(A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),h,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"9665XXXXXXXX",r,r,r,r,r,r,r,r,p?"\u0631\u0642\u0645 \u0648\u0627\u062a\u0633\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 / \u0648\u0644\u064a \u0627\u0644\u0623\u0645\u0631":"Parent / Student WhatsApp",r,!0,!0,!1,r,B.IB,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,B.bP5,r,B.mc,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r),B.am),f=s.r,e=t.p
+g=A.dK(A.O(A.a([m,B.a0,k,B.a0,i,B.a0,g,B.a0,A.bj(r,B.R,!1,r,!0,B.G,r,A.bm(),f,r,r,r,r,r,2,A.b9(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,p?"\u0645\u0644\u0627\u062d\u0638\u0627\u062a":"Notes",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.X,!0,r,r,!0,r,!1,r,B.ai,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.ag,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.a5,r,B.al,r,r,r,r)],e),B.x,r,B.r,B.ab,0,B.A),r,r,B.as)
+m=A.cZ(A.c(p?"\u0625\u0644\u063a\u0627\u0621":"Cancel",r,r,r,r,r,r,r,r),r,r,r,new A.aqC(a),r,r)
+return A.eb(A.a([m,A.en(A.c(p?"\u062d\u0641\u0638":"Save",r,r,r,r,r,r,r,r),r,new A.aqD(s.a,s.w,n,l,j,f,h,a,s.x,q),r)],e),r,r,g,r,r,o)},
 $S:59}
 A.aqC.prototype={
 $0(){A.at(this.a,!1).aM(null)
@@ -127904,23 +127904,23 @@ $1(a){var s=this
 return new A.fc(new A.aqN(s.a,s.b,s.c,s.d,s.e,s.f,s.r),null)},
 $S:25}
 A.aqN.prototype={
-$2(a,a0){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.b,d=e===B.u,c=d?"\xd8\xa7\xd9\u201e\xd8\xb5\xd9\u201e\xd8\xa7\xd8\xad\xd9\u0160\xd8\xa7\xd8\xaa":"Permissions",b=g.c
+$2(a,a0){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.b,d=e===B.u,c=d?"\u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a":"Permissions",b=g.c
 c=A.c(c+": "+b.b,f,f,f,f,f,f,f,f)
-s=A.c(d?"\xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd9\u02c6\xd9\u0160\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xae\xd8\xb5\xd8\xb5\xd8\xa9":"Assigned Levels",f,f,f,f,B.b3,f,f,f)
+s=A.c(d?"\u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0645\u062e\u0635\u0635\u0629":"Assigned Levels",f,f,f,f,B.b3,f,f,f)
 r=t.p
 q=A.a([],r)
 for(p=g.a,o=p.c,n=J.av(o.p3),m=g.d;n.p();){l=n.gJ()
 k=l.c
 j=l.d
 q.push(A.bGX(A.c(d?j:k,f,f,f,f,f,f,f,f),new A.aqI(a0,m,l),m.j(0,l.a)))}q=A.ce(B.aI,q,B.aG,f,0,6)
-s=A.a([s,q,B.b1,A.c(d?"\xd8\xb5\xd9\u201e\xd8\xa7\xd8\xad\xd9\u0160\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xa3\xd9\u201a\xd8\xb3\xd8\xa7\xd9\u2026 \xd8\xa7\xd9\u201e\xd8\xaa\xd8\xb9\xd9\u201e\xd9\u0160\xd9\u2026\xd9\u0160\xd8\xa9":"Section Access Control",f,f,f,f,B.b3,f,f,f)],r)
+s=A.a([s,q,B.b1,A.c(d?"\u0635\u0644\u0627\u062d\u064a\u0627\u062a \u0627\u0644\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u064a\u0629":"Section Access Control",f,f,f,f,B.b3,f,f,f)],r)
 for(q=J.av(o.p4),n=g.e;q.p();){l=q.gJ()
 k=l.b
 j=l.c
 k=A.c(d?j:k,f,f,f,f,f,f,f,f)
 j=n.h(0,l.a)
 s.push(A.oD(B.aq,!0,f,new A.aqJ(a0,l,n),f,k,j!==!1))}s.push(B.a0)
-s.push(A.c(d?"\xd8\xaa\xd9\u201a\xd9\u0160\xd9\u0160\xd8\xaf \xd8\xaf\xd8\xb1\xd9\u02c6\xd8\xb3 \xd9\u2026\xd8\xad\xd8\xaf\xd8\xaf\xd8\xa9":"Specific Lesson Restrictions (Top 15)",f,f,f,f,B.b3,f,f,f))
+s.push(A.c(d?"\u062a\u0642\u064a\u064a\u062f \u062f\u0631\u0648\u0633 \u0645\u062d\u062f\u062f\u0629":"Specific Lesson Restrictions (Top 15)",f,f,f,f,B.b3,f,f,f))
 for(q=o.R8,q=A.c9(q,0,A.cD(15,"count",t.S),A.I(q).c),o=q.$ti,q=new A.bf(q,q.gt(0),o.i("bf<a3.E>")),l=g.f,o=o.i("a3.E");q.p();){k=q.d
 if(k==null)k=o.a(k)
 j=k.a
@@ -127930,8 +127930,8 @@ if(d)i=h
 i=A.c(j+": "+i,f,f,f,f,f,f,f,f)
 j=l.h(0,j)
 s.push(A.oD(B.aq,!0,f,new A.aqK(a0,k,l),f,i,j!==!1))}s=A.dK(A.O(s,B.S,f,B.r,B.ab,0,B.A),f,f,B.as)
-q=A.cZ(A.c(d?"\xd8\xa5\xd9\u201e\xd8\xba\xd8\xa7\xd8\xa1":"Cancel",f,f,f,f,f,f,f,f),f,f,f,new A.aqL(a),f,f)
-return A.eb(A.a([q,A.en(A.c(d?"\xd8\xad\xd9\x81\xd8\xb8 \xd8\xa7\xd9\u201e\xd8\xb5\xd9\u201e\xd8\xa7\xd8\xad\xd9\u0160\xd8\xa7\xd8\xaa":"Save Permissions",f,f,f,f,f,f,f,f),f,new A.aqM(p,b,m,n,l,a,g.r,e),f)],r),f,f,new A.bb(420,f,s,f),f,f,c)},
+q=A.cZ(A.c(d?"\u0625\u0644\u063a\u0627\u0621":"Cancel",f,f,f,f,f,f,f,f),f,f,f,new A.aqL(a),f,f)
+return A.eb(A.a([q,A.en(A.c(d?"\u062d\u0641\u0638 \u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a":"Save Permissions",f,f,f,f,f,f,f,f),f,new A.aqM(p,b,m,n,l,a,g.r,e),f)],r),f,f,new A.bb(420,f,s,f),f,f,c)},
 $S:56}
 A.aqI.prototype={
 $1(a){return this.a.$1(new A.aqH(a,this.b,this.c))},
@@ -127993,15 +127993,15 @@ $1(a){var s=this
 return new A.fc(new A.aqT(s.a,s.b,s.c,s.d,s.e,s.f),null)},
 $S:25}
 A.aqT.prototype={
-$2(a,b){var s,r,q,p,o=this,n=null,m=o.c,l=m===B.u,k=l?"\xd8\xa5\xd8\xb9\xd8\xa7\xd8\xaf\xd8\xa9 \xd8\xaa\xd8\xb9\xd9\u0160\xd9\u0160\xd9\u2020 \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Reset Activation Code",j=o.d
+$2(a,b){var s,r,q,p,o=this,n=null,m=o.c,l=m===B.u,k=l?"\u0625\u0639\u0627\u062f\u0629 \u062a\u0639\u064a\u064a\u0646 \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"Reset Activation Code",j=o.d
 k=A.c(k+": "+j.c,n,n,n,n,n,n,n,n)
 s=o.e
 r=o.a
 q=r.a
-p=l?"\xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e \xd8\xa7\xd9\u201e\xd8\xac\xd8\xaf\xd9\u0160\xd8\xaf (6 \xd8\xa3\xd8\xad\xd8\xb1\xd9\x81 \xd9\x81\xd8\xa3\xd9\u0192\xd8\xab\xd8\xb1)":"New Activation Code (min 6 chars)"
+p=l?"\u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644 \u0627\u0644\u062c\u062f\u064a\u062f (6 \u0623\u062d\u0631\u0641 \u0641\u0623\u0643\u062b\u0631)":"New Activation Code (min 6 chars)"
 q=A.bo(A.bj(!1,B.R,!1,n,!0,B.G,n,A.bm(),s,n,n,n,n,n,2,A.b9(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,p,n,!0,!0,!1,n,n,n,n,n,n,n,n,A.bv(n,n,A.aX(q?B.hh:B.jN,n,n,n),n,n,new A.aqQ(r,b),n,n,n,n),n,n,n,n,n,n),B.X,!0,n,n,!0,n,!1,n,B.ai,n,n,n,n,n,n,n,n,n,1,n,n,q,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,B.ag,n,n,n,n,n,n,n,n,n,n,n,n,!0,B.a5,n,B.al,n,n,n,n),B.am)
-p=A.cZ(A.c(l?"\xd8\xa5\xd9\u201e\xd8\xba\xd8\xa7\xd8\xa1":"Cancel",n,n,n,n,n,n,n,n),n,n,n,new A.aqR(a),n,n)
-return A.eb(A.a([p,A.en(A.c(l?"\xd8\xaa\xd8\xad\xd8\xaf\xd9\u0160\xd8\xab \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Update Activation Code",n,n,n,n,n,n,n,n),n,new A.aqS(r,o.b,s,j,a,o.f,m),n)],t.p),n,n,q,n,n,k)},
+p=A.cZ(A.c(l?"\u0625\u0644\u063a\u0627\u0621":"Cancel",n,n,n,n,n,n,n,n),n,n,n,new A.aqR(a),n,n)
+return A.eb(A.a([p,A.en(A.c(l?"\u062a\u062d\u062f\u064a\u062b \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"Update Activation Code",n,n,n,n,n,n,n,n),n,new A.aqS(r,o.b,s,j,a,o.f,m),n)],t.p),n,n,q,n,n,k)},
 $S:56}
 A.aqQ.prototype={
 $0(){return this.b.$1(new A.aqP(this.a))},
@@ -128042,28 +128042,28 @@ return A.j($async$$0,r)},
 $S:2}
 A.ar3.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.a,c=A.J(22)
-if(f.b)s=d===B.u?"\xd8\xaa\xd9\u2026 \xd8\xaa\xd8\xad\xd8\xaf\xd9\u0160\xd8\xab \xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Activation Code Updated"
-else s=d===B.u?"\xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 \xd8\xac\xd8\xa7\xd9\u2021\xd8\xb2 \xd9\u201e\xd9\u201e\xd8\xaf\xd8\xae\xd9\u02c6\xd9\u201e":"Student Account Ready"
+if(f.b)s=d===B.u?"\u062a\u0645 \u062a\u062d\u062f\u064a\u062b \u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"Activation Code Updated"
+else s=d===B.u?"\u062d\u0633\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 \u062c\u0627\u0647\u0632 \u0644\u0644\u062f\u062e\u0648\u0644":"Student Account Ready"
 r=t.p
 s=A.S(A.a([B.asr,B.aj,A.aj(A.c(s,e,e,e,e,B.b3,e,e,e),1)],r),B.x,e,B.r,B.t,0,e)
 q=d===B.u
-p=q?"\xd8\xb4\xd8\xa7\xd8\xb1\xd9\u0192 \xd8\xa8\xd9\u0160\xd8\xa7\xd9\u2020\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xaf\xd8\xae\xd9\u02c6\xd9\u201e \xd8\xa7\xd9\u201e\xd8\xaa\xd8\xa7\xd9\u201e\xd9\u0160\xd8\xa9 \xd9\u2026\xd8\xb9 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8 (\xd9\u201e\xd8\xa7 \xd9\u0160\xd8\xad\xd8\xaa\xd8\xa7\xd8\xac \xd8\xaa\xd8\xa3\xd9\u0192\xd9\u0160\xd8\xaf \xd8\xa8\xd8\xb1\xd9\u0160\xd8\xaf \xd8\xa5\xd9\u201e\xd9\u0192\xd8\xaa\xd8\xb1\xd9\u02c6\xd9\u2020\xd9\u0160):":"Share these login details with the student. No real email confirmation is required:"
+p=q?"\u0634\u0627\u0631\u0643 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u062a\u0627\u0644\u064a\u0629 \u0645\u0639 \u0627\u0644\u0637\u0627\u0644\u0628 (\u0644\u0627 \u064a\u062d\u062a\u0627\u062c \u062a\u0623\u0643\u064a\u062f \u0628\u0631\u064a\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a):":"Share these login details with the student. No real email confirmation is required:"
 p=A.c(p,e,e,e,e,A.B(a).ok.Q,e,e,e)
 o=B.H.u(0.08)
 n=A.J(14)
 m=A.aF(B.H.u(0.28),1)
-l=q?"\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8":"Student Name"
+l=q?"\u0627\u0633\u0645 \u0627\u0644\u0637\u0627\u0644\u0628":"Student Name"
 k=f.c
-j=q?"\xd8\xa7\xd8\xb3\xd9\u2026 \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xaa\xd8\xae\xd8\xaf\xd9\u2026 \xd9\u201e\xd9\u201e\xd8\xaf\xd8\xae\xd9\u02c6\xd9\u201e":"Sign-in Username"
+j=q?"\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0644\u0644\u062f\u062e\u0648\u0644":"Sign-in Username"
 i=k.f?k.c:k.d
-h=q?"\xd8\xa7\xd9\u201e\xd8\xa8\xd8\xb1\xd9\u0160\xd8\xaf \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb3\xd8\xac\xd9\u2018\xd9\u201e":"Login Email"
-g=q?"\xd8\xb1\xd9\u2026\xd8\xb2 \xd8\xa7\xd9\u201e\xd8\xaa\xd9\x81\xd8\xb9\xd9\u0160\xd9\u201e":"Activation Code"
+h=q?"\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0645\u0633\u062c\u0651\u0644":"Login Email"
+g=q?"\u0631\u0645\u0632 \u0627\u0644\u062a\u0641\u0639\u064a\u0644":"Activation Code"
 n=A.dK(A.O(A.a([p,B.ap,A.Q(e,A.O(A.a([new A.BS(l,k.a,!1,!1,e),B.W,new A.BS(j,i,!0,!1,e),B.W,new A.BS(h,k.d,!0,!1,e),B.W,new A.BS(g,k.e,!0,!0,e)],r),B.S,e,B.r,B.t,0,B.A),B.w,e,e,new A.N(o,e,m,n,e,e,B.D),e,e,e,e,B.b4,e,e,e)],r),B.ah,e,B.r,B.ab,0,B.A),e,e,B.as)
 m=f.d
-p=A.db(B.I6,B.bMP,A.c(q?"\xd9\u2020\xd8\xb3\xd8\xae \xd8\xa7\xd9\u201e\xd8\xa8\xd9\u0160\xd8\xa7\xd9\u2020\xd8\xa7\xd8\xaa":"Copy Details",e,e,e,e,e,e,e,e),new A.ar0(m,a,d),e)
+p=A.db(B.I6,B.bMP,A.c(q?"\u0646\u0633\u062e \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a":"Copy Details",e,e,e,e,e,e,e,e),new A.ar0(m,a,d),e)
 o=A.cv(B.ip,e,e,e,e,e,e,e,e,e)
-o=A.ch(B.Iq,B.bQa,A.c(q?"\xd8\xa5\xd8\xb1\xd8\xb3\xd8\xa7\xd9\u201e \xd8\xb9\xd8\xa8\xd8\xb1 \xd9\u02c6\xd8\xa7\xd8\xaa\xd8\xb3\xd8\xa7\xd8\xa8":"Send via WhatsApp",e,e,e,e,e,e,e,e),new A.ar1(m),o)
-return A.bo(A.eb(A.a([p,o,A.cZ(A.c(q?"\xd8\xaa\xd9\u2026":"Done",e,e,e,e,e,e,e,e),e,e,e,new A.ar2(a),e,e)],r),e,e,n,B.a50,new A.b1(c,B.a1),s),d.e)},
+o=A.ch(B.Iq,B.bQa,A.c(q?"\u0625\u0631\u0633\u0627\u0644 \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628":"Send via WhatsApp",e,e,e,e,e,e,e,e),new A.ar1(m),o)
+return A.bo(A.eb(A.a([p,o,A.cZ(A.c(q?"\u062a\u0645":"Done",e,e,e,e,e,e,e,e),e,e,e,new A.ar2(a),e,e)],r),e,e,n,B.a50,new A.b1(c,B.a1),s),d.e)},
 $S:63}
 A.ar0.prototype={
 $0(){var s=0,r=A.k(t.H),q=this,p
@@ -128072,7 +128072,7 @@ for(;;)switch(s){case 0:s=2
 return A.d(A.jf(new A.ix(q.a)),$async$$0)
 case 2:p=q.b
 if(p.e!=null){p=p.T(t.q).f
-p.bd(A.bz(null,null,null,null,null,B.G,null,A.c(q.c===B.u?"\xd8\xaa\xd9\u2026 \xd9\u2020\xd8\xb3\xd8\xae \xd8\xa8\xd9\u0160\xd8\xa7\xd9\u2020\xd8\xa7\xd8\xaa \xd8\xaf\xd8\xae\xd9\u02c6\xd9\u201e \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8!":"Student login details copied!",null,null,null,null,null,null,null,null),null,B.au,null,null,null,null,null,null,null,null,null,null))}return A.i(null,r)}})
+p.bd(A.bz(null,null,null,null,null,B.G,null,A.c(q.c===B.u?"\u062a\u0645 \u0646\u0633\u062e \u0628\u064a\u0627\u0646\u0627\u062a \u062f\u062e\u0648\u0644 \u0627\u0644\u0637\u0627\u0644\u0628!":"Student login details copied!",null,null,null,null,null,null,null,null),null,B.au,null,null,null,null,null,null,null,null,null,null))}return A.i(null,r)}})
 return A.j($async$$0,r)},
 $S:2}
 A.ar1.prototype={
@@ -128108,14 +128108,14 @@ $0(){A.at(this.a,!1).aM(null)
 return null},
 $S:0}
 A.aqn.prototype={
-$1(a){var s,r=null,q=this.a===B.u,p=A.c(q?"\xd8\xad\xd8\xb0\xd9\x81 \xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8 \xd8\xa7\xd9\u201e\xd8\xb7\xd8\xa7\xd9\u201e\xd8\xa8\xd8\u0178":"Delete Student Account?",r,r,r,r,r,r,r,r),o=this.b,n=o.b
+$1(a){var s,r=null,q=this.a===B.u,p=A.c(q?"\u062d\u0630\u0641 \u062d\u0633\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628\u061f":"Delete Student Account?",r,r,r,r,r,r,r,r),o=this.b,n=o.b
 o=o.c
 s="This permanently deletes "+n+" (@"+o+") and their authentication account."
-o="\xd8\xb3\xd9\u0160\xd8\xaa\xd9\u2026 \xd8\xad\xd8\xb0\xd9\x81 \xd8\xad\xd8\xb3\xd8\xa7\xd8\xa8 "+n+" (@"+o+") \xd9\u2020\xd9\u2021\xd8\xa7\xd8\xa6\xd9\u0160\xd8\xa7\xd9\u2039."
+o="\u0633\u064a\u062a\u0645 \u062d\u0630\u0641 \u062d\u0633\u0627\u0628 "+n+" (@"+o+") \u0646\u0647\u0627\u0626\u064a\u0627\u064b."
 o=A.c(q?o:s,r,r,r,r,r,r,r,r)
-n=A.cZ(A.c(q?"\xd8\xa5\xd9\u201e\xd8\xba\xd8\xa7\xd8\xa1":"Cancel",r,r,r,r,r,r,r,r),r,r,r,new A.aql(a),r,r)
+n=A.cZ(A.c(q?"\u0625\u0644\u063a\u0627\u0621":"Cancel",r,r,r,r,r,r,r,r),r,r,r,new A.aql(a),r,r)
 s=A.cv(B.a8,r,r,r,r,r,r,r,r,r)
-return A.eb(A.a([n,A.en(A.c(q?"\xd8\xad\xd8\xb0\xd9\x81 \xd9\u2020\xd9\u2021\xd8\xa7\xd8\xa6\xd9\u0160":"Delete Permanently",r,r,r,r,r,r,r,r),r,new A.aqm(a),s)],t.p),r,r,o,r,r,p)},
+return A.eb(A.a([n,A.en(A.c(q?"\u062d\u0630\u0641 \u0646\u0647\u0627\u0626\u064a":"Delete Permanently",r,r,r,r,r,r,r,r),r,new A.aqm(a),s)],t.p),r,r,o,r,r,p)},
 $S:59}
 A.aql.prototype={
 $0(){A.at(this.a,!1).aM(!1)
@@ -128150,32 +128150,32 @@ if(p.c==null){s=1
 break}p.D(new A.byX(p,l))
 case 1:return A.i(q,r)}})
 return A.j($async$Fl,r)},
-K(a2){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.a.c.dx,g=j.d,f=A.J(18),e=B.H.u(0.25),d=A.J(12),c=A.Q(i,B.ato,B.w,i,i,new A.N(B.H.u(0.12),i,i,i,i,i,B.bg),i,i,i,i,B.l8,i,i,i),b=h===B.u,a=t.p,a0=A.a([A.c(b?"\xd9\u201e\xd9\u02c6\xd8\xad\xd8\xa9 \xd8\xaa\xd8\xad\xd9\u201e\xd9\u0160\xd9\u201e\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd9\u2026\xd8\xb9\xd9\u201e\xd9\u2018\xd9\u2026 \xd9\u02c6\xd9\u2020\xd9\u201a\xd8\xa7\xd8\xb7 \xd8\xb6\xd8\xb9\xd9\x81 \xd8\xa7\xd9\u201e\xd8\xb7\xd9\u201e\xd8\xa7\xd8\xa8":"Teacher Insights & Weak-Spots Radar",i,i,i,i,B.i8,i,i,i)],a),a1=g!=null
+K(a2){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.a.c.dx,g=j.d,f=A.J(18),e=B.H.u(0.25),d=A.J(12),c=A.Q(i,B.ato,B.w,i,i,new A.N(B.H.u(0.12),i,i,i,i,i,B.bg),i,i,i,i,B.l8,i,i,i),b=h===B.u,a=t.p,a0=A.a([A.c(b?"\u0644\u0648\u062d\u0629 \u062a\u062d\u0644\u064a\u0644\u0627\u062a \u0627\u0644\u0645\u0639\u0644\u0651\u0645 \u0648\u0646\u0642\u0627\u0637 \u0636\u0639\u0641 \u0627\u0644\u0637\u0644\u0627\u0628":"Teacher Insights & Weak-Spots Radar",i,i,i,i,B.i8,i,i,i)],a),a1=g!=null
 if(a1){s=""+g.b
 r=""+g.a
 q=g.d
 p=B.k.aD(q,0)
 o=g.r
-p="Active: "+s+"/"+r+" \xe2\u20ac\xa2 Avg Score: "+p+"% \xe2\u20ac\xa2 Alerts: "+o.length
-o="\xd8\xa7\xd9\u201e\xd9\u2020\xd8\xb4\xd8\xb7\xd9\u02c6\xd9\u2020: "+s+"/"+r+" \xe2\u20ac\xa2 \xd9\u2026\xd8\xaa\xd9\u02c6\xd8\xb3\xd8\xb7 \xd8\xa7\xd9\u201e\xd8\xa5\xd8\xaa\xd9\u201a\xd8\xa7\xd9\u2020: "+B.k.aD(q,0)+"% \xe2\u20ac\xa2 \xd9\u0160\xd8\xad\xd8\xaa\xd8\xa7\xd8\xac\xd9\u02c6\xd9\u2020 \xd9\u2026\xd8\xaa\xd8\xa7\xd8\xa8\xd8\xb9\xd8\xa9: "+o.length
+p="Active: "+s+"/"+r+" \u2022 Avg Score: "+p+"% \u2022 Alerts: "+o.length
+o="\u0627\u0644\u0646\u0634\u0637\u0648\u0646: "+s+"/"+r+" \u2022 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0625\u062a\u0642\u0627\u0646: "+B.k.aD(q,0)+"% \u2022 \u064a\u062d\u062a\u0627\u062c\u0648\u0646 \u0645\u062a\u0627\u0628\u0639\u0629: "+o.length
 s=b?o:p
 a0.push(A.c(s,i,i,i,i,A.B(a2).ok.Q,i,i,i))}a0=A.aj(A.O(a0,B.S,i,B.r,B.t,0,B.A),1)
-s=b?"\xd8\xaa\xd8\xad\xd8\xaf\xd9\u0160\xd8\xab":"Refresh"
+s=b?"\u062a\u062d\u062f\u064a\u062b":"Refresh"
 s=A.bv(i,i,B.apV,i,i,j.gaTZ(),i,i,s,i)
 d=A.a([A.e6(!1,d,!0,A.S(A.a([c,B.b5,a0,s,A.aX(j.e?B.aoe:B.HG,i,i,i)],a),B.x,i,B.r,B.t,0,i),i,!0,i,i,i,i,i,i,i,i,i,i,new A.byZ(j),i,i,i,i,i,i,i)],a)
 if(j.e&&a1){c=A.a([B.G_],a)
 a0=g.e
-if(!(a0.length!==0||g.f.length!==0||g.r.length!==0)){b=b?"\xd9\u201e\xd8\xa7 \xd8\xaa\xd9\u02c6\xd8\xac\xd8\xaf \xd8\xaa\xd9\u2020\xd8\xa8\xd9\u0160\xd9\u2021\xd8\xa7\xd8\xaa \xd8\xb6\xd8\xb9\xd9\x81 \xd8\xad\xd8\xa7\xd9\u201e\xd9\u0160\xd8\xa7\xd9\u2039 \xe2\u20ac\u201d \xd9\x81\xd9\u02c6\xd8\xb1 \xd8\xad\xd9\u201e\xd9\u2018 \xd8\xa7\xd9\u201e\xd8\xb7\xd9\u201e\xd8\xa7\xd8\xa8 \xd9\u201e\xd9\u201e\xd8\xa7\xd8\xae\xd8\xaa\xd8\xa8\xd8\xa7\xd8\xb1\xd8\xa7\xd8\xaa \xd8\xa3\xd9\u02c6 \xd8\xa3\xd9\u02c6\xd8\xb1\xd8\xa7\xd9\u201a \xd8\xa7\xd9\u201e\xd8\xb9\xd9\u2026\xd9\u201e \xd8\xb3\xd8\xaa\xd8\xb8\xd9\u2021\xd8\xb1 \xd9\u2021\xd9\u2020\xd8\xa7 \xd8\xaa\xd9\u201e\xd9\u201a\xd8\xa7\xd8\xa6\xd9\u0160\xd8\xa7\xd9\u2039 \xd8\xa3\xd9\u0192\xd8\xab\xd8\xb1 \xd8\xa7\xd9\u201e\xd8\xaf\xd8\xb1\xd9\u02c6\xd8\xb3 \xd9\u02c6\xd8\xa7\xd9\u201e\xd9\u0192\xd9\u201e\xd9\u2026\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xaa\xd9\u0160 \xd8\xaa\xd8\xad\xd8\xaa\xd8\xa7\xd8\xac \xd9\u2026\xd8\xb1\xd8\xa7\xd8\xac\xd8\xb9\xd8\xa9.":"No weak-spot alerts yet \xe2\u20ac\u201d once students complete exams or worksheets, top struggling topics and missed words will appear here automatically."
+if(!(a0.length!==0||g.f.length!==0||g.r.length!==0)){b=b?"\u0644\u0627 \u062a\u0648\u062c\u062f \u062a\u0646\u0628\u064a\u0647\u0627\u062a \u0636\u0639\u0641 \u062d\u0627\u0644\u064a\u0627\u064b \u2014 \u0641\u0648\u0631 \u062d\u0644\u0651 \u0627\u0644\u0637\u0644\u0627\u0628 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0623\u0648 \u0623\u0648\u0631\u0627\u0642 \u0627\u0644\u0639\u0645\u0644 \u0633\u062a\u0638\u0647\u0631 \u0647\u0646\u0627 \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b \u0623\u0643\u062b\u0631 \u0627\u0644\u062f\u0631\u0648\u0633 \u0648\u0627\u0644\u0643\u0644\u0645\u0627\u062a \u0627\u0644\u062a\u064a \u062a\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629.":"No weak-spot alerts yet \u2014 once students complete exams or worksheets, top struggling topics and missed words will appear here automatically."
 c.push(A.c(b,i,i,i,i,A.B(a2).ok.Q,i,i,i))}else{a1=A.a([],a)
-if(a0.length!==0){s=A.a([A.c(b?"\xd8\xa3\xd9\u0192\xd8\xab\xd8\xb1 \xd8\xa7\xd9\u201e\xd8\xaf\xd8\xb1\xd9\u02c6\xd8\xb3 \xd9\u02c6\xd8\xa7\xd9\u201e\xd8\xa7\xd8\xae\xd8\xaa\xd8\xa8\xd8\xa7\xd8\xb1\xd8\xa7\xd8\xaa \xd8\xa7\xd9\u201e\xd8\xaa\xd9\u0160 \xd8\xaa\xd8\xad\xd8\xaa\xd8\xa7\xd8\xac \xd9\u2026\xd8\xb1\xd8\xa7\xd8\xac\xd8\xb9\xd8\xa9:":"Top Struggling Lessons / Exams:",i,i,i,i,B.bGX,i,i,i),B.az],a)
+if(a0.length!==0){s=A.a([A.c(b?"\u0623\u0643\u062b\u0631 \u0627\u0644\u062f\u0631\u0648\u0633 \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0627\u0644\u062a\u064a \u062a\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629:":"Top Struggling Lessons / Exams:",i,i,i,i,B.bGX,i,i,i),B.az],a)
 for(r=a0.length,n=0;n<a0.length;a0.length===r||(0,A.D)(a0),++n){m=a0[n]
-s.push(new A.a6(B.qI,A.S(A.a([B.apk,B.bF,new A.dH(1,B.bD,A.c(b?m.c:m.b,i,i,i,i,B.kk,i,i,i),i),A.c(B.k.aD(m.d,0)+"% ("+m.f+"\xc3\u2014)",i,i,i,i,B.bIn,i,i,i)],a),B.x,i,B.r,B.t,0,i),i))}s.push(B.a0)
+s.push(new A.a6(B.qI,A.S(A.a([B.apk,B.bF,new A.dH(1,B.bD,A.c(b?m.c:m.b,i,i,i,i,B.kk,i,i,i),i),A.c(B.k.aD(m.d,0)+"% ("+m.f+"\xd7)",i,i,i,i,B.bIn,i,i,i)],a),B.x,i,B.r,B.t,0,i),i))}s.push(B.a0)
 B.h.F(a1,s)}a0=g.f
-if(a0.length!==0){s=A.a([A.c(b?"\xd8\xa3\xd9\u0192\xd8\xab\xd8\xb1 \xd8\xa7\xd9\u201e\xd8\xa3\xd8\xb3\xd8\xa6\xd9\u201e\xd8\xa9 \xd9\u02c6\xd8\xa7\xd9\u201e\xd9\u0192\xd9\u201e\xd9\u2026\xd8\xa7\xd8\xaa \xd8\xaa\xd9\u0192\xd8\xb1\xd8\xa7\xd8\xb1\xd8\xa7\xd9\u2039 \xd9\x81\xd9\u0160 \xd8\xa8\xd9\u2020\xd9\u0192 \xd8\xa7\xd9\u201e\xd8\xa3\xd8\xae\xd8\xb7\xd8\xa7\xd8\xa1:":"Most Missed Questions / Words:",i,i,i,i,B.bHV,i,i,i),B.az],a)
+if(a0.length!==0){s=A.a([A.c(b?"\u0623\u0643\u062b\u0631 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u0644\u0645\u0627\u062a \u062a\u0643\u0631\u0627\u0631\u0627\u064b \u0641\u064a \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621:":"Most Missed Questions / Words:",i,i,i,i,B.bHV,i,i,i),B.az],a)
 for(r=a0.length,n=0;n<a0.length;a0.length===r||(0,A.D)(a0),++n){l=a0[n]
-s.push(new A.a6(B.qI,A.c("\xe2\u20ac\xa2 "+l.a+"  \xe2\u2020\u2019  "+l.b+" ("+l.c+"\xc3\u2014)",i,i,i,i,B.kk,i,i,i),i))}s.push(B.a0)
+s.push(new A.a6(B.qI,A.c("\u2022 "+l.a+"  \u2192  "+l.b+" ("+l.c+"\xd7)",i,i,i,i,B.kk,i,i,i),i))}s.push(B.a0)
 B.h.F(a1,s)}a0=g.r
-if(a0.length!==0){s=A.c(b?"\xd8\xb7\xd9\u201e\xd8\xa7\xd8\xa8 \xd9\u0160\xd8\xad\xd8\xaa\xd8\xa7\xd8\xac\xd9\u02c6\xd9\u2020 \xd8\xaf\xd8\xb9\xd9\u2026\xd8\xa7\xd9\u2039 \xd9\u02c6\xd9\u2026\xd8\xaa\xd8\xa7\xd8\xa8\xd8\xb9\xd8\xa9 \xd9\u2021\xd8\xb0\xd8\xa7 \xd8\xa7\xd9\u201e\xd8\xa3\xd8\xb3\xd8\xa8\xd9\u02c6\xd8\xb9:":"Students Needing Follow-Up:",i,i,i,i,B.a2R,i,i,i)
+if(a0.length!==0){s=A.c(b?"\u0637\u0644\u0627\u0628 \u064a\u062d\u062a\u0627\u062c\u0648\u0646 \u062f\u0639\u0645\u0627\u064b \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0647\u0630\u0627 \u0627\u0644\u0623\u0633\u0628\u0648\u0639:":"Students Needing Follow-Up:",i,i,i,i,B.a2R,i,i,i)
 r=A.a([],a)
 for(b=a0.length,n=0;n<a0.length;a0.length===b||(0,A.D)(a0),++n){k=a0[n]
 r.push(A.mB(B.apz,i,A.c(k.b+" ("+B.k.aD(k.c,0)+"%)",i,i,i,i,B.CA,i,i,i),i))}B.h.F(a1,A.a([s,B.az,A.ce(B.aI,r,B.aG,i,6,6)],a))}B.h.F(c,a1)}B.h.F(d,c)}return A.bR(new A.a6(B.b4,A.O(d,B.S,i,B.r,B.t,0,B.A),i),i,i,B.bMN,i,new A.b1(f,new A.aw(e,1,B.Z,-1)))}}
