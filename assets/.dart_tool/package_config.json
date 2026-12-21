@@ -183,7 +183,7 @@
     },
     {
       "name": "dart_jsonwebtoken",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/dart_jsonwebtoken-3.4.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/dart_jsonwebtoken-3.4.2",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -435,7 +435,7 @@
     },
     {
       "name": "native_toolchain_c",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/native_toolchain_c-0.19.6",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/native_toolchain_c-0.19.7",
       "packageUri": "lib/",
       "languageVersion": "3.10"
     },
@@ -471,9 +471,9 @@
     },
     {
       "name": "path_provider",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider-2.1.6",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider-2.1.7",
       "packageUri": "lib/",
-      "languageVersion": "3.10"
+      "languageVersion": "3.13"
     },
     {
       "name": "path_provider_android",
@@ -483,15 +483,15 @@
     },
     {
       "name": "path_provider_foundation",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_foundation-2.6.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_foundation-2.6.1",
       "packageUri": "lib/",
-      "languageVersion": "3.10"
+      "languageVersion": "3.13"
     },
     {
       "name": "path_provider_linux",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_linux-2.2.2",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_linux-2.2.3",
       "packageUri": "lib/",
-      "languageVersion": "3.10"
+      "languageVersion": "3.13"
     },
     {
       "name": "path_provider_platform_interface",
@@ -501,13 +501,13 @@
     },
     {
       "name": "path_provider_windows",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_windows-2.3.0",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/path_provider_windows-2.3.1",
       "packageUri": "lib/",
-      "languageVersion": "3.2"
+      "languageVersion": "3.13"
     },
     {
       "name": "pdf",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.13.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.14.0",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
@@ -651,19 +651,19 @@
     },
     {
       "name": "sqflite",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite-2.4.7",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite-2.4.8",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
     {
       "name": "sqflite_android",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_android-2.4.7",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_android-2.4.8",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
     {
       "name": "sqflite_common",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common-2.5.18+1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqflite_common-2.5.19",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
