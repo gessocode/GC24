@@ -18,7 +18,12 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="GC24 English (GC24 — Gezuli.Edu) Interactive English Learning Platform by GessoCode.">
+  <meta name="description" content="GC24 English (GC24 — Gezuli.Edu) Interactive English Learning Platform &amp; Portfolio by Mohamed Hussien (GessoCode).">
+  <meta name="keywords" content="GC24 English, GessoCode, Mohamed Hussien Elgezuli, تعلم اللغة الإنجليزية, محمد حسين الجزولي">
+  <meta property="og:title" content="GC24 English — GessoCode">
+  <meta property="og:description" content="Interactive English Learning Platform (Android, Windows &amp; Web) and Official Portfolio by Mohamed Hussien (GessoCode).">
+  <meta property="og:url" content="https://gessocode.github.io/GC24/">
+  <link rel="canonical" href="https://gessocode.github.io/GC24/">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -91,6 +96,24 @@
         setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 400);
       }
     });
+    // Ensure deployed Web updates always activate immediately instead of staying stuck on stale Service Worker caches.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        regs.forEach(function (reg) {
+          reg.update().catch(function () {});
+          if (reg.waiting) {
+            reg.waiting.postMessage('skipWaiting');
+          }
+        });
+      }).catch(function () {});
+      var refreshing = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!refreshing) {
+          refreshing = true;
+          window.location.reload();
+        }
+      });
+    }
   </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>

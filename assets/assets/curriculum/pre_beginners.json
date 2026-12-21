@@ -7645,7 +7645,7 @@
           "id": "pb_g1_p_q5",
           "lessonNumber": 3,
           "promptEn": "Complete: Hello, my ________ is Sarah.",
-          "promptAr": "أكمل الجملة: المعنى: مرحباً، ........ سارة.",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): مرحباً، ........ سارة.",
           "options": [
             "chair",
             "book",
@@ -7761,7 +7761,7 @@
           "id": "pb_g1_f_q2",
           "lessonNumber": 1,
           "promptEn": "Complete: Excuse me, are you Adam ________?",
-          "promptAr": "أكمل الجملة: المعنى: عذراً، هل أنت آدم ........؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): عذراً، هل أنت آدم ........؟",
           "options": [
             "Smith",
             "Campbell",
@@ -7917,7 +7917,7 @@
           "id": "pb_g2_p_q2",
           "lessonNumber": 6,
           "promptEn": "Complete: I was at my ________ house.",
-          "promptAr": "أكمل الجملة: المعنى: كنتُ في منزل ........",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): كنتُ في منزل ........",
           "options": [
             "Tom's",
             "grandfather's",
@@ -7931,7 +7931,7 @@
           "id": "pb_g2_p_q3",
           "lessonNumber": 7,
           "promptEn": "Complete: The book is ________ the table.",
-          "promptAr": "أكمل الجملة: المعنى: الكتاب ........ الطاولة.",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): الكتاب ........ الطاولة.",
           "options": [
             "on",
             "in",
@@ -7945,7 +7945,7 @@
           "id": "pb_g2_p_q4",
           "lessonNumber": 7,
           "promptEn": "Complete: The fish is ________ the water.",
-          "promptAr": "أكمل الجملة: المعنى: السمكة ........ الماء.",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): السمكة ........ الماء.",
           "options": [
             "under",
             "on",
@@ -8087,7 +8087,7 @@
           "id": "pb_g2_f_q3",
           "lessonNumber": 7,
           "promptEn": "Complete: My shoes are ________ my bed.",
-          "promptAr": "أكمل الجملة: المعنى: حذائي ........ سريري.",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): حذائي ........ سريري.",
           "options": [
             "in",
             "under",
@@ -8101,7 +8101,7 @@
           "id": "pb_g2_f_q4",
           "lessonNumber": 7,
           "promptEn": "Complete: The fish is ________ the water.",
-          "promptAr": "أكمل الجملة: المعنى: السمكة ........ الماء.",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): السمكة ........ الماء.",
           "options": [
             "in",
             "on",
@@ -8791,7 +8791,7 @@
           "id": "pb_g4_f_q9",
           "lessonNumber": 20,
           "promptEn": "Complete: He cleans buildings. He is a ________.",
-          "promptAr": "أكمل الجملة: المعنى: هو ينظف المباني. إنه ........",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): هو ينظف المباني. إنه ........",
           "options": [
             "waiter",
             "cashier",
@@ -9217,7 +9217,7 @@
           "id": "pb_g6_p_q6",
           "lessonNumber": 28,
           "promptEn": "Complete: Please speak ________",
-          "promptAr": "أكمل الجملة: المعنى: تحدث ........ من فضلك",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): تحدث ........ من فضلك",
           "options": [
             "slowly",
             "sorry",
@@ -9231,7 +9231,7 @@
           "id": "pb_g6_p_q7",
           "lessonNumber": 29,
           "promptEn": "Complete: Where is the ________ station?",
-          "promptAr": "أكمل الجملة: المعنى: أين محطة ........؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): أين محطة ........؟",
           "options": [
             "chemist",
             "hotel",
@@ -9345,7 +9345,7 @@
           "id": "pb_g6_f_q5",
           "lessonNumber": 28,
           "promptEn": "Complete: Please speak ________",
-          "promptAr": "أكمل الجملة: المعنى: تحدث ........ من فضلك",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): تحدث ........ من فضلك",
           "options": [
             "sorry",
             "slowly",
@@ -9387,7 +9387,7 @@
           "id": "pb_g6_f_q8",
           "lessonNumber": 29,
           "promptEn": "Complete: Where is the ________ station?",
-          "promptAr": "أكمل الجملة: المعنى: أين محطة ........؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): أين محطة ........؟",
           "options": [
             "petrol",
             "hotel",
@@ -9462,7 +9462,7 @@
           "id": "pb_g7_p_q3",
           "lessonNumber": 32,
           "promptEn": "Complete: Would you like something to ________?",
-          "promptAr": "أكمل الجملة: المعنى: هل ترغب في شيء لـ ........؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): هل ترغب في شيء لـ ........؟",
           "options": [
             "litre",
             "eat",
@@ -9489,7 +9489,7 @@
           "id": "pb_g7_p_q5",
           "lessonNumber": 34,
           "promptEn": "Complete: Could I have the ________, please",
-          "promptAr": "أكمل الجملة: المعنى: هل يمكنني الحصول على ........ من فضلك؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): هل يمكنني الحصول على ........ من فضلك؟",
           "options": [
             "menu",
             "minutes",
@@ -9530,7 +9530,7 @@
           "id": "pb_g7_p_q8",
           "lessonNumber": 35,
           "promptEn": "Complete: When ________ you there?",
-          "promptAr": "أكمل الجملة: المعنى: متى ........ هناك؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): متى ........ هناك؟",
           "options": [
             "is",
             "were",
@@ -9605,7 +9605,7 @@
           "id": "pb_g7_f_q3",
           "lessonNumber": 32,
           "promptEn": "Complete: Would you like something to ________?",
-          "promptAr": "أكمل الجملة: المعنى: هل ترغب في شيء لـ ........؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): هل ترغب في شيء لـ ........؟",
           "options": [
             "pound",
             "litre",
@@ -9646,7 +9646,7 @@
           "id": "pb_g7_f_q6",
           "lessonNumber": 34,
           "promptEn": "Complete: Could I have the ________, please",
-          "promptAr": "أكمل الجملة: المعنى: هل يمكنني الحصول على ........ من فضلك؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): هل يمكنني الحصول على ........ من فضلك؟",
           "options": [
             "years",
             "minutes",
@@ -9674,7 +9674,7 @@
           "id": "pb_g7_f_q8",
           "lessonNumber": 35,
           "promptEn": "Complete: When ________ you there?",
-          "promptAr": "أكمل الجملة: المعنى: متى ........ هناك؟",
+          "promptAr": "أكمل الجملة (المعنى بالعربية): متى ........ هناك؟",
           "options": [
             "were",
             "is",

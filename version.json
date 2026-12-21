@@ -1,10 +1,10 @@
 {
-  "version": "2.12.0+19",
-  "releasedAt": "2026-12-08",
-  "releaseNotesAr": "صوت بشري طبيعي موحّد للقراءة مع 4 سرعات حقيقية وتزامن دقيق لكل كلمة، تحسينات الأداء والأمان، ولوحة تحليلات ذكية للمعلّم.",
-  "releaseNotesEn": "Unified natural human reading voice with live 4-speed control & exact word sync, security hardening, and smart Teacher Analytics.",
-  "windowsSetupUrl": "https://github.com/gessocode/GC24/releases/latest",
-  "androidApkUrl": "https://github.com/gessocode/GC24/releases/latest",
-  "androidLiteApkUrl": "https://github.com/gessocode/GC24/releases/latest",
+  "version": "2.14.0+20",
+  "releasedAt": "2026-12-17",
+  "releaseNotesAr": "صوت بريطاني RP موحد (24kHz) وصفر شخشخة عبر 5,052 مقطعاً، ألوان ثلاثية الأبعاد زاهية وشخصية كرتونية متحركة، نطق فوري لكل كلمة عربية وإنجليزية، وفلتر عزل الصوت البشري القريب ورفض الضوضاء في الميكروفون.",
+  "releaseNotesEn": "Unified 24kHz British RP & zero-crackle across 5,052 clips, vibrant 3D word tiles & animated mascot, instant AR/EN word tap audio, and near-field human-voice mic noise rejection.",
+  "windowsSetupUrl": "https://github.com/gessocode/GC24/releases/download/v2.14.0%2B20/GC24_English_Setup_v2.14.0%2B20.exe",
+  "androidApkUrl": "https://github.com/gessocode/GC24/releases/download/v2.14.0%2B20/GC24_English_v2.14.0%2B20.apk",
+  "androidLiteApkUrl": "https://github.com/gessocode/GC24/releases/download/v2.14.0%2B20/GC24_English_Lite_ARM64_v2.14.0%2B20.apk",
   "webUrl": "https://gessocode.github.io/GC24/"
 }
