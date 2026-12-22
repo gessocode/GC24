@@ -1,10 +1,10 @@
 {
-  "version": "2.17.0+23",
+  "version": "2.18.0+24",
   "releasedAt": "2026-12-22",
-  "releaseNotesAr": "تحديث GC24 English v2.17.0+23: مركز تحديثات مدمج في القائمة المنسدلة ولوحة الطالب والإدارة بضغطة واحدة، توحيد التسمية والروابط المباشرة، بنك أصوات استوديو v4 الهادئ (7,085 مقطعاً بريطانياً وعربياً)، تتبع تظليل دقيق مع السرعة، وإصلاح الميكروفون وعزل الضوضاء على أندرويد.",
-  "releaseNotesEn": "GC24 English v2.17.0+23: Built-in 1-tap Update Center across Student & Admin dropdown menus + global banner, unified naming & direct download URLs, calm v4 Studio Audio Bank (7,085 British RP & Saudi Arabic clips), speed-synced highlights, and hardened Android human-voice microphone capture.",
-  "windowsSetupUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.17.0.exe",
-  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.17.0.apk",
-  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.17.0.apk",
+  "releaseNotesAr": "تحديث GC24 English v2.18.0+24: بنك صوتيات استوديو v5 الكامل (10,264 مقطع MP3 هادئ وبنسبة حجم أقل 8x لاستجابة فورية في الاختبارات، الاستماع، المبتدئين، والألعاب)، اتصال مستمر Keep-Alive وتجميد المزامنة الخلفية أثناء التفاعل، تشجيع صوتي ثنائي اللغة عند الإجابة الصحيحة والخاطئة، ومركز التحديثات بضغطة واحدة.",
+  "releaseNotesEn": "GC24 English v2.18.0+24: Complete v5 Studio MP3 Audio Bank (10,264 crisp clips — 8x lighter for instant playback across all Quizzes, Listening drills, Pre-Beginners & Games), persistent HTTP keep-alive & foreground-first prefetch, warm bilingual praise + try-again encouragement voices, and 1-tap Update Center.",
+  "windowsSetupUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.18.0.exe",
+  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.0.apk",
+  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.0.apk",
   "webUrl": "https://gessocode.github.io/GC24/"
 }
