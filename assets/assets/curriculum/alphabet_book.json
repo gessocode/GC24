@@ -13241,8 +13241,8 @@
       "questions": [
         {
           "id": "alpha_t1_p_q1",
-          "promptEn": "Listen to \"name\" — which pronunciation rule of Letter A does it follow?",
-          "promptAr": "استمع إلى كلمة \"name\" — ما هو الرمز الصوتي الصحيح لنطق الحرف A فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter A pronunciation rule heard in \"name\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف A في كلمة \"name\":",
           "audioWord": "name",
           "options": [
             "A + R = /ɑː/",
@@ -13256,8 +13256,8 @@
         },
         {
           "id": "alpha_t1_p_q2",
-          "promptEn": "Which word follows Rule 2 of Letter A (/æ/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف A (/æ/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter A Rule 2 (/æ/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف A (/æ/):",
           "audioWord": "cat",
           "options": [
             "cake",
@@ -13271,8 +13271,8 @@
         },
         {
           "id": "alpha_t1_p_q3",
-          "promptEn": "In which word is the letter B silent?",
-          "promptAr": "في أي كلمة يكون الحرف B صامتاً لا يُنطق؟",
+          "promptEn": "Oxford Phonics (Practice Set 1 • Q3) \"climb\": In which word is the letter B silent?",
+          "promptAr": "تقييم أكسفورد (Practice Set 1 • س3): في أي كلمة يكون الحرف B صامتاً لا يُنطق؟",
           "audioWord": "climb",
           "options": [
             "book",
@@ -13286,8 +13286,8 @@
         },
         {
           "id": "alpha_t1_p_q4",
-          "promptEn": "Why is B silent in the word \"doubt\"?",
-          "promptAr": "لماذا يكون الحرف B صامتاً في كلمة \"doubt\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 1 • Q4) \"doubt\": Why is B silent in the word \"doubt\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 1 • س4): لماذا يكون الحرف B صامتاً في كلمة \"doubt\"؟",
           "audioWord": "doubt",
           "options": [
             "It is not silent",
@@ -13301,8 +13301,8 @@
         },
         {
           "id": "alpha_t1_p_q5",
-          "promptEn": "Listen to \"class\" — which pronunciation rule of Letter C does it follow?",
-          "promptAr": "استمع إلى كلمة \"class\" — ما هو الرمز الصوتي الصحيح لنطق الحرف C فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter C pronunciation rule heard in \"class\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف C في كلمة \"class\":",
           "audioWord": "class",
           "options": [
             "/eɪ/",
@@ -13316,8 +13316,8 @@
         },
         {
           "id": "alpha_t1_p_q6",
-          "promptEn": "Which word follows Rule 2 of Letter C (/s/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف C (/s/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter C Rule 2 (/s/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف C (/s/):",
           "audioWord": "circle",
           "options": [
             "class",
@@ -13331,8 +13331,8 @@
         },
         {
           "id": "alpha_t1_p_q7",
-          "promptEn": "Listen to \"draw\" — which pronunciation rule of Letter D does it follow?",
-          "promptAr": "استمع إلى كلمة \"draw\" — ما هو الرمز الصوتي الصحيح لنطق الحرف D فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter D pronunciation rule heard in \"draw\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف D في كلمة \"draw\":",
           "audioWord": "draw",
           "options": [
             "/d/",
@@ -13346,8 +13346,8 @@
         },
         {
           "id": "alpha_t1_p_q8",
-          "promptEn": "Which word follows Rule 2 of Letter D (-ed = /d/ • /t/ • /ɪd/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف D (-ed = /d/ • /t/ • /ɪd/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter D Rule 2 (-ed = /d/ • /t/ • /ɪd/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف D (-ed = /d/ • /t/ • /ɪd/):",
           "audioWord": "played",
           "options": [
             "draw",
@@ -13378,8 +13378,8 @@
       "questions": [
         {
           "id": "alpha_t1_f_q1",
-          "promptEn": "Listen carefully to \"man\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"man\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"man\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"man\"؟",
           "audioWord": "man",
           "options": [
             "سوق",
@@ -13393,8 +13393,8 @@
         },
         {
           "id": "alpha_t1_f_q2",
-          "promptEn": "Choose the word that matches \"A + R = /ɑː/\" in Letter A:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (A + R = /ɑː/) في الحرف A:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"A + R = /ɑː/\" for Letter A?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"A + R = /ɑː/\" للحرف A بشكل صحيح؟",
           "audioWord": "star",
           "options": [
             "cake",
@@ -13408,8 +13408,8 @@
         },
         {
           "id": "alpha_t1_f_q3",
-          "promptEn": "Which pair of words BOTH have a silent B?",
-          "promptAr": "أي زوج من الكلمات يحتويان معاً على حرف B صامت؟",
+          "promptEn": "Oxford Phonics (Practice Set 2 • Q3) \"lamb\": Which pair of words BOTH have a silent B?",
+          "promptAr": "تقييم أكسفورد (Practice Set 2 • س3): أي زوج من الكلمات يحتويان معاً على حرف B صامت؟",
           "audioWord": "lamb",
           "options": [
             "book & bag",
@@ -13423,8 +13423,8 @@
         },
         {
           "id": "alpha_t1_f_q4",
-          "promptEn": "Listen to \"bread\". How is B pronounced here?",
-          "promptAr": "استمع إلى \"bread\". كيف يُنطق الحرف B هنا؟",
+          "promptEn": "Oxford Phonics (Practice Set 2 • Q4) \"bread\": Listen to \"bread\". How is B pronounced here?",
+          "promptAr": "تقييم أكسفورد (Practice Set 2 • س4): استمع إلى \"bread\". كيف يُنطق الحرف B هنا؟",
           "audioWord": "bread",
           "options": [
             "Silent",
@@ -13438,8 +13438,8 @@
         },
         {
           "id": "alpha_t1_f_q5",
-          "promptEn": "Listen carefully to \"civil\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"civil\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"civil\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"civil\"؟",
           "audioWord": "civil",
           "options": [
             "شمبانيا",
@@ -13453,8 +13453,8 @@
         },
         {
           "id": "alpha_t1_f_q6",
-          "promptEn": "Choose the word that matches \"CH = /tʃ/ • /k/ • /ʃ/\" in Letter C:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (CH = /tʃ/ • /k/ • /ʃ/) في الحرف C:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"CH = /tʃ/ • /k/ • /ʃ/\" for Letter C?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"CH = /tʃ/ • /k/ • /ʃ/\" للحرف C بشكل صحيح؟",
           "audioWord": "machine",
           "options": [
             "cloud",
@@ -13468,8 +13468,8 @@
         },
         {
           "id": "alpha_t1_f_q7",
-          "promptEn": "Listen carefully to \"used\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"used\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"used\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"used\"؟",
           "audioWord": "used",
           "options": [
             "استخدم (/d/)",
@@ -13483,8 +13483,8 @@
         },
         {
           "id": "alpha_t1_f_q8",
-          "promptEn": "Choose the word that matches \"Flap D = /ɾ/\" in Letter D:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Flap D = /ɾ/) في الحرف D:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Flap D = /ɾ/\" for Letter D?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Flap D = /ɾ/\" للحرف D بشكل صحيح؟",
           "audioWord": "better",
           "options": [
             "date",
@@ -13498,8 +13498,8 @@
         },
         {
           "id": "alpha_t1_f_q9",
-          "promptEn": "Listen carefully to \"belt\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"belt\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"belt\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"belt\"؟",
           "audioWord": "belt",
           "options": [
             "عضو",
@@ -13513,8 +13513,8 @@
         },
         {
           "id": "alpha_t1_f_q10",
-          "promptEn": "Choose the word that matches \"Schwa /ə/\" in Letter E:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Schwa /ə/) في الحرف E:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Schwa /ə/\" for Letter E?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Schwa /ə/\" للحرف E بشكل صحيح؟",
           "audioWord": "taken",
           "options": [
             "compete",
@@ -13545,8 +13545,8 @@
       "questions": [
         {
           "id": "alpha_t2_p_q1",
-          "promptEn": "Listen to \"fan\" — which pronunciation rule of Letter F does it follow?",
-          "promptAr": "استمع إلى كلمة \"fan\" — ما هو الرمز الصوتي الصحيح لنطق الحرف F فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter F pronunciation rule heard in \"fan\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف F في كلمة \"fan\":",
           "audioWord": "fan",
           "options": [
             "/eɪ/",
@@ -13560,8 +13560,8 @@
         },
         {
           "id": "alpha_t2_p_q2",
-          "promptEn": "Which word follows Rule 2 of Letter F (PH = /f/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف F (PH = /f/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter F Rule 2 (PH = /f/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف F (PH = /f/):",
           "audioWord": "phone",
           "options": [
             "fat",
@@ -13575,8 +13575,8 @@
         },
         {
           "id": "alpha_t2_p_q3",
-          "promptEn": "Listen to \"gate\" — which pronunciation rule of Letter G does it follow?",
-          "promptAr": "استمع إلى كلمة \"gate\" — ما هو الرمز الصوتي الصحيح لنطق الحرف G فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter G pronunciation rule heard in \"gate\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف G في كلمة \"gate\":",
           "audioWord": "gate",
           "options": [
             "GH = Silent / /f/",
@@ -13590,8 +13590,8 @@
         },
         {
           "id": "alpha_t2_p_q4",
-          "promptEn": "Which word follows Rule 2 of Letter G (/dʒ/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف G (/dʒ/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter G Rule 2 (/dʒ/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف G (/dʒ/):",
           "audioWord": "giant",
           "options": [
             "gate",
@@ -13605,8 +13605,8 @@
         },
         {
           "id": "alpha_t2_p_q5",
-          "promptEn": "Listen to \"hat\" — which pronunciation rule of Letter H does it follow?",
-          "promptAr": "استمع إلى كلمة \"hat\" — ما هو الرمز الصوتي الصحيح لنطق الحرف H فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter H pronunciation rule heard in \"hat\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف H في كلمة \"hat\":",
           "audioWord": "hat",
           "options": [
             "/h/",
@@ -13620,8 +13620,8 @@
         },
         {
           "id": "alpha_t2_p_q6",
-          "promptEn": "Which word follows Rule 2 of Letter H (Silent H)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف H (Silent H)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter H Rule 2 (Silent H):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف H (Silent H):",
           "audioWord": "honest",
           "options": [
             "hat",
@@ -13635,8 +13635,8 @@
         },
         {
           "id": "alpha_t2_p_q7",
-          "promptEn": "Listen to \"five\" — which pronunciation rule of Letter I does it follow?",
-          "promptAr": "استمع إلى كلمة \"five\" — ما هو الرمز الصوتي الصحيح لنطق الحرف I فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter I pronunciation rule heard in \"five\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف I في كلمة \"five\":",
           "audioWord": "five",
           "options": [
             "/eɪ/",
@@ -13650,8 +13650,8 @@
         },
         {
           "id": "alpha_t2_p_q8",
-          "promptEn": "Which word follows Rule 2 of Letter I (/ɪ/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف I (/ɪ/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter I Rule 2 (/ɪ/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف I (/ɪ/):",
           "audioWord": "in",
           "options": [
             "five",
@@ -13682,8 +13682,8 @@
       "questions": [
         {
           "id": "alpha_t2_f_q1",
-          "promptEn": "Listen carefully to \"elephant\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"elephant\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"elephant\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"elephant\"؟",
           "audioWord": "elephant",
           "options": [
             "سيمفونية",
@@ -13697,8 +13697,8 @@
         },
         {
           "id": "alpha_t2_f_q2",
-          "promptEn": "Choose the word that matches \"PH = /f/\" in Letter F:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (PH = /f/) في الحرف F:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"PH = /f/\" for Letter F?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"PH = /f/\" للحرف F بشكل صحيح؟",
           "audioWord": "photo",
           "options": [
             "fat",
@@ -13712,8 +13712,8 @@
         },
         {
           "id": "alpha_t2_f_q3",
-          "promptEn": "Listen carefully to \"gym\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"gym\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"gym\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"gym\"؟",
           "audioWord": "gym",
           "options": [
             "حوض تغذية",
@@ -13727,8 +13727,8 @@
         },
         {
           "id": "alpha_t2_f_q4",
-          "promptEn": "Choose the word that matches \"GH = Silent / /f/\" in Letter G:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (GH = Silent / /f/) في الحرف G:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"GH = Silent / /f/\" for Letter G?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"GH = Silent / /f/\" للحرف G بشكل صحيح؟",
           "audioWord": "cough",
           "options": [
             "goal",
@@ -13742,8 +13742,8 @@
         },
         {
           "id": "alpha_t2_f_q5",
-          "promptEn": "Listen carefully to \"hour\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"hour\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"hour\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"hour\"؟",
           "audioWord": "hour",
           "options": [
             "ساعة",
@@ -13757,8 +13757,8 @@
         },
         {
           "id": "alpha_t2_f_q6",
-          "promptEn": "Choose the word that matches \"SH • CH • TH • WH\" in Letter H:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (SH • CH • TH • WH) في الحرف H:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"SH • CH • TH • WH\" for Letter H?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"SH • CH • TH • WH\" للحرف H بشكل صحيح؟",
           "audioWord": "honor",
           "options": [
             "hair",
@@ -13772,8 +13772,8 @@
         },
         {
           "id": "alpha_t2_f_q7",
-          "promptEn": "Listen carefully to \"is\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"is\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"is\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"is\"؟",
           "audioWord": "is",
           "options": [
             "مدير",
@@ -13787,8 +13787,8 @@
         },
         {
           "id": "alpha_t2_f_q8",
-          "promptEn": "Choose the word that matches \"/ə/ • /ɜː/\" in Letter I:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (/ə/ • /ɜː/) في الحرف I:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"/ə/ • /ɜː/\" for Letter I?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"/ə/ • /ɜː/\" للحرف I بشكل صحيح؟",
           "audioWord": "animal",
           "options": [
             "five",
@@ -13802,8 +13802,8 @@
         },
         {
           "id": "alpha_t2_f_q9",
-          "promptEn": "Listen carefully to \"engine\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"engine\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"engine\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"engine\"؟",
           "audioWord": "engine",
           "options": [
             "جسر",
@@ -13817,8 +13817,8 @@
         },
         {
           "id": "alpha_t2_f_q10",
-          "promptEn": "Choose the word that matches \"G = /dʒ/\" in Letter J:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (G = /dʒ/) في الحرف J:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"G = /dʒ/\" for Letter J?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"G = /dʒ/\" للحرف J بشكل صحيح؟",
           "audioWord": "gentle",
           "options": [
             "joy",
@@ -13849,8 +13849,8 @@
       "questions": [
         {
           "id": "alpha_t3_p_q1",
-          "promptEn": "Listen to \"key\" — which pronunciation rule of Letter K does it follow?",
-          "promptAr": "استمع إلى كلمة \"key\" — ما هو الرمز الصوتي الصحيح لنطق الحرف K فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter K pronunciation rule heard in \"key\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف K في كلمة \"key\":",
           "audioWord": "key",
           "options": [
             "/æ/",
@@ -13864,8 +13864,8 @@
         },
         {
           "id": "alpha_t3_p_q2",
-          "promptEn": "Which word follows Rule 2 of Letter K (KN (Silent K))?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف K (KN (Silent K))؟",
+          "promptEn": "Oxford Phonics (Practice Set 5 • Q2) \"know\": Which word follows Rule 2 of Letter K (KN (Silent K))?",
+          "promptAr": "تقييم أكسفورد (Practice Set 5 • س2): أي كلمة تتبع القاعدة الثانية للحرف K (KN (Silent K))؟",
           "audioWord": "know",
           "options": [
             "kind",
@@ -13879,8 +13879,8 @@
         },
         {
           "id": "alpha_t3_p_q3",
-          "promptEn": "Listen to \"love\" — which pronunciation rule of Letter L does it follow?",
-          "promptAr": "استمع إلى كلمة \"love\" — ما هو الرمز الصوتي الصحيح لنطق الحرف L فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter L pronunciation rule heard in \"love\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف L في كلمة \"love\":",
           "audioWord": "love",
           "options": [
             "/l/",
@@ -13894,8 +13894,8 @@
         },
         {
           "id": "alpha_t3_p_q4",
-          "promptEn": "Which word follows Rule 2 of Letter L (Silent L)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف L (Silent L)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter L Rule 2 (Silent L):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف L (Silent L):",
           "audioWord": "walk",
           "options": [
             "love",
@@ -13909,8 +13909,8 @@
         },
         {
           "id": "alpha_t3_p_q5",
-          "promptEn": "Listen to \"man\" — which pronunciation rule of Letter M does it follow?",
-          "promptAr": "استمع إلى كلمة \"man\" — ما هو الرمز الصوتي الصحيح لنطق الحرف M فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter M pronunciation rule heard in \"man\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف M في كلمة \"man\":",
           "audioWord": "man",
           "options": [
             "mb (Silent B)",
@@ -13924,8 +13924,8 @@
         },
         {
           "id": "alpha_t3_p_q6",
-          "promptEn": "Which word follows Rule 2 of Letter M (mb (Silent B))?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف M (mb (Silent B))؟",
+          "promptEn": "Oxford Phonics (Practice Set 5 • Q6) \"lamb\": Which word follows Rule 2 of Letter M (mb (Silent B))?",
+          "promptAr": "تقييم أكسفورد (Practice Set 5 • س6): أي كلمة تتبع القاعدة الثانية للحرف M (mb (Silent B))؟",
           "audioWord": "lamb",
           "options": [
             "men",
@@ -13939,8 +13939,8 @@
         },
         {
           "id": "alpha_t3_p_q7",
-          "promptEn": "Listen to \"name\" — which pronunciation rule of Letter N does it follow?",
-          "promptAr": "استمع إلى كلمة \"name\" — ما هو الرمز الصوتي الصحيح لنطق الحرف N فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter N pronunciation rule heard in \"name\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف N في كلمة \"name\":",
           "audioWord": "name",
           "options": [
             "nk = /ŋk/",
@@ -13954,8 +13954,8 @@
         },
         {
           "id": "alpha_t3_p_q8",
-          "promptEn": "Which word follows Rule 2 of Letter N (ng = /ŋ/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف N (ng = /ŋ/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter N Rule 2 (ng = /ŋ/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف N (ng = /ŋ/):",
           "audioWord": "sing",
           "options": [
             "nine",
@@ -13986,8 +13986,8 @@
       "questions": [
         {
           "id": "alpha_t3_f_q1",
-          "promptEn": "Listen carefully to \"knee\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"knee\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"knee\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"knee\"؟",
           "audioWord": "knee",
           "options": [
             "ضربة قاضية",
@@ -14001,8 +14001,8 @@
         },
         {
           "id": "alpha_t3_f_q2",
-          "promptEn": "Choose the word that matches \"KN (Silent K)\" in Letter K:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (KN (Silent K)) في الحرف K:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"KN (Silent K)\" for Letter K?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"KN (Silent K)\" للحرف K بشكل صحيح؟",
           "audioWord": "knife",
           "options": [
             "key",
@@ -14016,8 +14016,8 @@
         },
         {
           "id": "alpha_t3_f_q3",
-          "promptEn": "Listen carefully to \"chalk\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"chalk\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"chalk\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"chalk\"؟",
           "audioWord": "chalk",
           "options": [
             "طباشير",
@@ -14031,8 +14031,8 @@
         },
         {
           "id": "alpha_t3_f_q4",
-          "promptEn": "Choose the word that matches \"Silent L\" in Letter L:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Silent L) في الحرف L:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Silent L\" for Letter L?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Silent L\" للحرف L بشكل صحيح؟",
           "audioWord": "talk",
           "options": [
             "look",
@@ -14046,8 +14046,8 @@
         },
         {
           "id": "alpha_t3_f_q5",
-          "promptEn": "Listen carefully to \"bomb\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"bomb\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"bomb\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"bomb\"؟",
           "audioWord": "bomb",
           "options": [
             "تجارة",
@@ -14061,8 +14061,8 @@
         },
         {
           "id": "alpha_t3_f_q6",
-          "promptEn": "Choose the word that matches \"MM = /m/\" in Letter M:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (MM = /m/) في الحرف M:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"MM = /m/\" for Letter M?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"MM = /m/\" للحرف M بشكل صحيح؟",
           "audioWord": "hammer",
           "options": [
             "men",
@@ -14076,8 +14076,8 @@
         },
         {
           "id": "alpha_t3_f_q7",
-          "promptEn": "Listen carefully to \"long\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"long\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"long\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"long\"؟",
           "audioWord": "long",
           "options": [
             "رتبة",
@@ -14091,8 +14091,8 @@
         },
         {
           "id": "alpha_t3_f_q8",
-          "promptEn": "Choose the word that matches \"nk = /ŋk/\" in Letter N:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (nk = /ŋk/) في الحرف N:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"nk = /ŋk/\" for Letter N?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"nk = /ŋk/\" للحرف N بشكل صحيح؟",
           "audioWord": "thank",
           "options": [
             "nice",
@@ -14106,8 +14106,8 @@
         },
         {
           "id": "alpha_t3_f_q9",
-          "promptEn": "What is the Arabic meaning of \"money\"?",
-          "promptAr": "ما معنى كلمة \"money\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 6 • Q9) \"money\": What is the Arabic meaning of \"money\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 6 • س9): ما معنى كلمة \"money\" بالعربية؟",
           "audioWord": "money",
           "options": [
             "صباح",
@@ -14121,8 +14121,8 @@
         },
         {
           "id": "alpha_t3_f_q10",
-          "promptEn": "Choose the word matching O + R (/ɔː/):",
-          "promptAr": "اختر الكلمة التي تطبق قاعدة O + R (/ɔː/):",
+          "promptEn": "Oxford Phonics (Practice Set 6 • Q10) \"morning\": Choose the word matching O + R (/ɔː/):",
+          "promptAr": "تقييم أكسفورد (Practice Set 6 • س10): اختر الكلمة التي تطبق قاعدة O + R (/ɔː/):",
           "audioWord": "morning",
           "options": [
             "box",
@@ -14153,8 +14153,8 @@
       "questions": [
         {
           "id": "alpha_t4_p_q1",
-          "promptEn": "Listen to \"pen\" — which pronunciation rule of Letter P does it follow?",
-          "promptAr": "استمع إلى كلمة \"pen\" — ما هو الرمز الصوتي الصحيح لنطق الحرف P فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter P pronunciation rule heard in \"pen\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف P في كلمة \"pen\":",
           "audioWord": "pen",
           "options": [
             "/p/",
@@ -14168,8 +14168,8 @@
         },
         {
           "id": "alpha_t4_p_q2",
-          "promptEn": "Which word follows Rule 2 of Letter P (Silent P)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف P (Silent P)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter P Rule 2 (Silent P):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف P (Silent P):",
           "audioWord": "psychology",
           "options": [
             "paper",
@@ -14183,8 +14183,8 @@
         },
         {
           "id": "alpha_t4_p_q3",
-          "promptEn": "Listen to \"queen\" — which pronunciation rule of Letter Q does it follow?",
-          "promptAr": "استمع إلى كلمة \"queen\" — ما هو الرمز الصوتي الصحيح لنطق الحرف Q فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter Q pronunciation rule heard in \"queen\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف Q في كلمة \"queen\":",
           "audioWord": "queen",
           "options": [
             "/eɪ/",
@@ -14198,8 +14198,8 @@
         },
         {
           "id": "alpha_t4_p_q4",
-          "promptEn": "Which word follows Rule 2 of Letter Q (QU = /k/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف Q (QU = /k/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter Q Rule 2 (QU = /k/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف Q (QU = /k/):",
           "audioWord": "antique",
           "options": [
             "queen",
@@ -14213,8 +14213,8 @@
         },
         {
           "id": "alpha_t4_p_q5",
-          "promptEn": "Listen to \"red\" — which pronunciation rule of Letter R does it follow?",
-          "promptAr": "استمع إلى كلمة \"red\" — ما هو الرمز الصوتي الصحيح لنطق الحرف R فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter R pronunciation rule heard in \"red\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف R في كلمة \"red\":",
           "audioWord": "red",
           "options": [
             "Ar / Er / Ir / Or / Ur",
@@ -14228,8 +14228,8 @@
         },
         {
           "id": "alpha_t4_p_q6",
-          "promptEn": "Which word follows Rule 2 of Letter R (Silent R)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف R (Silent R)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter R Rule 2 (Silent R):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف R (Silent R):",
           "audioWord": "car",
           "options": [
             "rain",
@@ -14243,8 +14243,8 @@
         },
         {
           "id": "alpha_t4_p_q7",
-          "promptEn": "Listen to \"sun\" — which pronunciation rule of Letter S does it follow?",
-          "promptAr": "استمع إلى كلمة \"sun\" — ما هو الرمز الصوتي الصحيح لنطق الحرف S فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter S pronunciation rule heard in \"sun\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف S في كلمة \"sun\":",
           "audioWord": "sun",
           "options": [
             "Silent S",
@@ -14258,8 +14258,8 @@
         },
         {
           "id": "alpha_t4_p_q8",
-          "promptEn": "Which word follows Rule 2 of Letter S (/z/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف S (/z/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter S Rule 2 (/z/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف S (/z/):",
           "audioWord": "rose",
           "options": [
             "see",
@@ -14290,8 +14290,8 @@
       "questions": [
         {
           "id": "alpha_t4_f_q1",
-          "promptEn": "Listen carefully to \"psychiatrist\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"psychiatrist\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"psychiatrist\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"psychiatrist\"؟",
           "audioWord": "psychiatrist",
           "options": [
             "طبيب نفسي",
@@ -14305,8 +14305,8 @@
         },
         {
           "id": "alpha_t4_f_q2",
-          "promptEn": "Choose the word that matches \"PP = /p/\" in Letter P:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (PP = /p/) في الحرف P:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"PP = /p/\" for Letter P?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"PP = /p/\" للحرف P بشكل صحيح؟",
           "audioWord": "happy",
           "options": [
             "paper",
@@ -14320,8 +14320,8 @@
         },
         {
           "id": "alpha_t4_f_q3",
-          "promptEn": "Listen carefully to \"mosque\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"mosque\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"mosque\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"mosque\"؟",
           "audioWord": "mosque",
           "options": [
             "سلالة صينية",
@@ -14335,8 +14335,8 @@
         },
         {
           "id": "alpha_t4_f_q4",
-          "promptEn": "Choose the word that matches \"Q without U\" in Letter Q:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Q without U) في الحرف Q:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Q without U\" for Letter Q?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Q without U\" للحرف Q بشكل صحيح؟",
           "audioWord": "Qatar",
           "options": [
             "queen",
@@ -14350,8 +14350,8 @@
         },
         {
           "id": "alpha_t4_f_q5",
-          "promptEn": "Listen carefully to \"star\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"star\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"star\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"star\"؟",
           "audioWord": "star",
           "options": [
             "يدور (/ɜːr/)",
@@ -14365,8 +14365,8 @@
         },
         {
           "id": "alpha_t4_f_q6",
-          "promptEn": "Choose the word that matches \"Ar / Er / Ir / Or / Ur\" in Letter R:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Ar / Er / Ir / Or / Ur) في الحرف R:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Ar / Er / Ir / Or / Ur\" for Letter R?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Ar / Er / Ir / Or / Ur\" للحرف R بشكل صحيح؟",
           "audioWord": "star",
           "options": [
             "run",
@@ -14380,8 +14380,8 @@
         },
         {
           "id": "alpha_t4_f_q7",
-          "promptEn": "Listen carefully to \"those\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"those\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"those\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"those\"؟",
           "audioWord": "those",
           "options": [
             "أرض ملكية",
@@ -14395,8 +14395,8 @@
         },
         {
           "id": "alpha_t4_f_q8",
-          "promptEn": "Choose the word that matches \"Silent S\" in Letter S:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Silent S) في الحرف S:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Silent S\" for Letter S?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Silent S\" للحرف S بشكل صحيح؟",
           "audioWord": "aisle",
           "options": [
             "sun",
@@ -14410,8 +14410,8 @@
         },
         {
           "id": "alpha_t4_f_q9",
-          "promptEn": "Listen carefully to \"better\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"better\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"better\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"better\"؟",
           "audioWord": "better",
           "options": [
             "أفضل — بدر",
@@ -14425,8 +14425,8 @@
         },
         {
           "id": "alpha_t4_f_q10",
-          "promptEn": "Choose the word that matches \"Silent T\" in Letter T:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Silent T) في الحرف T:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Silent T\" for Letter T?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Silent T\" للحرف T بشكل صحيح؟",
           "audioWord": "whistle",
           "options": [
             "ten",
@@ -14457,8 +14457,8 @@
       "questions": [
         {
           "id": "alpha_t5_p_q1",
-          "promptEn": "Listen to \"use\" — which pronunciation rule of Letter U does it follow?",
-          "promptAr": "استمع إلى كلمة \"use\" — ما هو الرمز الصوتي الصحيح لنطق الحرف U فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter U pronunciation rule heard in \"use\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف U في كلمة \"use\":",
           "audioWord": "use",
           "options": [
             "/ʌ/",
@@ -14472,8 +14472,8 @@
         },
         {
           "id": "alpha_t5_p_q2",
-          "promptEn": "Which word follows Rule 2 of Letter U (/ʌ/)?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف U (/ʌ/)؟",
+          "promptEn": "British Phonics Assessment: Select the word pronounced with Letter U Rule 2 (/ʌ/):",
+          "promptAr": "تقييم النطق البريطاني: اختر الكلمة التي تتبع القاعدة 2 للحرف U (/ʌ/):",
           "audioWord": "sun",
           "options": [
             "use",
@@ -14487,8 +14487,8 @@
         },
         {
           "id": "alpha_t5_p_q3",
-          "promptEn": "Listen to \"van\" — which pronunciation rule of Letter V does it follow?",
-          "promptAr": "استمع إلى كلمة \"van\" — ما هو الرمز الصوتي الصحيح لنطق الحرف V فيها؟",
+          "promptEn": "Oxford Phonics Check: Identify the Letter V pronunciation rule heard in \"van\":",
+          "promptAr": "اختبار أكسفورد الصوتي: حدد قاعدة نطق الحرف V في كلمة \"van\":",
           "audioWord": "van",
           "options": [
             "/eɪ/",
@@ -14502,8 +14502,8 @@
         },
         {
           "id": "alpha_t5_p_q4",
-          "promptEn": "Which word follows Rule 2 of Letter V (-ve (Silent E))?",
-          "promptAr": "أي كلمة تتبع القاعدة الثانية للحرف V (-ve (Silent E))؟",
+          "promptEn": "Oxford Phonics (Practice Set 9 • Q4) \"have\": Which word follows Rule 2 of Letter V (-ve (Silent E))?",
+          "promptAr": "تقييم أكسفورد (Practice Set 9 • س4): أي كلمة تتبع القاعدة الثانية للحرف V (-ve (Silent E))؟",
           "audioWord": "have",
           "options": [
             "visit",
@@ -14517,8 +14517,8 @@
         },
         {
           "id": "alpha_t5_p_q5",
-          "promptEn": "In which word is W completely silent?",
-          "promptAr": "في أي كلمة يكون الحرف W صامتاً تماماً؟",
+          "promptEn": "Oxford Phonics (Practice Set 9 • Q5) \"write\": In which word is W completely silent?",
+          "promptAr": "تقييم أكسفورد (Practice Set 9 • س5): في أي كلمة يكون الحرف W صامتاً تماماً؟",
           "audioWord": "write",
           "options": [
             "water",
@@ -14532,8 +14532,8 @@
         },
         {
           "id": "alpha_t5_p_q6",
-          "promptEn": "Which common word also has a silent W?",
-          "promptAr": "أي كلمة شائعة تحتوي أيضاً على حرف W صامت؟",
+          "promptEn": "Oxford Phonics (Practice Set 9 • Q6) \"answer\": Which common word also has a silent W?",
+          "promptAr": "تقييم أكسفورد (Practice Set 9 • س6): أي كلمة شائعة تحتوي أيضاً على حرف W صامت؟",
           "audioWord": "answer",
           "options": [
             "warm",
@@ -14547,8 +14547,8 @@
         },
         {
           "id": "alpha_t5_p_q7",
-          "promptEn": "How is X pronounced in \"box\" and \"six\"?",
-          "promptAr": "كيف يُنطق الحرف X في \"box\" و \"six\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 9 • Q7) \"box\": How is X pronounced in \"box\" and \"six\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 9 • س7): كيف يُنطق الحرف X في \"box\" و \"six\"؟",
           "audioWord": "box",
           "options": [
             "/ks/",
@@ -14562,8 +14562,8 @@
         },
         {
           "id": "alpha_t5_p_q8",
-          "promptEn": "Which word uses the /gz/ pronunciation of X?",
-          "promptAr": "أي كلمة تستخدم النطق /gz/ للحرف X؟",
+          "promptEn": "Oxford Phonics (Practice Set 9 • Q8) \"exam\": Which word uses the /gz/ pronunciation of X?",
+          "promptAr": "تقييم أكسفورد (Practice Set 9 • س8): أي كلمة تستخدم النطق /gz/ للحرف X؟",
           "audioWord": "exam",
           "options": [
             "taxi",
@@ -14594,8 +14594,8 @@
       "questions": [
         {
           "id": "alpha_t5_f_q1",
-          "promptEn": "Listen carefully to \"cut\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"cut\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"cut\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"cut\"؟",
           "audioWord": "cut",
           "options": [
             "طابور",
@@ -14609,8 +14609,8 @@
         },
         {
           "id": "alpha_t5_f_q2",
-          "promptEn": "Choose the word that matches \"Silent U\" in Letter U:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (Silent U) في الحرف U:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"Silent U\" for Letter U?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"Silent U\" للحرف U بشكل صحيح؟",
           "audioWord": "guest",
           "options": [
             "use",
@@ -14624,8 +14624,8 @@
         },
         {
           "id": "alpha_t5_f_q3",
-          "promptEn": "Listen carefully to \"give\" and choose its exact Arabic meaning:",
-          "promptAr": "استمع جيداً إلى نطق كلمة \"give\" واختر معناها العربي الدقيق:",
+          "promptEn": "Vocabulary & Sound Check: What does the spoken word \"give\" mean in Arabic?",
+          "promptAr": "فحص المفردات والنطق: ما المعنى العربي الصحيح لكلمة \"give\"؟",
           "audioWord": "give",
           "options": [
             "ينجو",
@@ -14639,8 +14639,8 @@
         },
         {
           "id": "alpha_t5_f_q4",
-          "promptEn": "Choose the word that matches \"-ve (Silent E)\" in Letter V:",
-          "promptAr": "اختر الكلمة التي تنطبق عليها قاعدة (-ve (Silent E)) في الحرف V:",
+          "promptEn": "Oxford Sound Match: Which example correctly demonstrates \"-ve (Silent E)\" for Letter V?",
+          "promptAr": "مطابقة الصوت: أي كلمة تطبّق نمط \"-ve (Silent E)\" للحرف V بشكل صحيح؟",
           "audioWord": "love",
           "options": [
             "very",
@@ -14654,8 +14654,8 @@
         },
         {
           "id": "alpha_t5_f_q5",
-          "promptEn": "Listen to \"wrong\". What is its first spoken sound?",
-          "promptAr": "استمع إلى \"wrong\". ما هو أول صوت منطوق فيها؟",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q5) \"wrong\": Listen to \"wrong\". What is its first spoken sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س5): استمع إلى \"wrong\". ما هو أول صوت منطوق فيها؟",
           "audioWord": "wrong",
           "options": [
             "/w/",
@@ -14669,8 +14669,8 @@
         },
         {
           "id": "alpha_t5_f_q6",
-          "promptEn": "How is \"two\" pronounced?",
-          "promptAr": "كيف تُنطق كلمة \"two\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q6) \"two\": How is \"two\" pronounced?",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س6): كيف تُنطق كلمة \"two\"؟",
           "audioWord": "two",
           "options": [
             "/twɒ/",
@@ -14684,8 +14684,8 @@
         },
         {
           "id": "alpha_t5_f_q7",
-          "promptEn": "Listen to \"fix\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"fix\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q7) \"fix\": Listen to \"fix\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س7): استمع إلى \"fix\" واختر معناها العربي:",
           "audioWord": "fix",
           "options": [
             "يصلح",
@@ -14699,8 +14699,8 @@
         },
         {
           "id": "alpha_t5_f_q8",
-          "promptEn": "What is the Arabic meaning of \"example\"?",
-          "promptAr": "ما معنى كلمة \"example\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q8) \"example\": What is the Arabic meaning of \"example\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س8): ما معنى كلمة \"example\" بالعربية؟",
           "audioWord": "example",
           "options": [
             "صندوق",
@@ -14714,8 +14714,8 @@
         },
         {
           "id": "alpha_t5_f_q9",
-          "promptEn": "Listen to \"shy\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"shy\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q9) \"shy\": Listen to \"shy\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س9): استمع إلى \"shy\" واختر معناها العربي:",
           "audioWord": "shy",
           "options": [
             "جاف",
@@ -14729,8 +14729,8 @@
         },
         {
           "id": "alpha_t5_f_q10",
-          "promptEn": "What is the Arabic meaning of \"yesterday\"?",
-          "promptAr": "ما معنى كلمة \"yesterday\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 10 • Q10) \"yesterday\": What is the Arabic meaning of \"yesterday\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 10 • س10): ما معنى كلمة \"yesterday\" بالعربية؟",
           "audioWord": "yesterday",
           "options": [
             "سنة",
@@ -14761,8 +14761,8 @@
       "questions": [
         {
           "id": "alpha_t6_p_q1",
-          "promptEn": "How is Z pronounced in \"zoo\" and \"zero\"?",
-          "promptAr": "كيف يُنطق الحرف Z في \"zoo\" و \"zero\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q1) \"zoo\": How is Z pronounced in \"zoo\" and \"zero\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س1): كيف يُنطق الحرف Z في \"zoo\" و \"zero\"؟",
           "audioWord": "zoo",
           "options": [
             "/s/",
@@ -14776,8 +14776,8 @@
         },
         {
           "id": "alpha_t6_p_q2",
-          "promptEn": "Which Italian loanword pronounces zz as /ts/?",
-          "promptAr": "أي كلمة إيطالية الأصل يُنطق فيها zz بصوت /ts/؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q2) \"pizza\": Which Italian loanword pronounces zz as /ts/?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س2): أي كلمة إيطالية الأصل يُنطق فيها zz بصوت /ts/؟",
           "audioWord": "pizza",
           "options": [
             "puzzle",
@@ -14791,8 +14791,8 @@
         },
         {
           "id": "alpha_t6_p_q3",
-          "promptEn": "How is CH pronounced in the word \"school\"?",
-          "promptAr": "كيف يُنطق الحرف المركب CH في كلمة \"school\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q3) \"school\": How is CH pronounced in the word \"school\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س3): كيف يُنطق الحرف المركب CH في كلمة \"school\"؟",
           "audioWord": "school",
           "options": [
             "/tʃ/ (تش)",
@@ -14806,8 +14806,8 @@
         },
         {
           "id": "alpha_t6_p_q4",
-          "promptEn": "How is CH pronounced in \"chef\" and \"machine\"?",
-          "promptAr": "كيف يُنطق CH في \"chef\" و \"machine\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q4) \"chef\": How is CH pronounced in \"chef\" and \"machine\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س4): كيف يُنطق CH في \"chef\" و \"machine\"؟",
           "audioWord": "chef",
           "options": [
             "/k/",
@@ -14821,8 +14821,8 @@
         },
         {
           "id": "alpha_t6_p_q5",
-          "promptEn": "Which word uses the unvoiced /θ/ (ث) sound?",
-          "promptAr": "أي كلمة تُنطق فيها TH بصوت «ث» (/θ/)؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q5) \"think\": Which word uses the unvoiced /θ/ (ث) sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س5): أي كلمة تُنطق فيها TH بصوت «ث» (/θ/)؟",
           "audioWord": "think",
           "options": [
             "think",
@@ -14836,8 +14836,8 @@
         },
         {
           "id": "alpha_t6_p_q6",
-          "promptEn": "Which word uses the voiced /ð/ (ذ) sound?",
-          "promptAr": "أي كلمة تُنطق فيها TH بصوت «ذ» (/ð/)؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q6) \"mother\": Which word uses the voiced /ð/ (ذ) sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س6): أي كلمة تُنطق فيها TH بصوت «ذ» (/ð/)؟",
           "audioWord": "mother",
           "options": [
             "three",
@@ -14851,8 +14851,8 @@
         },
         {
           "id": "alpha_t6_p_q7",
-          "promptEn": "How is PH pronounced in \"elephant\" and \"phone\"?",
-          "promptAr": "كيف يُنطق PH في \"elephant\" و \"phone\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q7) \"elephant\": How is PH pronounced in \"elephant\" and \"phone\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س7): كيف يُنطق PH في \"elephant\" و \"phone\"؟",
           "audioWord": "elephant",
           "options": [
             "/p/",
@@ -14866,8 +14866,8 @@
         },
         {
           "id": "alpha_t6_p_q8",
-          "promptEn": "In \"who\" and \"whole\", which letter is pronounced?",
-          "promptAr": "في كلمتي \"who\" و \"whole\"، أي حرف يُنطق؟",
+          "promptEn": "Oxford Phonics (Practice Set 11 • Q8) \"who\": In \"who\" and \"whole\", which letter is pronounced?",
+          "promptAr": "تقييم أكسفورد (Practice Set 11 • س8): في كلمتي \"who\" و \"whole\"، أي حرف يُنطق؟",
           "audioWord": "who",
           "options": [
             "/w/ only",
@@ -14898,8 +14898,8 @@
       "questions": [
         {
           "id": "alpha_t6_f_q1",
-          "promptEn": "Listen to \"amazing\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"amazing\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q1) \"amazing\": Listen to \"amazing\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س1): استمع إلى \"amazing\" واختر معناها العربي:",
           "audioWord": "amazing",
           "options": [
             "صفر",
@@ -14913,8 +14913,8 @@
         },
         {
           "id": "alpha_t6_f_q2",
-          "promptEn": "What is the Arabic meaning of \"puzzle\"?",
-          "promptAr": "ما معنى كلمة \"puzzle\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q2) \"puzzle\": What is the Arabic meaning of \"puzzle\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س2): ما معنى كلمة \"puzzle\" بالعربية؟",
           "audioWord": "puzzle",
           "options": [
             "دوار",
@@ -14928,8 +14928,8 @@
         },
         {
           "id": "alpha_t6_f_q3",
-          "promptEn": "What is the Arabic meaning of \"headache\"?",
-          "promptAr": "ما معنى كلمة \"headache\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q3) \"headache\": What is the Arabic meaning of \"headache\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س3): ما معنى كلمة \"headache\" بالعربية؟",
           "audioWord": "headache",
           "options": [
             "معدة",
@@ -14943,8 +14943,8 @@
         },
         {
           "id": "alpha_t6_f_q4",
-          "promptEn": "Which word uses the standard /tʃ/ sound of CH?",
-          "promptAr": "أي كلمة تستخدم الصوت الأساسي /tʃ/ لـ CH؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q4) \"teacher\": Which word uses the standard /tʃ/ sound of CH?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س4): أي كلمة تستخدم الصوت الأساسي /tʃ/ لـ CH؟",
           "audioWord": "teacher",
           "options": [
             "chef",
@@ -14958,8 +14958,8 @@
         },
         {
           "id": "alpha_t6_f_q5",
-          "promptEn": "Listen to \"birthday\". Which TH sound do you hear?",
-          "promptAr": "استمع إلى \"birthday\". أي صوت لـ TH تسمعه؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q5) \"birthday\": Listen to \"birthday\". Which TH sound do you hear?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س5): استمع إلى \"birthday\". أي صوت لـ TH تسمعه؟",
           "audioWord": "birthday",
           "options": [
             "/θ/ (ث)",
@@ -14973,8 +14973,8 @@
         },
         {
           "id": "alpha_t6_f_q6",
-          "promptEn": "What is the Arabic meaning of \"together\"?",
-          "promptAr": "ما معنى كلمة \"together\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q6) \"together\": What is the Arabic meaning of \"together\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س6): ما معنى كلمة \"together\" بالعربية؟",
           "audioWord": "together",
           "options": [
             "شمال",
@@ -14988,8 +14988,8 @@
         },
         {
           "id": "alpha_t6_f_q7",
-          "promptEn": "What is the Arabic meaning of \"whale\"?",
-          "promptAr": "ما معنى كلمة \"whale\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q7) \"whale\": What is the Arabic meaning of \"whale\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س7): ما معنى كلمة \"whale\" بالعربية؟",
           "audioWord": "whale",
           "options": [
             "عجلة",
@@ -15003,8 +15003,8 @@
         },
         {
           "id": "alpha_t6_f_q8",
-          "promptEn": "What is the Arabic meaning of \"pharmacy\"?",
-          "promptAr": "ما معنى كلمة \"pharmacy\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q8) \"pharmacy\": What is the Arabic meaning of \"pharmacy\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س8): ما معنى كلمة \"pharmacy\" بالعربية؟",
           "audioWord": "pharmacy",
           "options": [
             "صورة",
@@ -15018,8 +15018,8 @@
         },
         {
           "id": "alpha_t6_f_q9",
-          "promptEn": "Listen to \"ghost\". What is its first sound?",
-          "promptAr": "استمع إلى \"ghost\". ما هو أول صوت منطوق فيها؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q9) \"ghost\": Listen to \"ghost\". What is its first sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س9): استمع إلى \"ghost\". ما هو أول صوت منطوق فيها؟",
           "audioWord": "ghost",
           "options": [
             "/f/",
@@ -15033,8 +15033,8 @@
         },
         {
           "id": "alpha_t6_f_q10",
-          "promptEn": "What is the Arabic meaning of \"enough\"?",
-          "promptAr": "ما معنى كلمة \"enough\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 12 • Q10) \"enough\": What is the Arabic meaning of \"enough\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 12 • س10): ما معنى كلمة \"enough\" بالعربية؟",
           "audioWord": "enough",
           "options": [
             "ركبة",
@@ -15065,8 +15065,8 @@
       "questions": [
         {
           "id": "alpha_t7_p_q1",
-          "promptEn": "Which word ends with the nasal /ŋ/ sound (NG)?",
-          "promptAr": "أي كلمة تنتهي بالصوت الأنفي /ŋ/ (NG)؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q1) \"song\": Which word ends with the nasal /ŋ/ sound (NG)?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س1): أي كلمة تنتهي بالصوت الأنفي /ŋ/ (NG)؟",
           "audioWord": "song",
           "options": [
             "clock",
@@ -15080,8 +15080,8 @@
         },
         {
           "id": "alpha_t7_p_q2",
-          "promptEn": "How is CK pronounced in \"clock\" and \"ticket\"?",
-          "promptAr": "كيف يُنطق CK في \"clock\" و \"ticket\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q2) \"clock\": How is CK pronounced in \"clock\" and \"ticket\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س2): كيف يُنطق CK في \"clock\" و \"ticket\"؟",
           "audioWord": "clock",
           "options": [
             "/s/",
@@ -15095,8 +15095,8 @@
         },
         {
           "id": "alpha_t7_p_q3",
-          "promptEn": "How is EE pronounced in \"green\" and \"street\"?",
-          "promptAr": "كيف يُنطق EE في \"green\" و \"street\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q3) \"green\": How is EE pronounced in \"green\" and \"street\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س3): كيف يُنطق EE في \"green\" و \"street\"؟",
           "audioWord": "green",
           "options": [
             "/iː/ (ياء طويلة)",
@@ -15110,8 +15110,8 @@
         },
         {
           "id": "alpha_t7_p_q4",
-          "promptEn": "In which word is EA pronounced as a SHORT /e/ (not /iː/)?",
-          "promptAr": "في أي كلمة يُنطق EA بصوت /e/ قصير (وليس /iː/)؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q4) \"bread\": In which word is EA pronounced as a SHORT /e/ (not /iː/)?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س4): في أي كلمة يُنطق EA بصوت /e/ قصير (وليس /iː/)؟",
           "audioWord": "bread",
           "options": [
             "tea",
@@ -15125,8 +15125,8 @@
         },
         {
           "id": "alpha_t7_p_q5",
-          "promptEn": "Which vowel team usually appears at the END of a word for /eɪ/?",
-          "promptAr": "أي تركيب علة يظهر عادةً في نهاية الكلمة لصوت /eɪ/؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q5) \"play\": Which vowel team usually appears at the END of a word for /eɪ/?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س5): أي تركيب علة يظهر عادةً في نهاية الكلمة لصوت /eɪ/؟",
           "audioWord": "play",
           "options": [
             "AI",
@@ -15140,8 +15140,8 @@
         },
         {
           "id": "alpha_t7_p_q6",
-          "promptEn": "How is OA pronounced in \"boat\" and \"road\"?",
-          "promptAr": "كيف يُنطق OA في \"boat\" و \"road\"؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q6) \"boat\": How is OA pronounced in \"boat\" and \"road\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س6): كيف يُنطق OA في \"boat\" و \"road\"؟",
           "audioWord": "boat",
           "options": [
             "/iː/",
@@ -15155,8 +15155,8 @@
         },
         {
           "id": "alpha_t7_p_q7",
-          "promptEn": "Which word has the SHORT OO (/ʊ/) sound?",
-          "promptAr": "أي كلمة تحتوي على صوت OO القصير (/ʊ/)؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q7) \"book\": Which word has the SHORT OO (/ʊ/) sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س7): أي كلمة تحتوي على صوت OO القصير (/ʊ/)؟",
           "audioWord": "book",
           "options": [
             "moon",
@@ -15170,8 +15170,8 @@
         },
         {
           "id": "alpha_t7_p_q8",
-          "promptEn": "Which word has the LONG OO (/uː/) sound?",
-          "promptAr": "أي كلمة تحتوي على صوت OO الطويل (/uː/)؟",
+          "promptEn": "Oxford Phonics (Practice Set 13 • Q8) \"moon\": Which word has the LONG OO (/uː/) sound?",
+          "promptAr": "تقييم أكسفورد (Practice Set 13 • س8): أي كلمة تحتوي على صوت OO الطويل (/uː/)؟",
           "audioWord": "moon",
           "options": [
             "look",
@@ -15202,8 +15202,8 @@
       "questions": [
         {
           "id": "alpha_t7_f_q1",
-          "promptEn": "What is the Arabic meaning of \"strong\"?",
-          "promptAr": "ما معنى كلمة \"strong\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q1) \"strong\": What is the Arabic meaning of \"strong\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س1): ما معنى كلمة \"strong\" بالعربية؟",
           "audioWord": "strong",
           "options": [
             "طويل",
@@ -15217,8 +15217,8 @@
         },
         {
           "id": "alpha_t7_f_q2",
-          "promptEn": "What is the Arabic meaning of \"pocket\"?",
-          "promptAr": "ما معنى كلمة \"pocket\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q2) \"pocket\": What is the Arabic meaning of \"pocket\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س2): ما معنى كلمة \"pocket\" بالعربية؟",
           "audioWord": "pocket",
           "options": [
             "تذكرة",
@@ -15232,8 +15232,8 @@
         },
         {
           "id": "alpha_t7_f_q3",
-          "promptEn": "Listen to \"heavy\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"heavy\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q3) \"heavy\": Listen to \"heavy\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س3): استمع إلى \"heavy\" واختر معناها العربي:",
           "audioWord": "heavy",
           "options": [
             "ثقيل",
@@ -15247,8 +15247,8 @@
         },
         {
           "id": "alpha_t7_f_q4",
-          "promptEn": "What is the Arabic meaning of \"breakfast\"?",
-          "promptAr": "ما معنى كلمة \"breakfast\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q4) \"breakfast\": What is the Arabic meaning of \"breakfast\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س4): ما معنى كلمة \"breakfast\" بالعربية؟",
           "audioWord": "breakfast",
           "options": [
             "غداء",
@@ -15262,8 +15262,8 @@
         },
         {
           "id": "alpha_t7_f_q5",
-          "promptEn": "Listen to \"train\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"train\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q5) \"train\": Listen to \"train\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س5): استمع إلى \"train\" واختر معناها العربي:",
           "audioWord": "train",
           "options": [
             "قارب",
@@ -15277,8 +15277,8 @@
         },
         {
           "id": "alpha_t7_f_q6",
-          "promptEn": "What is the Arabic meaning of \"holiday\"?",
-          "promptAr": "ما معنى كلمة \"holiday\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q6) \"holiday\": What is the Arabic meaning of \"holiday\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س6): ما معنى كلمة \"holiday\" بالعربية؟",
           "audioWord": "holiday",
           "options": [
             "مطر",
@@ -15292,8 +15292,8 @@
         },
         {
           "id": "alpha_t7_f_q7",
-          "promptEn": "Listen to \"enjoy\" and choose its Arabic meaning:",
-          "promptAr": "استمع إلى \"enjoy\" واختر معناها العربي:",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q7) \"enjoy\": Listen to \"enjoy\" and choose its Arabic meaning:",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س7): استمع إلى \"enjoy\" واختر معناها العربي:",
           "audioWord": "enjoy",
           "options": [
             "يغلي",
@@ -15307,8 +15307,8 @@
         },
         {
           "id": "alpha_t7_f_q8",
-          "promptEn": "What is the Arabic meaning of \"choice\"?",
-          "promptAr": "ما معنى كلمة \"choice\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q8) \"choice\": What is the Arabic meaning of \"choice\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س8): ما معنى كلمة \"choice\" بالعربية؟",
           "audioWord": "choice",
           "options": [
             "ضوضاء",
@@ -15322,8 +15322,8 @@
         },
         {
           "id": "alpha_t7_f_q9",
-          "promptEn": "What is the Arabic meaning of \"adventure\"?",
-          "promptAr": "ما معنى كلمة \"adventure\" بالعربية؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q9) \"adventure\": What is the Arabic meaning of \"adventure\"?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س9): ما معنى كلمة \"adventure\" بالعربية؟",
           "audioWord": "adventure",
           "options": [
             "قرار",
@@ -15337,8 +15337,8 @@
         },
         {
           "id": "alpha_t7_f_q10",
-          "promptEn": "Which word follows AU / AW = /ɔː/?",
-          "promptAr": "أي كلمة تطبق قاعدة AU / AW = /ɔː/؟",
+          "promptEn": "Oxford Phonics (Practice Set 14 • Q10) \"autumn\": Which word follows AU / AW = /ɔː/?",
+          "promptAr": "تقييم أكسفورد (Practice Set 14 • س10): أي كلمة تطبق قاعدة AU / AW = /ɔː/؟",
           "audioWord": "autumn",
           "options": [
             "brown",

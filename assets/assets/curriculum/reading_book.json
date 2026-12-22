@@ -8457,8 +8457,8 @@
         {
           "id": "rd_t1_f_a1",
           "lessonNumber": 1,
-          "promptEn": "[Lesson 01] Daniel and Julia live in ___.",
-          "promptAr": "[الدرس 01] يعيش دانيال وجوليا في ___.",
+          "promptEn": "Reading Review (Story Lesson 01 • Q1): Daniel and Julia live in ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 01): يعيش دانيال وجوليا في ___.",
           "options": [
             "different houses in London",
             "the same house in London",
@@ -8502,8 +8502,8 @@
         {
           "id": "rd_t1_f_a2",
           "lessonNumber": 2,
-          "promptEn": "[Lesson 02] Daniel and Julia's parents ___.",
-          "promptAr": "[الدرس 02] والدا دانيال وجوليا ___.",
+          "promptEn": "Reading Review (Story Lesson 02 • Q4): Daniel and Julia's parents ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 02): والدا دانيال وجوليا ___.",
           "options": [
             "speak Spanish, but they don't practise with their children",
             "don't speak Spanish",
@@ -8547,8 +8547,8 @@
         {
           "id": "rd_t1_f_a3",
           "lessonNumber": 3,
-          "promptEn": "[Lesson 03] Why is Dad surprised when he enters Daniel's room?",
-          "promptAr": "[الدرس 03] لماذا يُفاجأ الأب عندما يدخل غرفة دانيال؟",
+          "promptEn": "Reading Review (Story Lesson 03 • Q7): Why is Dad surprised when he enters Daniel's room?",
+          "promptAr": "مراجعة القراءة (Story Lesson 03): لماذا يُفاجأ الأب عندما يدخل غرفة دانيال؟",
           "options": [
             "Daniel is still sleeping.",
             "Daniel is already at the airport.",
@@ -8592,8 +8592,8 @@
         {
           "id": "rd_t1_f_a4",
           "lessonNumber": 4,
-          "promptEn": "[Lesson 04] Daniel and Julia's father gives them a present for the trip. What is it?",
-          "promptAr": "[الدرس 04] يعطي والد دانيال وجوليا لهما هدية للرحلة، ما هي؟",
+          "promptEn": "Reading Review (Story Lesson 04 • Q10): Daniel and Julia's father gives them a present for the trip. What is it?",
+          "promptAr": "مراجعة القراءة (Story Lesson 04): يعطي والد دانيال وجوليا لهما هدية للرحلة، ما هي؟",
           "options": [
             "money",
             "a trip to the airport",
@@ -8836,8 +8836,8 @@
         {
           "id": "rd_t2_f_a6",
           "lessonNumber": 6,
-          "promptEn": "[Lesson 06] Who is Armando?",
-          "promptAr": "[الدرس 06] من هو أرماندو؟",
+          "promptEn": "Reading Review (Story Lesson 06 • Q1): Who is Armando?",
+          "promptAr": "مراجعة القراءة (Story Lesson 06): من هو أرماندو؟",
           "options": [
             "an airport worker",
             "a friend of Julia and Daniel's parents",
@@ -8881,8 +8881,8 @@
         {
           "id": "rd_t2_f_a7",
           "lessonNumber": 7,
-          "promptEn": "[Lesson 07] In Barcelona, it's ___.",
-          "promptAr": "[الدرس 07] الطقس في برشلونة ___.",
+          "promptEn": "Reading Review (Story Lesson 07 • Q4): In Barcelona, it's ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 07): الطقس في برشلونة ___.",
           "options": [
             "cold",
             "snowing",
@@ -8926,8 +8926,8 @@
         {
           "id": "rd_t2_f_a8",
           "lessonNumber": 8,
-          "promptEn": "[Lesson 08] Which bus number goes to La Paella Loca restaurant?",
-          "promptAr": "[الدرس 08] أي رقم حافلة يذهب إلى مطعم لا باييلا لوكا؟",
+          "promptEn": "Reading Review (Story Lesson 08 • Q7): Which bus number goes to La Paella Loca restaurant?",
+          "promptAr": "مراجعة القراءة (Story Lesson 08): أي رقم حافلة يذهب إلى مطعم لا باييلا لوكا؟",
           "options": [
             "Number 15",
             "Number 53",
@@ -8971,8 +8971,8 @@
         {
           "id": "rd_t2_f_a9",
           "lessonNumber": 9,
-          "promptEn": "[Lesson 09] Daniel can't contact his sister because ___.",
-          "promptAr": "[الدرس 09] لا يستطيع دانيال التواصل مع أخته لأن ___.",
+          "promptEn": "Reading Review (Story Lesson 09 • Q10): Daniel can't contact his sister because ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 09): لا يستطيع دانيال التواصل مع أخته لأن ___.",
           "options": [
             "he has no money",
             "his mobile battery has died",
@@ -9215,8 +9215,8 @@
         {
           "id": "rd_t3_f_a11",
           "lessonNumber": 11,
-          "promptEn": "[Lesson 11] Daniel probably woke up at around ___.",
-          "promptAr": "[الدرس 11] يُرجّح أن دانيال استيقظ قرابة الساعة ___.",
+          "promptEn": "Reading Review (Story Lesson 11 • Q1): Daniel probably woke up at around ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 11): يُرجّح أن دانيال استيقظ قرابة الساعة ___.",
           "options": [
             "10:15",
             "10:00",
@@ -9260,8 +9260,8 @@
         {
           "id": "rd_t3_f_a12",
           "lessonNumber": 12,
-          "promptEn": "[Lesson 12] Where does the driver tell Daniel to sit?",
-          "promptAr": "[الدرس 12] أين يطلب السائق من دانيال أن يجلس؟",
+          "promptEn": "Reading Review (Story Lesson 12 • Q4): Where does the driver tell Daniel to sit?",
+          "promptAr": "مراجعة القراءة (Story Lesson 12): أين يطلب السائق من دانيال أن يجلس؟",
           "options": [
             "Between the rice boxes in the back",
             "In the front seat",
@@ -9305,8 +9305,8 @@
         {
           "id": "rd_t3_f_a13",
           "lessonNumber": 13,
-          "promptEn": "[Lesson 13] Daniel meets ___ in the lorry.",
-          "promptAr": "[الدرس 13] يلتقي دانيال بـ ___ داخل الشاحنة.",
+          "promptEn": "Reading Review (Story Lesson 13 • Q7): Daniel meets ___ in the lorry.",
+          "promptAr": "مراجعة القراءة (Story Lesson 13): يلتقي دانيال بـ ___ داخل الشاحنة.",
           "options": [
             "a young man",
             "an old man",
@@ -9350,8 +9350,8 @@
         {
           "id": "rd_t3_f_a14",
           "lessonNumber": 14,
-          "promptEn": "[Lesson 14] Why does the driver stop and open the back door?",
-          "promptAr": "[الدرس 14] لماذا يتوقف السائق ويفتح الباب الخلفي؟",
+          "promptEn": "Reading Review (Story Lesson 14 • Q10): Why does the driver stop and open the back door?",
+          "promptAr": "مراجعة القراءة (Story Lesson 14): لماذا يتوقف السائق ويفتح الباب الخلفي؟",
           "options": [
             "They arrived in Barcelona.",
             "He wants some rice.",
@@ -9594,8 +9594,8 @@
         {
           "id": "rd_t4_f_a16",
           "lessonNumber": 16,
-          "promptEn": "[Lesson 16] The old man and Daniel go first to ___.",
-          "promptAr": "[الدرس 16] يذهب الرجل العجوز ودانيال أولاً إلى ___.",
+          "promptEn": "Reading Review (Story Lesson 16 • Q1): The old man and Daniel go first to ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 16): يذهب الرجل العجوز ودانيال أولاً إلى ___.",
           "options": [
             "Armando's flat",
             "a phone box",
@@ -9639,8 +9639,8 @@
         {
           "id": "rd_t4_f_a17",
           "lessonNumber": 17,
-          "promptEn": "[Lesson 17] Which bus do Daniel and the old man take to Armando's flat?",
-          "promptAr": "[الدرس 17] أي حافلة يستقل دانيال والرجل العجوز إلى شقة أرماندو؟",
+          "promptEn": "Reading Review (Story Lesson 17 • Q4): Which bus do Daniel and the old man take to Armando's flat?",
+          "promptAr": "مراجعة القراءة (Story Lesson 17): أي حافلة يستقل دانيال والرجل العجوز إلى شقة أرماندو؟",
           "options": [
             "The express bus",
             "The number 35 bus",
@@ -9684,8 +9684,8 @@
         {
           "id": "rd_t4_f_a18",
           "lessonNumber": 18,
-          "promptEn": "[Lesson 18] When they get to the flat ___.",
-          "promptAr": "[الدرس 18] عندما يصلان إلى الشقة ___.",
+          "promptEn": "Reading Review (Story Lesson 18 • Q7): When they get to the flat ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 18): عندما يصلان إلى الشقة ___.",
           "options": [
             "Julia and Armando are there",
             "only Julia is there",
@@ -9729,8 +9729,8 @@
         {
           "id": "rd_t4_f_a19",
           "lessonNumber": 19,
-          "promptEn": "[Lesson 19] What is Armando's father's full name?",
-          "promptAr": "[الدرس 19] ما هو الاسم الكامل لوالد أرماندو؟",
+          "promptEn": "Reading Review (Story Lesson 19 • Q10): What is Armando's father's full name?",
+          "promptAr": "مراجعة القراءة (Story Lesson 19): ما هو الاسم الكامل لوالد أرماندو؟",
           "options": [
             "Arthur Bell",
             "Armando Loca",
@@ -9973,8 +9973,8 @@
         {
           "id": "rd_t5_f_a21",
           "lessonNumber": 21,
-          "promptEn": "[Lesson 21] Sylvia and George are in ___.",
-          "promptAr": "[الدرس 21] سيلفيا وجورج موجودان في ___.",
+          "promptEn": "Reading Review (Story Lesson 21 • Q1): Sylvia and George are in ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 21): سيلفيا وجورج موجودان في ___.",
           "options": [
             "London",
             "the Lake District",
@@ -10018,8 +10018,8 @@
         {
           "id": "rd_t5_f_a22",
           "lessonNumber": 22,
-          "promptEn": "[Lesson 22] While walking along a path, Sylvia and George come across a ___.",
-          "promptAr": "[الدرس 22] أثناء المشي، يصادفان ___.",
+          "promptEn": "Reading Review (Story Lesson 22 • Q4): While walking along a path, Sylvia and George come across a ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 22): أثناء المشي، يصادفان ___.",
           "options": [
             "small town",
             "city",
@@ -10063,8 +10063,8 @@
         {
           "id": "rd_t5_f_a23",
           "lessonNumber": 23,
-          "promptEn": "[Lesson 23] At first, Sylvia thinks that the creature is ___.",
-          "promptAr": "[الدرس 23] في البداية، تظن سيلفيا أن المخلوق ___.",
+          "promptEn": "Reading Review (Story Lesson 23 • Q7): At first, Sylvia thinks that the creature is ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 23): في البداية، تظن سيلفيا أن المخلوق ___.",
           "options": [
             "real",
             "a joke",
@@ -10108,8 +10108,8 @@
         {
           "id": "rd_t5_f_a24",
           "lessonNumber": 24,
-          "promptEn": "[Lesson 24] When she wakes up, Sylvia ___.",
-          "promptAr": "[الدرس 24] عندما تستيقظ سيلفيا، فإنها ___.",
+          "promptEn": "Reading Review (Story Lesson 24 • Q10): When she wakes up, Sylvia ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 24): عندما تستيقظ سيلفيا، فإنها ___.",
           "options": [
             "calls George's parents",
             "goes to the thicket",
@@ -10352,8 +10352,8 @@
         {
           "id": "rd_t6_f_a26",
           "lessonNumber": 26,
-          "promptEn": "[Lesson 26] Lars is dressed in ___.",
-          "promptAr": "[الدرس 26] يرتدي الفارس لارس اللونين ___.",
+          "promptEn": "Reading Review (Story Lesson 26 • Q1): Lars is dressed in ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 26): يرتدي الفارس لارس اللونين ___.",
           "options": [
             "black and red",
             "black and blue",
@@ -10397,8 +10397,8 @@
         {
           "id": "rd_t6_f_a27",
           "lessonNumber": 27,
-          "promptEn": "[Lesson 27] At the door to the castle, Lars speaks to ___.",
-          "promptAr": "[الدرس 27] عند باب القلعة يتحدث لارس إلى ___.",
+          "promptEn": "Reading Review (Story Lesson 27 • Q4): At the door to the castle, Lars speaks to ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 27): عند باب القلعة يتحدث لارس إلى ___.",
           "options": [
             "the king",
             "an angry trader",
@@ -10442,8 +10442,8 @@
         {
           "id": "rd_t6_f_a28",
           "lessonNumber": 28,
-          "promptEn": "[Lesson 28] Lars the knight ___.",
-          "promptAr": "[الدرس 28] الفارس لارس ___.",
+          "promptEn": "Reading Review (Story Lesson 28 • Q7): Lars the knight ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 28): الفارس لارس ___.",
           "options": [
             "knows the way to Arthuren's kingdom",
             "doesn't know the way",
@@ -10487,8 +10487,8 @@
         {
           "id": "rd_t6_f_a29",
           "lessonNumber": 29,
-          "promptEn": "[Lesson 29] After leaving the Silent Woods ___.",
-          "promptAr": "[الدرس 29] بعد مغادرة الغابة الصامتة ___.",
+          "promptEn": "Reading Review (Story Lesson 29 • Q10): After leaving the Silent Woods ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 29): بعد مغادرة الغابة الصامتة ___.",
           "options": [
             "there is a second wood",
             "the group can see King Arthuren's kingdom",
@@ -10731,8 +10731,8 @@
         {
           "id": "rd_t7_f_a31",
           "lessonNumber": 31,
-          "promptEn": "[Lesson 31] Carl works as a ___.",
-          "promptAr": "[الدرس 31] يعمل كارل ___.",
+          "promptEn": "Reading Review (Story Lesson 31 • Q1): Carl works as a ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 31): يعمل كارل ___.",
           "options": [
             "guard",
             "beach cleaner",
@@ -10776,8 +10776,8 @@
         {
           "id": "rd_t7_f_a32",
           "lessonNumber": 32,
-          "promptEn": "[Lesson 32] The legend says that the watch ___.",
-          "promptAr": "[الدرس 32] تقول الأسطورة إن الساعة ___.",
+          "promptEn": "Reading Review (Story Lesson 32 • Q4): The legend says that the watch ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 32): تقول الأسطورة إن الساعة ___.",
           "options": [
             "was lost long ago",
             "can tell the time",
@@ -10821,8 +10821,8 @@
         {
           "id": "rd_t7_f_a33",
           "lessonNumber": 33,
-          "promptEn": "[Lesson 33] The power of the watch allows people to ___.",
-          "promptAr": "[الدرس 33] تسمح قوة الساعة للناس بـ ___.",
+          "promptEn": "Reading Review (Story Lesson 33 • Q7): The power of the watch allows people to ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 33): تسمح قوة الساعة للناس بـ ___.",
           "options": [
             "travel only to the 17th century",
             "travel in time",
@@ -10866,8 +10866,8 @@
         {
           "id": "rd_t7_f_a34",
           "lessonNumber": 34,
-          "promptEn": "[Lesson 34] Eric thinks that Carl and Susan can ___.",
-          "promptAr": "[الدرس 34] يظن إريك أن كارل وسوزان يستطيعان ___.",
+          "promptEn": "Reading Review (Story Lesson 34 • Q10): Eric thinks that Carl and Susan can ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 34): يظن إريك أن كارل وسوزان يستطيعان ___.",
           "options": [
             "bring him back",
             "speak with attackers",
@@ -11110,8 +11110,8 @@
         {
           "id": "rd_t8_f_a36",
           "lessonNumber": 36,
-          "promptEn": "[Lesson 36] Walter is ___.",
-          "promptAr": "[الدرس 36] والتر هو ___.",
+          "promptEn": "Reading Review (Story Lesson 36 • Q1): Walter is ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 36): والتر هو ___.",
           "options": [
             "an elderly man",
             "a man in his 40s",
@@ -11155,8 +11155,8 @@
         {
           "id": "rd_t8_f_a37",
           "lessonNumber": 37,
-          "promptEn": "[Lesson 37] David takes Walter to ___.",
-          "promptAr": "[الدرس 37] يأخذ ديفيد والتر إلى ___.",
+          "promptEn": "Reading Review (Story Lesson 37 • Q4): David takes Walter to ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 37): يأخذ ديفيد والتر إلى ___.",
           "options": [
             "the airport",
             "a garage",
@@ -11200,8 +11200,8 @@
         {
           "id": "rd_t8_f_a38",
           "lessonNumber": 38,
-          "promptEn": "[Lesson 38] Lucy's house is ___.",
-          "promptAr": "[الدرس 38] منزل لوسي ___.",
+          "promptEn": "Reading Review (Story Lesson 38 • Q7): Lucy's house is ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 38): منزل لوسي ___.",
           "options": [
             "medium-sized",
             "small but beautiful",
@@ -11245,8 +11245,8 @@
         {
           "id": "rd_t8_f_a39",
           "lessonNumber": 39,
-          "promptEn": "[Lesson 39] In this chapter, Walter travels to ___.",
-          "promptAr": "[الدرس 39] في هذا الفصل، يسافر والتر إلى ___.",
+          "promptEn": "Reading Review (Story Lesson 39 • Q10): In this chapter, Walter travels to ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 39): في هذا الفصل، يسافر والتر إلى ___.",
           "options": [
             "Edinburgh and Belfast",
             "only Belfast",
@@ -11489,8 +11489,8 @@
         {
           "id": "rd_t9_f_a41",
           "lessonNumber": 41,
-          "promptEn": "[Lesson 41] Thoric is ___.",
-          "promptAr": "[الدرس 41] ثوريك هو ___.",
+          "promptEn": "Reading Review (Story Lesson 41 • Q1): Thoric is ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 41): ثوريك هو ___.",
           "options": [
             "an explorer",
             "a hunter",
@@ -11534,8 +11534,8 @@
         {
           "id": "rd_t9_f_a42",
           "lessonNumber": 42,
-          "promptEn": "[Lesson 42] How many Vikings are on the expedition?",
-          "promptAr": "[الدرس 42] كم عدد الفايكنغ في الرحلة؟",
+          "promptEn": "Reading Review (Story Lesson 42 • Q4): How many Vikings are on the expedition?",
+          "promptAr": "مراجعة القراءة (Story Lesson 42): كم عدد الفايكنغ في الرحلة؟",
           "options": [
             "30",
             "60",
@@ -11579,8 +11579,8 @@
         {
           "id": "rd_t9_f_a43",
           "lessonNumber": 43,
-          "promptEn": "[Lesson 43] Who is the first to see the birds in the sky?",
-          "promptAr": "[الدرس 43] من أول من رأى الطيور في السماء؟",
+          "promptEn": "Reading Review (Story Lesson 43 • Q7): Who is the first to see the birds in the sky?",
+          "promptAr": "مراجعة القراءة (Story Lesson 43): من أول من رأى الطيور في السماء؟",
           "options": [
             "Niels\" father",
             "Niels",
@@ -11624,8 +11624,8 @@
         {
           "id": "rd_t9_f_a44",
           "lessonNumber": 44,
-          "promptEn": "[Lesson 44] Who told Chief Eskol about the lands in the west?",
-          "promptAr": "[الدرس 44] من أخبر الزعيم إيسكول عن الأراضي الغربية؟",
+          "promptEn": "Reading Review (Story Lesson 44 • Q10): Who told Chief Eskol about the lands in the west?",
+          "promptAr": "مراجعة القراءة (Story Lesson 44): من أخبر الزعيم إيسكول عن الأراضي الغربية؟",
           "options": [
             "Niels\" father",
             "Thoric's father",
@@ -11868,8 +11868,8 @@
         {
           "id": "rd_t10_f_a46",
           "lessonNumber": 46,
-          "promptEn": "[Lesson 46] Laura works as ___.",
-          "promptAr": "[الدرس 46] تعمل لورا ___.",
+          "promptEn": "Reading Review (Story Lesson 46 • Q1): Laura works as ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 46): تعمل لورا ___.",
           "options": [
             "a driver",
             "a cook",
@@ -11913,8 +11913,8 @@
         {
           "id": "rd_t10_f_a47",
           "lessonNumber": 47,
-          "promptEn": "[Lesson 47] Antonio, a manager at Laura's company, ___.",
-          "promptAr": "[الدرس 47] المدير أنطونيو في شركة لورا ___.",
+          "promptEn": "Reading Review (Story Lesson 47 • Q4): Antonio, a manager at Laura's company, ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 47): المدير أنطونيو في شركة لورا ___.",
           "options": [
             "wants to buy the company",
             "wants to date Laura",
@@ -11958,8 +11958,8 @@
         {
           "id": "rd_t10_f_a48",
           "lessonNumber": 48,
-          "promptEn": "[Lesson 48] There is a war between ___.",
-          "promptAr": "[الدرس 48] تدور الحرب بين ___.",
+          "promptEn": "Reading Review (Story Lesson 48 • Q7): There is a war between ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 48): تدور الحرب بين ___.",
           "options": [
             "Aldin and Valior",
             "Earthlings and Kira",
@@ -12003,8 +12003,8 @@
         {
           "id": "rd_t10_f_a49",
           "lessonNumber": 49,
-          "promptEn": "[Lesson 49] At first, Maha ___.",
-          "promptAr": "[الدرس 49] في البداية، ماها ___.",
+          "promptEn": "Reading Review (Story Lesson 49 • Q10): At first, Maha ___.",
+          "promptAr": "مراجعة القراءة (Story Lesson 49): في البداية، ماها ___.",
           "options": [
             "won't talk",
             "is very nervous",
