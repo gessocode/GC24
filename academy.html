@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GC24 English Academy — منصة تعليم اللغة الإنجليزية التفاعلية | GessoCode</title>
+  <meta name="description" content="منصة GC24 English Academy من تطوير محمد حسين الجزولي (GessoCode): 159 درساً تفاعلياً، نطق بريطاني نقي (10,264 مقطعاً صوتياً)، تدريب ميكروفون معزول الضوضاء، قصص قراءة، ألعاب تعليمية، ومعلم Gesso AI على الويب والأندرويد والويندوز.">
+  <meta name="keywords" content="GC24 English, GessoCode, تعلم اللغة الإنجليزية, نطق إنجليزي بريطاني, تطبيق تعليم الإنجليزية, محمد حسين الجزولي, Mohamed Hussien Elgezuli">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GC24 English Academy — تعلم اللغة الإنجليزية بتقنية تفاعلية وصوت بريطاني نقي">
+  <meta property="og:description" content="159 درساً في الصوتيات والقراءة والتحدث والاستماع والكتابة مع بنك صوتي استوديو (10,264 مقطعاً) للأندرويد والويندوز والويب.">
+  <meta property="og:url" content="https://gessocode.github.io/GC24/academy.html">
+  <meta property="og:image" content="https://gessocode.github.io/GC24/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gessocode.github.io/GC24/academy.html">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://gessocode.github.io/GC24/#org",
+        "name": "GC24 English Academy",
+        "alternateName": "GessoCode — GC24 English",
+        "url": "https://gessocode.github.io/GC24/academy.html",
+        "logo": "https://gessocode.github.io/GC24/icons/Icon-512.png",
+        "founder": {
+          "@type": "Person",
+          "name": "Mohamed Hussien Elgezuli",
+          "alternateName": "GessoCode",
+          "url": "https://gessocode.github.io/GC24/portfolio.html"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "GC24 English",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Android, Windows, Web",
+        "softwareVersion": "2.18.1",
+        "inLanguage": ["en-GB", "ar"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://gessocode.github.io/GC24/"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0B1633;
+      --blue: #1D4ED8;
+      --emerald: #059669;
+      --gold: #F59E0B;
+      --gold-soft: #FDE68A;
+      --bg: #F3F7FC;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0B1633 0%, #102A56 58%, #064E3B 100%);
+      color: #fff;
+      padding: 28px 18px 46px;
+      border-bottom: 4px solid var(--gold);
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--gold-soft);
+      text-decoration: none;
+    }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; border: 2px solid rgba(255,255,255,0.4); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: .94; }
+    .btn-gold { background: var(--gold-soft); color: var(--navy); }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-blue { background: var(--blue); color: #fff; }
+    .btn-outline { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.42); color: #fff; }
+    .hero-content { text-align: center; max-width: 820px; margin: 0 auto; }
+    h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 36px); line-height: 1.3; }
+    .lead { color: #E2E8F0; font-size: 16px; margin: 0 0 22px; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 26px 16px 60px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+    }
+    .stat strong { display: block; font-size: 24px; color: var(--blue); }
+    .stat span { color: var(--muted); font-size: 13.5px; font-weight: 600; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .box h3 { margin: 0 0 6px; font-size: 16px; color: var(--navy); }
+    .box p { margin: 0; font-size: 14px; color: var(--muted); }
+    h2 { margin: 0 0 14px; font-size: 20px; color: var(--navy); border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+    .ltr { direction: ltr; unicode-bidi: embed; display: inline-block; }
+    .en { display: none; }
+    html[lang="en"] .ar { display: none; }
+    html[lang="en"] .en { display: block; }
+    html[lang="en"] .ar-inline { display: none; }
+    html[lang="ar"] .en-inline { display: none; }
+    footer { text-align: center; padding: 18px; color: var(--muted); font-size: 13.5px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="nav">
+        <a class="brand" href="./">
+          <img src="icons/Icon-192.png" alt="GC24 English Logo">
+          <span>GC24 English — GessoCode</span>
+        </a>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button class="btn btn-outline" onclick="setLang('ar')">العربية</button>
+          <button class="btn btn-outline" onclick="setLang('en')">English</button>
+          <a class="btn btn-outline" href="portfolio.html">
+            <span class="ar-inline">السيرة والشهادات</span>
+            <span class="en-inline">Portfolio &amp; CVs</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <h1 class="ar">أكاديمية <span class="ltr">GC24 English</span> لتعلّم الإنجليزية باحترافية</h1>
+        <h1 class="en">GC24 English Academy — Interactive English Learning Platform</h1>
+        <p class="lead ar">
+          منصة تعليمية متكاملة تجمع بين الصوتيات البريطانية النقية، وقصص القراءة التفاعلية، واستوديو التحدث المعزول عن الضوضاء، والاستماع والكتابة، والألعاب التحفيزية — متاحة الآن على الويب والأندرويد والويندوز (<span class="ltr">v2.18.1</span>).
+        </p>
+        <p class="lead en">
+          A complete bilingual (English / Arabic) interactive academy combining British RP Phonetics, Reading Stories, noise-filtered Speaking Studio, Listening &amp; Writing, educational games, and Gesso AI across Web, Android, and Windows (<span class="ltr">v2.18.1</span>).
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="./">
+            <span class="ar-inline">فتح المنصة على الويب مباشرة</span>
+            <span class="en-inline">Launch Web Platform</span>
+          </a>
+          <a class="btn btn-emerald" href="https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.1.apk">
+            <span class="ar-inline">تنزيل أندرويد السريع (ARM64)</span>
+            <span class="en-inline">Download Android APK (ARM64)</span>
+          </a>
+          <a class="btn btn-blue" href="https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.18.1.exe">
+            <span class="ar-inline">تنزيل ويندوز (Setup EXE)</span>
+            <span class="en-inline">Download Windows Setup (EXE)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats">
+      <div class="stat">
+        <strong>159</strong>
+        <span class="ar">درساً وتدريباً واختباراً تفاعلياً</span>
+        <span class="en">Interactive Lessons &amp; Quizzes</span>
+      </div>
+      <div class="stat">
+        <strong>10,264</strong>
+        <span class="ar">مقطعاً صوتياً استوديو بريطانياً وعربياً</span>
+        <span class="en">Studio British &amp; Arabic Audio Clips</span>
+      </div>
+      <div class="stat">
+        <strong>v2.18.1</strong>
+        <span class="ar">إقلاع فوري وتحديث بضغطة واحدة</span>
+        <span class="en">Instant Audio &amp; 1-Tap Updates</span>
+      </div>
+      <div class="stat">
+        <strong>Android • Win • Web</strong>
+        <span class="ar">يعمل بسلاسة عبر جميع الأجهزة</span>
+        <span class="en">Cross-Platform Student Access</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="ar">الأقسام الرئيسية في المنهج</h2>
+      <h2 class="en">Core Curriculum Tracks</h2>
+      <div class="grid">
+        <div class="box">
+          <h3 class="ar">الصوتيات والنطق البريطاني (<span class="ltr">Phonetics</span>)</h3>
+          <h3 class="en">Phonetics &amp; British RP Pronunciation</h3>
+          <p class="ar">قواعد نطق الحروف والكلمات مع تمييز لوني وتتبّع صوتي متزامن واختبارات سريعة سؤالاً بسؤال.</p>
+          <p class="en">Color-coded pronunciation rules with real-time synchronized word highlighting and step-by-step quizzes.</p>
+        </div>
+        <div class="box">
+          <h3 class="ar">مرحلة التأسيس والكتاب الرئيسي</h3>
+          <h3 class="en">Pre-Beginners &amp; Alphabet Foundation</h3>
+          <p class="ar">مسار متدرج للمبتدئين يبني الحصيلة اللغوية والقواعد الأساسية مع تدريبات مرئية وصوتية.</p>
+          <p class="en">Structured foundation lessons building essential vocabulary and grammar with visual and audio practice.</p>
+        </div>
+        <div class="box">
+          <h3 class="ar">قصص القراءة التفاعلية</h3>
+          <h3 class="en">Interactive Reading Stories</h3>
+          <p class="ar">قصص قصيرة ممتعة بقراءة صوتية واضحة وترجمة فورية واختبارات فهم واستيعاب.</p>
+          <p class="en">Engaging short stories with studio narration, bilingual support, and comprehension quizzes.</p>
+        </div>
+        <div class="box">
+          <h3 class="ar">استوديو التحدث والاستماع والكتابة</h3>
+          <h3 class="en">Speaking Studio, Listening &amp; Dictation</h3>
+          <p class="ar">تدريب نطق مع تصفية ذكية لضوضاء الميكروفون وإملاء صوتي وألعاب تفاعلية مع تحفيز ثنائي اللغة.</p>
+          <p class="en">Noise-filtered speech practice, guided dictation, interactive fluency games, and bilingual voice feedback.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="ar">روابط التحميل والتواصل الرسمي</h2>
+      <h2 class="en">Official Downloads &amp; Founder Contact</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="btn btn-gold" href="https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.1.apk">
+          <span class="ar-inline">أندرويد الشامل لكل الأجهزة (Universal APK)</span>
+          <span class="en-inline">Android Universal APK (All Devices)</span>
+        </a>
+        <a class="btn btn-emerald" href="portfolio.html">
+          <span class="ar-inline">صفحة المؤسس محمد حسين الجزولي (GessoCode)</span>
+          <span class="en-inline">Founder Portfolio &amp; Certificates</span>
+        </a>
+        <a class="btn btn-blue" href="https://wa.me/966545591724" target="_blank" rel="noopener">
+          <span class="ar-inline">تواصل واتساب: <span class="ltr">+966 545591724</span></span>
+          <span class="en-inline">WhatsApp: +966 545591724</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="ar">© 2026 <span class="ltr">GessoCode</span> — محمد حسين الجزولي • منصة <span class="ltr">GC24 English Academy</span></span>
+    <span class="en">© 2026 GessoCode — Mohamed Hussien Elgezuli • GC24 English Academy</span>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }
+  </script>
+</body>
+</html>
