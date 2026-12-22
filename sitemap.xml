@@ -6,12 +6,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://gc24-english.pages.dev/academy.html</loc>
+    <loc>https://gc24-english.pages.dev/academy</loc>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://gc24-english.pages.dev/portfolio.html</loc>
+    <loc>https://gc24-english.pages.dev/portfolio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
