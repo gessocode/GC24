@@ -1,0 +1,28 @@
+{
+  "name": "gc24",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-23",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/",
+      "/index.html",
+      "/academy",
+      "/academy.html",
+      "/portfolio",
+      "/portfolio.html",
+      "/sitemap.xml",
+      "/robots.txt",
+      "/version.json"
+    ]
+  }
+}
