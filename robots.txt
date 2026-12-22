@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gessocode.github.io/GC24/sitemap.xml
+Sitemap: https://gc24-english.pages.dev/sitemap.xml
