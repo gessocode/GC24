@@ -5,7 +5,7 @@
   "packages": [
     {
       "name": "gc24_flutter_v1",
-      "version": "2.15.0+21",
+      "version": "2.16.0+22",
       "dependencies": [
         "audioplayers",
         "connectivity_plus",

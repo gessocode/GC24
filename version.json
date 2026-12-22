@@ -1,10 +1,10 @@
 {
-  "version": "2.15.0+21",
-  "releasedAt": "2026-12-22",
-  "releaseNotesAr": "تحديث شامل v2.15.0: نقاء كامل للصوت دون شخشخة، فلتر الميكروفون الذكي لعزل الضوضاء غير البشرية (أصوات الحديد والضجيج الجانبي) وإيقاف التسجيل التلقائي، جدول الحصص والواجبات للطلبة من لوحة الإدارة، وتنسيق متوازن للأسئلة والكراتين.",
-  "releaseNotesEn": "v2.15.0 Complete Release: crystal-clear anti-crackle audio, upgraded near-field human-voice mic noise rejection & auto-stop VAD, Admin-to-Student class/homework schedule sync, and restored clean quiz layout.",
-  "windowsSetupUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.15.0%2B21.exe",
-  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.15.0%2B21.apk",
-  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Lite_ARM64_v2.15.0%2B21.apk",
-  "webUrl": "https://gessocode.github.io/GC24/"
+    "version":  "2.16.0+22",
+    "releasedAt":  "2026-12-22",
+    "releaseNotesAr":  "تحديث شامل v2.16.0: استبدال كامل لجميع المقاطع الصوتية بأصوات استوديو بريطانية أصلية (en-GB-SoniaNeural / RyanNeural) وعربية سعودية فصحى (ar-SA-ZariyahNeural) بـ 5,846 مقطعاً خاماً خالياً من الصدأ الأنفي أو صفير الحروف، مع حفظ تلقائي كامل على القرص الأوفلاين، وترقية الميكروفون لعزل الضوضاء والحديد مع راحة كاملة دون استعجال.",
+    "releaseNotesEn":  "v2.16.0 Complete Audio \u0026 Mic Overhaul: 5,846 clean raw 24kHz PCM WAV clips with genuine British RP \u0026 Saudi Arabic neural voices, automatic offline disk sync with v2 cache invalidation, plus comfortable unhurried human-voice microphone capture with metallic noise rejection.",
+    "windowsSetupUrl":  "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.16.0%2B22.exe",
+    "androidApkUrl":  "https://gessocode.github.io/GC24/downloads/GC24_English_v2.16.0%2B22.apk",
+    "androidLiteApkUrl":  "https://gessocode.github.io/GC24/downloads/GC24_English_Lite_ARM64_v2.16.0%2B22.apk",
+    "webUrl":  "https://gessocode.github.io/GC24/"
 }
