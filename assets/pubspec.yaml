@@ -1,7 +1,7 @@
 name: gc24_flutter_v1
 description: "GC24 Education — British English Academy with Supabase Backend, Role-Based Access, and Offline/Online Sync."
 publish_to: 'none'
-version: 2.18.0+24
+version: 2.18.1+25
 
 environment:
   sdk: ^3.14.0
@@ -45,6 +45,7 @@ flutter:
 
   assets:
     - pubspec.yaml
+    - assets/audio/
     - assets/images/
     - assets/fonts/
     - assets/curriculum/

@@ -1,10 +1,10 @@
 {
-  "version": "2.18.0+24",
+  "version": "2.18.1+25",
   "releasedAt": "2026-12-22",
-  "releaseNotesAr": "تحديث GC24 English v2.18.0+24: بنك صوتيات استوديو v5 الكامل (10,264 مقطع MP3 هادئ وبنسبة حجم أقل 8x لاستجابة فورية في الاختبارات، الاستماع، المبتدئين، والألعاب)، اتصال مستمر Keep-Alive وتجميد المزامنة الخلفية أثناء التفاعل، تشجيع صوتي ثنائي اللغة عند الإجابة الصحيحة والخاطئة، ومركز التحديثات بضغطة واحدة.",
-  "releaseNotesEn": "GC24 English v2.18.0+24: Complete v5 Studio MP3 Audio Bank (10,264 crisp clips — 8x lighter for instant playback across all Quizzes, Listening drills, Pre-Beginners & Games), persistent HTTP keep-alive & foreground-first prefetch, warm bilingual praise + try-again encouragement voices, and 1-tap Update Center.",
-  "windowsSetupUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.18.0.exe",
-  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.0.apk",
-  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.0.apk",
+  "releaseNotesAr": "تحديث GC24 English v2.18.1+25: إقلاع فوري (<20ms) لـ 10,264 مقطعاً صوتياً مدمج الفهرس وبأولوية للأقسام والألعاب، فتح الميكروفون الفوري دون انتظار تعدد اللغات على البارد، مع تشجيع وتحفيز صوتي ثنائي اللغة ومركز تحديثات مباشر.",
+  "releaseNotesEn": "GC24 English v2.18.1+25: Instant (<20ms) cold-boot bundled index for all 10,264 v5 Studio MP3 clips, priority-ordered sync, zero-stall cold microphone launch, warm bilingual praise & try-again encouragement, and 1-tap Update Center.",
+  "windowsSetupUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_Setup_v2.18.1.exe",
+  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.1.apk",
+  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.1.apk",
   "webUrl": "https://gessocode.github.io/GC24/"
 }
