@@ -1,10 +1,10 @@
 {
-  "version": "2.18.2+26",
+  "version": "2.19.0+27",
   "releasedAt": "2026-12-23",
-  "releaseNotesAr": "تحديث GC24 English v2.18.2+26: تحديث تلقائي فوري للويب بدون مسح كاش يدوي، ظهور إشعار التحديث على شاشة الدخول ولوحة الإدارة والطلاب عند عودة الإنترنت فوراً مع كاسر الكاش السريع عبر Cloudflare.",
-  "releaseNotesEn": "GC24 English v2.18.2+26: Automatic Web auto-sync reload on new deploys, instant cache-busted update notifications on Login, Admin, and Student screens (including offline-to-online recovery).",
-  "windowsSetupUrl": "https://gc24-english.pages.dev/downloads/GC24_English_Setup_v2.18.2.exe",
-  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.2.apk",
-  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.2.apk",
+  "releaseNotesAr": "تحديث GC24 English v2.19.0+27: تحسين شامل للتصميم الليلي والنهاري وتقليل الزخارف غير العملية عبر لوحة الأدمن وولي الأمر والتجربة وشاشة الطالب، مع إضافة ميثاق طالب أكاديمية GC24 واستبيان الالتزام المرن القابل للتخصيص والترتيب والمتابعة.",
+  "releaseNotesEn": "GC24 English v2.19.0+27: Human-crafted Day/Night UI refinement across Admin, Parent, Trial, and Student views, plus customizable bilingual GC24 Student Charter & Onboarding Survey with response tracking.",
+  "windowsSetupUrl": "https://gc24-english.pages.dev/downloads/GC24_English_Setup_v2.19.0.exe",
+  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.19.0.apk",
+  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.19.0.apk",
   "webUrl": "https://gc24-english.pages.dev/"
 }

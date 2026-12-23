@@ -33,7 +33,7 @@
     },
     {
       "name": "archive",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/archive-4.7.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/archive-4.8.0",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -315,7 +315,7 @@
     },
     {
       "name": "gotrue",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/gotrue-2.27.3",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/gotrue-2.27.4",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -345,7 +345,7 @@
     },
     {
       "name": "image",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/image-4.13.1",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/image-4.14.0",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -687,7 +687,7 @@
     },
     {
       "name": "sqlite3",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqlite3-3.9.3",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/sqlite3-3.9.4",
       "packageUri": "lib/",
       "languageVersion": "3.10"
     },
@@ -717,7 +717,7 @@
     },
     {
       "name": "supabase",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase-2.16.6",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase-2.16.7",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -729,7 +729,7 @@
     },
     {
       "name": "supabase_flutter",
-      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase_flutter-2.18.5",
+      "rootUri": "file:///C:/Users/wawa/AppData/Local/Pub/Cache/hosted/pub.dev/supabase_flutter-2.18.6",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
