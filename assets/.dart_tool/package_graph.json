@@ -5,7 +5,7 @@
   "packages": [
     {
       "name": "gc24_flutter_v1",
-      "version": "2.18.0+24",
+      "version": "2.19.0+27",
       "dependencies": [
         "audioplayers",
         "connectivity_plus",
@@ -1139,7 +1139,7 @@
     },
     {
       "name": "sqlite3",
-      "version": "3.9.3",
+      "version": "3.9.4",
       "dependencies": [
         "code_assets",
         "collection",
@@ -1188,8 +1188,17 @@
       ]
     },
     {
+      "name": "shared_preferences_android",
+      "version": "2.4.28",
+      "dependencies": [
+        "flutter",
+        "meta",
+        "shared_preferences_platform_interface"
+      ]
+    },
+    {
       "name": "supabase_flutter",
-      "version": "2.18.5",
+      "version": "2.18.6",
       "dependencies": [
         "app_links",
         "async",
@@ -1215,7 +1224,7 @@
     },
     {
       "name": "supabase",
-      "version": "2.16.6",
+      "version": "2.16.7",
       "dependencies": [
         "functions_client",
         "gotrue",
@@ -1272,7 +1281,7 @@
     },
     {
       "name": "gotrue",
-      "version": "2.27.3",
+      "version": "2.27.4",
       "dependencies": [
         "collection",
         "crypto",
@@ -1387,24 +1396,15 @@
       ]
     },
     {
-      "name": "shared_preferences_android",
-      "version": "2.4.28",
-      "dependencies": [
-        "flutter",
-        "meta",
-        "shared_preferences_platform_interface"
-      ]
-    },
-    {
       "name": "image",
-      "version": "4.13.1",
+      "version": "4.14.0",
       "dependencies": [
         "archive"
       ]
     },
     {
       "name": "archive",
-      "version": "4.7.1",
+      "version": "4.8.0",
       "dependencies": [
         "path",
         "posix"
