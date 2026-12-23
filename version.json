@@ -1,10 +1,10 @@
 {
-  "version": "2.18.1+25",
-  "releasedAt": "2026-12-22",
-  "releaseNotesAr": "تحديث GC24 English v2.18.1+25: إقلاع فوري (<20ms) لـ 10,264 مقطعاً صوتياً مدمج الفهرس وبأولوية للأقسام والألعاب، فتح الميكروفون الفوري دون انتظار تعدد اللغات على البارد، مع تشجيع وتحفيز صوتي ثنائي اللغة ومركز تحديثات مباشر.",
-  "releaseNotesEn": "GC24 English v2.18.1+25: Instant (<20ms) cold-boot bundled index for all 10,264 v5 Studio MP3 clips, priority-ordered sync, zero-stall cold microphone launch, warm bilingual praise & try-again encouragement, and 1-tap Update Center.",
-  "windowsSetupUrl": "https://gc24-english.pages.dev/downloads/GC24_English_Setup_v2.18.1.exe",
-  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.1.apk",
-  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.1.apk",
+  "version": "2.18.2+26",
+  "releasedAt": "2026-12-23",
+  "releaseNotesAr": "تحديث GC24 English v2.18.2+26: تحديث تلقائي فوري للويب بدون مسح كاش يدوي، ظهور إشعار التحديث على شاشة الدخول ولوحة الإدارة والطلاب عند عودة الإنترنت فوراً مع كاسر الكاش السريع عبر Cloudflare.",
+  "releaseNotesEn": "GC24 English v2.18.2+26: Automatic Web auto-sync reload on new deploys, instant cache-busted update notifications on Login, Admin, and Student screens (including offline-to-online recovery).",
+  "windowsSetupUrl": "https://gc24-english.pages.dev/downloads/GC24_English_Setup_v2.18.2.exe",
+  "androidApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_v2.18.2.apk",
+  "androidLiteApkUrl": "https://gessocode.github.io/GC24/downloads/GC24_English_ARM64_v2.18.2.apk",
   "webUrl": "https://gc24-english.pages.dev/"
 }

@@ -38,7 +38,7 @@
     "alternateName": "GC24 English Academy",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web, Android, Windows",
-    "softwareVersion": "2.18.1",
+    "softwareVersion": "2.18.2",
     "url": "https://gc24-english.pages.dev/",
     "author": {
       "@type": "Person",
@@ -127,7 +127,37 @@
         setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 400);
       }
     });
-    // Ensure deployed Web updates always activate immediately instead of staying stuck on stale Service Worker caches.
+    // Ensure deployed Web updates always activate immediately instead of staying stuck on stale caches or old Service Workers.
+    (function () {
+      try {
+        fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (resp) { return resp.ok ? resp.json() : null; })
+          .then(function (meta) {
+            if (!meta || !meta.version) return;
+            var latest = String(meta.version).trim();
+            var prev = localStorage.getItem('gc24_web_app_version');
+            localStorage.setItem('gc24_web_app_version', latest);
+            if (prev && prev !== latest && sessionStorage.getItem('gc24_reloaded_ver') !== latest) {
+              sessionStorage.setItem('gc24_reloaded_ver', latest);
+              var clearWork = [];
+              if ('caches' in window && caches.keys) {
+                clearWork.push(caches.keys().then(function (keys) {
+                  return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+                }));
+              }
+              if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+                clearWork.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+                  return Promise.all(regs.map(function (r) { return r.unregister(); }));
+                }));
+              }
+              Promise.all(clearWork).finally(function () {
+                window.location.replace(window.location.pathname + '?v=' + encodeURIComponent(latest));
+              });
+            }
+          })
+          .catch(function () {});
+      } catch (e) {}
+    })();
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.getRegistrations().then(function (regs) {
         regs.forEach(function (reg) {
